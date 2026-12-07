@@ -1,4 +1,4 @@
-import {CURSES} from './curses.js';
+import {CURSES} from './curse-rules.js';
 // Independently expressed mechanics. Transcription sources and outstanding
 // full-text checks are recorded separately from working engine behavior.
 const research='https://github.com/ionagamed/munchkin/tree/master/logic/packs/pack1';

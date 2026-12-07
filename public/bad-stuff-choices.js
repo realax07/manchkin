@@ -1,7 +1,8 @@
-import {discard,deckOf,discardOverlays} from './decks.js';
+import {has} from './traits.js';
+import {discard,deckOf,discardOverlays,draw,receiveTreasure} from './decks.js';
 import {itemsInPlay,loseHeadgearCurse,diePenalty,cleanIdentities} from './curses.js';
 // A generator keeps synchronous simulations and interactive play on one rule path.
-export const CHOICE_BAD_STUFF=new Set(['handOrLevels','loseCardsByDie','payItems','neighboursTakeItems','othersTakeTreasure','othersTakeHand','levelOneOrItems','handOrSmallItems','loseOneRace','leftDiscardItem']);
+export const CHOICE_BAD_STUFF=new Set(['orcDrawHand','dopplegangsters','kobolds','forcedSwap','loseItems','handOrLevels','loseCardsByDie','payItems','neighboursTakeItems','othersTakeTreasure','othersTakeHand','levelOneOrItems','handOrSmallItems','loseOneRace','leftDiscardItem']);
 const price=c=>c.gold??0;
 function remove(g,p,cards,{to=null}={}){cards=cards.filter(c=>!c.cursedThingy);
  const ids=new Set(cards.map(c=>c.uid));
@@ -12,6 +13,10 @@ function remove(g,p,cards,{to=null}={}){cards=cards.filter(c=>!c.cursedThingy);
 function picked(cards,answer,count){const ids=Array.isArray(answer)?answer:answer?.uids||[];const selected=cards.filter(c=>ids.includes(c.uid));return selected.length===count?selected:cards.slice(0,count)}
 export function* badStuffChoices(g,p,m,e){
  const victim=g.players.indexOf(p),ask=extra=>({actor:victim,victim,monster:m,cards:[],count:0,...extra});
+ if(e.type==='orcDrawHand'){for(let i=0;i<g.players.length;i++){const other=g.players[i];if(other===p||other.dead||!has(other,'Orc')||!p.hand.length)continue;const c=p.hand[Math.floor(Math.random()*p.hand.length)];remove(g,p,[c],{to:other})}return 'Орки взяли случайные карты из руки.';}
+ if(e.type==='kobolds'||e.type==='dopplegangsters'){const actors=e.type==='kobolds'?[victim,...g.players.map((_,i)=>i).filter(i=>i!==victim&&!g.players[i].dead)]:[victim];for(const actor of actors){const owner=g.players[actor],cards=itemsInPlay(owner).filter(c=>!c.cursedThingy&&(e.type!=='dopplegangsters'||!c.big)),count=Math.min(actor===victim?2:1,cards.length);if(count){const answer=yield ask({kind:'cards',actor,cards,count,reason:'Выбери теряемые шмотки.'});remove(g,owner,picked(cards,answer,count))}if(e.type==='dopplegangsters')remove(g,owner,itemsInPlay(owner).filter(c=>!c.cursedThingy))}return 'Шмотки потеряны по выбору владельцев.';}
+ if(e.type==='forcedSwap'){const all=itemsInPlay(p).filter(c=>!c.cursedThingy),max=Math.max(0,...all.map(c=>price(c))),cards=all.filter(c=>price(c)===max);if(cards.length){const answer=yield ask({kind:'cards',cards,count:1,reason:'Потеряй самую дорогую шмотку.'});remove(g,p,picked(cards,answer,1));receiveTreasure(g,p,draw(g,'treasures'))}return 'Принудительный обмен выполнен.';}
+ if(e.type==='loseItems'){const cards=itemsInPlay(p).filter(c=>!c.cursedThingy&&(!e.small||!c.big)),count=Math.min(e.count,cards.length);if(count){const answer=yield ask({kind:'cards',cards,count,reason:'Выбери шмотку из игры для сброса.'});remove(g,p,picked(cards,answer,count))}return `Потеряно шмоток: ${count}.`;}
  if(e.type==='othersTakeHand'&&e.keepRemainder){for(let step=1;step<g.players.length&&p.hand.length;step++){const actor=(victim+step)%g.players.length;if(g.players[actor].dead)continue;const cards=[...p.hand],answer=yield ask({kind:'cards',actor,cards,count:1,reason:'Лунные девы: выбери одну карту из открытой руки.'});remove(g,p,picked(cards,answer,1),{to:g.players[actor]})}return 'Остальные взяли по карте из открытой руки.'}
  if(e.type==='othersTakeHand'){
   for(let step=1;step<g.players.length&&p.hand.length;step++){const other=g.players[(victim+step)%g.players.length];if(other.dead)continue;const index=Math.floor(Math.random()*p.hand.length);remove(g,p,[p.hand[index]],{to:other})}const rest=[...p.hand];remove(g,p,rest);return 'Остальные взяли закрытые карты слева направо; остаток руки сброшен.';

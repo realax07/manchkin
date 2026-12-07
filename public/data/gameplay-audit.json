@@ -14,18 +14,18 @@
     "Часть наборов имеет специальные колоды; упрощённое отнесение всех карт к дверям/сокровищам не проверено на соответствие оригиналу."
   ],
   "summary": {
-    "definitions": 506,
-    "uniqueGameNames": 486,
+    "definitions": 601,
+    "uniqueGameNames": 566,
     "selectableSets": 62,
     "setsWithPublisherList": 49,
     "publisherUniqueNames": 1486,
     "publisherMemberships": 1590,
-    "missingMemberships": 1130,
-    "whollyMissingNames": 1047,
+    "missingMemberships": 1035,
+    "whollyMissingNames": 967,
     "rulesStatuses": {
       "verified": 25,
-      "not-classified": 63,
-      "partial": 215,
+      "not-classified": 73,
+      "partial": 300,
       "unverified": 203
     }
   },
@@ -33,59 +33,59 @@
     "note": "Проверка структуры и существующих обработчиков, не полная сверка печатных текстов.",
     "byType": {
       "monster": {
-        "definitions": 174,
+        "definitions": 198,
         "rulesStatuses": {
           "verified": 11,
           "unverified": 106,
-          "partial": 57
+          "partial": 81
         }
       },
       "item": {
-        "definitions": 141,
+        "definitions": 156,
         "rulesStatuses": {
           "verified": 11,
-          "partial": 57,
+          "partial": 72,
           "unverified": 73
         }
       },
       "class": {
-        "definitions": 11,
+        "definitions": 15,
         "rulesStatuses": {
-          "not-classified": 11
+          "not-classified": 15
         }
       },
       "race": {
-        "definitions": 11,
+        "definitions": 15,
         "rulesStatuses": {
-          "not-classified": 11
+          "not-classified": 15
         }
       },
       "curse": {
-        "definitions": 35,
+        "definitions": 43,
         "rulesStatuses": {
           "not-classified": 9,
-          "partial": 25,
+          "partial": 33,
           "verified": 1
         }
       },
       "potion": {
-        "definitions": 33,
+        "definitions": 39,
         "rulesStatuses": {
           "verified": 1,
-          "partial": 14,
+          "partial": 20,
           "unverified": 18
         }
       },
       "multiclass": {
-        "definitions": 4,
+        "definitions": 5,
         "rulesStatuses": {
-          "not-classified": 4
+          "not-classified": 5
         }
       },
       "multirace": {
-        "definitions": 4,
+        "definitions": 5,
         "rulesStatuses": {
-          "not-classified": 4
+          "not-classified": 5
         }
       },
       "dungeon": {
@@ -95,24 +95,24 @@
         }
       },
       "level": {
-        "definitions": 22,
+        "definitions": 28,
         "rulesStatuses": {
           "unverified": 6,
-          "partial": 15,
+          "partial": 21,
           "verified": 1
         }
       },
       "enhancer": {
-        "definitions": 18,
+        "definitions": 24,
         "rulesStatuses": {
           "not-classified": 9,
-          "partial": 9
+          "partial": 15
         }
       },
       "die": {
-        "definitions": 1,
+        "definitions": 2,
         "rulesStatuses": {
-          "partial": 1
+          "partial": 2
         }
       },
       "quest": {
@@ -122,9 +122,9 @@
         }
       },
       "special": {
-        "definitions": 33,
+        "definitions": 51,
         "rulesStatuses": {
-          "partial": 33
+          "partial": 51
         }
       },
       "title": {
@@ -140,9 +140,9 @@
         }
       },
       "hireling": {
-        "definitions": 1,
+        "definitions": 2,
         "rulesStatuses": {
-          "partial": 1
+          "partial": 2
         }
       },
       "escape": {
@@ -405,11 +405,96 @@
           "axe-the-shadow-nose",
           "axe-thing-with-a-name-so-long-there-s-no-room-for-a-picture-on-the-card",
           "axe-were-turtle",
+          "cleric-fake-ears",
+          "cleric-two-handed-sword",
+          "cleric-joy-buzzer",
+          "cleric-big-fat-lyre",
+          "cleric-foot-mounted-mace",
+          "cleric-ghoul-lash",
+          "cleric-vorpal-blade",
+          "cleric-blessed",
+          "cleric-poisoned",
+          "cleric-monster-chow",
+          "cleric-oil-of-boiling",
+          "cleric-royal-oil",
+          "cleric-liquid-wench",
+          "cleric-illustrate-your-character-gual",
+          "cleric-remember-the-gm-s-birthday-gual",
+          "cleric-rewrite-that-dirty-old-character-sheet-gual",
+          "cleric-shiny-dice-spinning-spinning-gual",
+          "cleric-threaten-to-switch-systems-gual",
+          "cleric-goldfish",
+          "cleric-rapier-twit",
+          "cleric-big-honking-sword-of-character-whupping",
+          "cleric-underdressed",
+          "cleric--from-hell",
+          "cleric-very-depressed",
+          "cleric-typographical-error",
+          "cleric-curse-exploding-kneecaps",
+          "cleric-barrel-of-monkeys",
+          "cleric-filthy-geats",
+          "cleric-fowl-fiend",
+          "cleric-gothyanki",
+          "cleric-lord-yahoo",
+          "cleric-over-bear",
+          "cleric-poison-ivy-kudzu-flytrap",
+          "cleric-resident-weevil",
+          "cleric-redneck-tree",
+          "cleric-seven-year-lich",
+          "cleric-the-dead-sea-trolls",
+          "cleric-male-chauvinist-pig",
+          "cleric-medusa",
+          "cleric-stick-figure",
+          "cleric-awful-socks",
+          "cleric-casting-couch",
+          "cleric-freudian-slippers",
+          "cleric-gnomex-suit",
+          "cleric-magnificent-hat",
+          "cleric-slay-bells",
+          "cleric-the-occasionally-reliable-amulet",
+          "cleric-the-other-ring",
+          "cleric-hot-pepper-sauce",
+          "cleric-tasty-pie",
+          "cleric-convenient-handles",
+          "cleric-monsters-are-busy",
+          "cleric-deus-ex-machinegun",
+          "cleric-duck-of-many-things",
+          "cleric-dwarf-tossing",
+          "cleric-feline-intervention",
+          "cleric-one-size-fits-all",
+          "cleric-potion-of-apathy",
+          "cleric-restraining-order",
+          "cleric-semi-final-strike",
+          "cleric-senseless-act-of-kindness-gual",
+          "cleric-steal-the-credit-gual",
+          "cleric-take-me-take-me",
+          "cleric-the-dungeon-casino",
+          "cleric-curse-clerical-error",
+          "cleric-curse-dwarven-ale",
+          "cleric-curse-dying-curse",
+          "cleric-curse-hungry-backpack",
+          "cleric-curse-temporary-amnesia",
+          "cleric-curse-tourist-trap",
+          "cleric-curse-trip-over-your-own-chest",
+          "cleric-bobble-head",
+          "cleric-dryad",
+          "cleric-dopplegangsters",
+          "cleric-gummi-golem",
+          "cleric-kali",
+          "cleric-kamikaze-kobolds",
+          "cleric-pack-rat",
+          "cleric-perfectly-ordinary-bunny-rabbit",
+          "cleric-filthy-rich",
           "axe-copy-base-cheat",
           "axe-copy-base-curse-lose-a-big-item",
           "axe-copy-base-curse-lose-a-small-item",
           "axe-copy-base-loaded-die",
-          "axe-copy-base-wishing-ring"
+          "axe-copy-base-wishing-ring",
+          "cleric-copy-base-cheat",
+          "cleric-copy-axe-undead",
+          "cleric-copy-base-hireling",
+          "cleric-copy-base-loaded-die",
+          "cleric-copy-base-wishing-ring"
         ],
         "implementation": "Ограничения отражены в implementedDescription каждого определения."
       }
@@ -428,9 +513,9 @@
         "axe",
         "cleric"
       ],
-      "definitions": 257,
-      "uniqueNames": 241,
-      "instances": 293,
+      "definitions": 352,
+      "uniqueNames": 321,
+      "instances": 388,
       "missingDefinitionIds": [],
       "unexpectedDefinitionIds": [],
       "duplicateUids": 0,
@@ -662,7 +747,102 @@
         "bikini": 1,
         "bird": 1,
         "boots": 1,
+        "cleric--from-hell": 1,
+        "cleric-awful-socks": 1,
+        "cleric-barrel-of-monkeys": 1,
+        "cleric-big-fat-lyre": 1,
+        "cleric-big-honking-sword-of-character-whupping": 1,
+        "cleric-blessed": 1,
+        "cleric-bobble-head": 1,
+        "cleric-casting-couch": 1,
         "cleric-class": 3,
+        "cleric-convenient-handles": 1,
+        "cleric-copy-axe-undead": 1,
+        "cleric-copy-base-cheat": 1,
+        "cleric-copy-base-hireling": 1,
+        "cleric-copy-base-loaded-die": 1,
+        "cleric-copy-base-wishing-ring": 1,
+        "cleric-copy-cleric-class": 1,
+        "cleric-copy-dwarf": 1,
+        "cleric-copy-elf": 1,
+        "cleric-copy-half-breed": 1,
+        "cleric-copy-halfling": 1,
+        "cleric-copy-orc": 1,
+        "cleric-copy-super-munchkin": 1,
+        "cleric-copy-thief": 1,
+        "cleric-copy-warrior": 1,
+        "cleric-copy-wizard": 1,
+        "cleric-curse-clerical-error": 1,
+        "cleric-curse-dwarven-ale": 1,
+        "cleric-curse-dying-curse": 1,
+        "cleric-curse-exploding-kneecaps": 1,
+        "cleric-curse-hungry-backpack": 1,
+        "cleric-curse-temporary-amnesia": 1,
+        "cleric-curse-tourist-trap": 1,
+        "cleric-curse-trip-over-your-own-chest": 1,
+        "cleric-deus-ex-machinegun": 1,
+        "cleric-dopplegangsters": 1,
+        "cleric-dryad": 1,
+        "cleric-duck-of-many-things": 1,
+        "cleric-dwarf-tossing": 1,
+        "cleric-fake-ears": 1,
+        "cleric-feline-intervention": 1,
+        "cleric-filthy-geats": 1,
+        "cleric-filthy-rich": 1,
+        "cleric-foot-mounted-mace": 1,
+        "cleric-fowl-fiend": 1,
+        "cleric-freudian-slippers": 1,
+        "cleric-ghoul-lash": 1,
+        "cleric-gnomex-suit": 1,
+        "cleric-goldfish": 1,
+        "cleric-gothyanki": 1,
+        "cleric-gummi-golem": 1,
+        "cleric-hot-pepper-sauce": 1,
+        "cleric-illustrate-your-character-gual": 1,
+        "cleric-joy-buzzer": 1,
+        "cleric-kali": 1,
+        "cleric-kamikaze-kobolds": 1,
+        "cleric-liquid-wench": 1,
+        "cleric-lord-yahoo": 1,
+        "cleric-magnificent-hat": 1,
+        "cleric-male-chauvinist-pig": 1,
+        "cleric-medusa": 1,
+        "cleric-monster-chow": 1,
+        "cleric-monsters-are-busy": 1,
+        "cleric-oil-of-boiling": 1,
+        "cleric-one-size-fits-all": 1,
+        "cleric-over-bear": 1,
+        "cleric-pack-rat": 1,
+        "cleric-perfectly-ordinary-bunny-rabbit": 1,
+        "cleric-poison-ivy-kudzu-flytrap": 1,
+        "cleric-poisoned": 1,
+        "cleric-potion-of-apathy": 1,
+        "cleric-rapier-twit": 1,
+        "cleric-redneck-tree": 1,
+        "cleric-remember-the-gm-s-birthday-gual": 1,
+        "cleric-resident-weevil": 1,
+        "cleric-restraining-order": 1,
+        "cleric-rewrite-that-dirty-old-character-sheet-gual": 1,
+        "cleric-royal-oil": 1,
+        "cleric-semi-final-strike": 1,
+        "cleric-senseless-act-of-kindness-gual": 1,
+        "cleric-seven-year-lich": 1,
+        "cleric-shiny-dice-spinning-spinning-gual": 1,
+        "cleric-slay-bells": 1,
+        "cleric-steal-the-credit-gual": 1,
+        "cleric-stick-figure": 1,
+        "cleric-take-me-take-me": 1,
+        "cleric-tasty-pie": 1,
+        "cleric-the-dead-sea-trolls": 1,
+        "cleric-the-dungeon-casino": 1,
+        "cleric-the-occasionally-reliable-amulet": 1,
+        "cleric-the-other-ring": 1,
+        "cleric-threaten-to-switch-systems-gual": 1,
+        "cleric-two-handed-sword": 1,
+        "cleric-typographical-error": 1,
+        "cleric-underdressed": 1,
+        "cleric-very-depressed": 1,
+        "cleric-vorpal-blade": 1,
         "codpiece": 1,
         "curse": 2,
         "dragon": 1,
@@ -760,9 +940,9 @@
         "munchkin-rats",
         "munchkin-snakes"
       ],
-      "definitions": 506,
-      "uniqueNames": 486,
-      "instances": 542,
+      "definitions": 601,
+      "uniqueNames": 566,
+      "instances": 637,
       "missingDefinitionIds": [],
       "unexpectedDefinitionIds": [],
       "duplicateUids": 0,
@@ -994,7 +1174,102 @@
         "bikini": 1,
         "bird": 1,
         "boots": 1,
+        "cleric--from-hell": 1,
+        "cleric-awful-socks": 1,
+        "cleric-barrel-of-monkeys": 1,
+        "cleric-big-fat-lyre": 1,
+        "cleric-big-honking-sword-of-character-whupping": 1,
+        "cleric-blessed": 1,
+        "cleric-bobble-head": 1,
+        "cleric-casting-couch": 1,
         "cleric-class": 3,
+        "cleric-convenient-handles": 1,
+        "cleric-copy-axe-undead": 1,
+        "cleric-copy-base-cheat": 1,
+        "cleric-copy-base-hireling": 1,
+        "cleric-copy-base-loaded-die": 1,
+        "cleric-copy-base-wishing-ring": 1,
+        "cleric-copy-cleric-class": 1,
+        "cleric-copy-dwarf": 1,
+        "cleric-copy-elf": 1,
+        "cleric-copy-half-breed": 1,
+        "cleric-copy-halfling": 1,
+        "cleric-copy-orc": 1,
+        "cleric-copy-super-munchkin": 1,
+        "cleric-copy-thief": 1,
+        "cleric-copy-warrior": 1,
+        "cleric-copy-wizard": 1,
+        "cleric-curse-clerical-error": 1,
+        "cleric-curse-dwarven-ale": 1,
+        "cleric-curse-dying-curse": 1,
+        "cleric-curse-exploding-kneecaps": 1,
+        "cleric-curse-hungry-backpack": 1,
+        "cleric-curse-temporary-amnesia": 1,
+        "cleric-curse-tourist-trap": 1,
+        "cleric-curse-trip-over-your-own-chest": 1,
+        "cleric-deus-ex-machinegun": 1,
+        "cleric-dopplegangsters": 1,
+        "cleric-dryad": 1,
+        "cleric-duck-of-many-things": 1,
+        "cleric-dwarf-tossing": 1,
+        "cleric-fake-ears": 1,
+        "cleric-feline-intervention": 1,
+        "cleric-filthy-geats": 1,
+        "cleric-filthy-rich": 1,
+        "cleric-foot-mounted-mace": 1,
+        "cleric-fowl-fiend": 1,
+        "cleric-freudian-slippers": 1,
+        "cleric-ghoul-lash": 1,
+        "cleric-gnomex-suit": 1,
+        "cleric-goldfish": 1,
+        "cleric-gothyanki": 1,
+        "cleric-gummi-golem": 1,
+        "cleric-hot-pepper-sauce": 1,
+        "cleric-illustrate-your-character-gual": 1,
+        "cleric-joy-buzzer": 1,
+        "cleric-kali": 1,
+        "cleric-kamikaze-kobolds": 1,
+        "cleric-liquid-wench": 1,
+        "cleric-lord-yahoo": 1,
+        "cleric-magnificent-hat": 1,
+        "cleric-male-chauvinist-pig": 1,
+        "cleric-medusa": 1,
+        "cleric-monster-chow": 1,
+        "cleric-monsters-are-busy": 1,
+        "cleric-oil-of-boiling": 1,
+        "cleric-one-size-fits-all": 1,
+        "cleric-over-bear": 1,
+        "cleric-pack-rat": 1,
+        "cleric-perfectly-ordinary-bunny-rabbit": 1,
+        "cleric-poison-ivy-kudzu-flytrap": 1,
+        "cleric-poisoned": 1,
+        "cleric-potion-of-apathy": 1,
+        "cleric-rapier-twit": 1,
+        "cleric-redneck-tree": 1,
+        "cleric-remember-the-gm-s-birthday-gual": 1,
+        "cleric-resident-weevil": 1,
+        "cleric-restraining-order": 1,
+        "cleric-rewrite-that-dirty-old-character-sheet-gual": 1,
+        "cleric-royal-oil": 1,
+        "cleric-semi-final-strike": 1,
+        "cleric-senseless-act-of-kindness-gual": 1,
+        "cleric-seven-year-lich": 1,
+        "cleric-shiny-dice-spinning-spinning-gual": 1,
+        "cleric-slay-bells": 1,
+        "cleric-steal-the-credit-gual": 1,
+        "cleric-stick-figure": 1,
+        "cleric-take-me-take-me": 1,
+        "cleric-tasty-pie": 1,
+        "cleric-the-dead-sea-trolls": 1,
+        "cleric-the-dungeon-casino": 1,
+        "cleric-the-occasionally-reliable-amulet": 1,
+        "cleric-the-other-ring": 1,
+        "cleric-threaten-to-switch-systems-gual": 1,
+        "cleric-two-handed-sword": 1,
+        "cleric-typographical-error": 1,
+        "cleric-underdressed": 1,
+        "cleric-very-depressed": 1,
+        "cleric-vorpal-blade": 1,
         "codpiece": 1,
         "curse": 2,
         "dragon": 1,
@@ -1325,109 +1600,14 @@
       "publisherUniqueNames": 103,
       "listedUniqueEntries": 103,
       "customizationCopies": 0,
-      "matchedNames": 8,
-      "missingNames": [
-        "Barrel of Monkeys",
-        "Big Honking Sword of Character Whupping",
-        "Bobble-Head",
-        "Cheat!",
-        "Cleric",
-        "Curse! Clerical Error",
-        "Curse! Dwarven Ale",
-        "Curse! Dying Curse",
-        "Curse! Exploding Kneecaps",
-        "Curse! Hungry Backpack",
-        "Curse! Temporary Amnesia",
-        "Curse! Tourist Trap",
-        "Curse! Trip Over Your Own Chest",
-        "Dopplegangsters",
-        "Dryad",
-        "Dwarf",
-        "Elf",
-        "Filthy Geats",
-        "Filthy Rich",
-        "Fowl Fiend",
-        ". . . From Hell",
-        "Goldfish",
-        "Gothyanki",
-        "Gummi Golem",
-        "Half-Breed",
-        "Halfling",
-        "Kali",
-        "Kamikaze Kobolds",
-        "Lord Yahoo",
-        "Male Chauvinist Pig",
-        "Medusa",
-        "Monsters Are Busy",
-        "Orc",
-        "Over Bear",
-        "Pack Rat",
-        "Perfectly Ordinary Bunny Rabbit",
-        "Poison Ivy Kudzu Flytrap",
-        "Rapier Twit",
-        "Redneck Tree",
-        "Resident Weevil",
-        "Seven Year Lich",
-        "Stick Figure",
-        "Super Munchkin",
-        "The Dead Sea Trolls",
-        "Thief",
-        "Typographical Error",
-        "Undead",
-        "Underdressed",
-        "Very Depressed",
-        "Warrior",
-        "Wizard",
-        "Awful Socks",
-        "Big Fat Lyre",
-        "Blessed",
-        "Casting Couch",
-        "Convenient Handles",
-        "Deus Ex Machinegun",
-        "Duck of Many Things",
-        "Dwarf Tossing",
-        "Fake Ears",
-        "Feline Intervention",
-        "Foot-Mounted Mace",
-        "Freudian Slippers",
-        "Ghoul Lash",
-        "Gnomex Suit",
-        "Hireling",
-        "Hot Pepper Sauce",
-        "Illustrate Your Character (GUAL)",
-        "Joy Buzzer",
-        "Liquid Wench",
-        "Loaded Die",
-        "Magnificent Hat",
-        "Monster Chow",
-        "Oil of Boiling",
-        "One Size Fits All",
-        "Poisoned",
-        "Potion of Apathy",
-        "Remember the GM's Birthday (GUAL)",
-        "Restraining Order",
-        "Rewrite That Dirty Old Character Sheet (GUAL)",
-        "Royal Oil",
-        "Semi-Final Strike",
-        "Senseless Act of Kindness (GUAL)",
-        "Shiny Dice . . . Spinning . . . Spinning . . . (GUAL)",
-        "Slay Bells",
-        "Steal The Credit (GUAL)",
-        "Take Me! Take Me!",
-        "Tasty Pie",
-        "The Dungeon Casino",
-        "The Occasionally Reliable Amulet",
-        "The Other Ring",
-        "Threaten to Switch Systems (GUAL)",
-        "Two-Handed Sword",
-        "Vorpal Blade",
-        "Wishing Ring"
-      ],
-      "definitions": 8,
-      "uniqueGameNames": 8,
+      "matchedNames": 103,
+      "missingNames": [],
+      "definitions": 103,
+      "uniqueGameNames": 103,
       "rulesStatuses": {
         "verified": 5,
-        "not-classified": 3
+        "not-classified": 13,
+        "partial": 85
       }
     },
     {
@@ -3892,7 +4072,7 @@
       "deck": "doors",
       "rulesStatus": "not-classified",
       "rulesSource": null,
-      "implementedDescription": "Завораживание: сбрось карту и перебрось соперника на кубике, чтобы призвать его без платы. Нельзя принудить к помощи в бою за победный уровень.",
+      "implementedDescription": "Удача барда: после победы в свой ход возьми дополнительное сокровище и выбери одно из полученных для сброса. Завораживание: сбрось карту и перебрось соперника на кубике, чтобы призвать его без платы. Нельзя принудить к помощи в бою за победный уровень.",
       "rulesNote": null,
       "publisherMembershipConfirmed": true
     },
@@ -9838,6 +10018,1046 @@
       "publisherMembershipConfirmed": true
     },
     {
+      "id": "cleric-fake-ears",
+      "set": "cleric",
+      "en": "Fake Ears",
+      "name": "Нахлобушки",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Позволяют пользоваться вещами только для эльфов. Для реакции монстров считаешься эльфом; вместе с фальшивой бородой — эльфом-дварфом. Других способностей эльфа не дают.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-two-handed-sword",
+      "set": "cleric",
+      "en": "Two-Handed Sword",
+      "name": "Двуручный меч",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+2. Занимает одну руку, но даёт ещё одну руку для снаряжения. После его снятия лишнее оружие возвращается в руку.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-joy-buzzer",
+      "set": "cleric",
+      "en": "Joy Buzzer",
+      "name": "Розззыгрыжжж",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5, одна рука. Только гному.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-big-fat-lyre",
+      "set": "cleric",
+      "en": "Big Fat Lyre",
+      "name": "Неприкрытая лжира",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4, одна рука, большая шмотка. Только барду.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-foot-mounted-mace",
+      "set": "cleric",
+      "en": "Foot-Mounted Mace",
+      "name": "Ножная булава",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4. Не занимает рук или слот обувки. −2 к смывке.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-ghoul-lash",
+      "set": "cleric",
+      "en": "Ghoul Lash",
+      "name": "Лич-бич",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3, одна рука. Барду нельзя. В бою с нежитью ещё +3, однократно на весь бой.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-vorpal-blade",
+      "set": "cleric",
+      "en": "Vorpal Blade",
+      "name": "Ворпал-клинок",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://bdm.unb.br/bitstream/10483/6723/6/2011_JuliaCamposMMaia.pdf",
+      "implementedDescription": "+3, одна рука. Ещё +10, если в бою есть монстр, чьё английское название начинается на J. Бонус один на бой.",
+      "rulesNote": "Английская карта на странице PDF 64: одна рука, +10 против названий на J. Русская локализация использует Б; игра последовательно проверяет исходные английские названия.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-blessed",
+      "set": "cleric",
+      "en": "Blessed",
+      "name": "Благословенный",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Прикрепи к своей шмотке с боевым бонусом: ещё +2. Усилитель остаётся с этой вещью при передаче и теряется вместе с ней.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-poisoned",
+      "set": "cleric",
+      "en": "Poisoned",
+      "name": "Ядированный",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Прикрепи к своей шмотке с боевым бонусом: ещё +2. Усилитель остаётся с этой вещью при передаче и теряется вместе с ней.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-monster-chow",
+      "set": "cleric",
+      "en": "Monster Chow",
+      "name": "Монстрикорм",
+      "type": "potion",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 любой стороне одного боя. Одноразовая шмотка. 300 золотых.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-oil-of-boiling",
+      "set": "cleric",
+      "en": "Oil of Boiling",
+      "name": "Маслёнка-палёнка",
+      "type": "potion",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3 любой стороне одного боя. Огненная атака. Одноразовая шмотка. 200 золотых.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-royal-oil",
+      "set": "cleric",
+      "en": "Royal Oil",
+      "name": "Царска смазка",
+      "type": "potion",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3 любой стороне одного боя. Одноразовая шмотка. 100 золотых.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-liquid-wench",
+      "set": "cleric",
+      "en": "Liquid Wench",
+      "name": "Проточная девица",
+      "type": "potion",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3 любой стороне одного боя. Одноразовая шмотка. 400 золотых.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-illustrate-your-character-gual",
+      "set": "cleric",
+      "en": "Illustrate Your Character (GUAL)",
+      "name": "Нарисуй своего персонажа",
+      "type": "level",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Дай 1 уровень любому игроку. Победный уровень не даёт.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-remember-the-gm-s-birthday-gual",
+      "set": "cleric",
+      "en": "Remember the GM's Birthday (GUAL)",
+      "name": "Вспомни о днюхе мастера",
+      "type": "level",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Дай 1 уровень любому игроку. Победный уровень не даёт.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-rewrite-that-dirty-old-character-sheet-gual",
+      "set": "cleric",
+      "en": "Rewrite That Dirty Old Character Sheet (GUAL)",
+      "name": "Перепиши старую грязную карточку персонажа",
+      "type": "level",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Дай 1 уровень любому игроку. Победный уровень не даёт.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-shiny-dice-spinning-spinning-gual",
+      "set": "cleric",
+      "en": "Shiny Dice . . . Spinning . . . Spinning . . . (GUAL)",
+      "name": "Смотри на кубики…",
+      "type": "level",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Дай 1 уровень любому игроку. Победный уровень не даёт.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-threaten-to-switch-systems-gual",
+      "set": "cleric",
+      "en": "Threaten to Switch Systems (GUAL)",
+      "name": "Угрожай сменить систему",
+      "type": "level",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Дай 1 уровень любому игроку. Победный уровень не даёт.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-goldfish",
+      "set": "cleric",
+      "en": "Goldfish",
+      "name": "Золотая рыбка",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Никого не преследует: смывка автоматическая. Непотребство — насмешки соперников, без потери уровней и карт.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-rapier-twit",
+      "set": "cleric",
+      "en": "Rapier Twit",
+      "name": "Задира с рапирой",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Все числовые усилители этого монстра действуют вдвое сильнее. Непотребство: потеряй броню.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-big-honking-sword-of-character-whupping",
+      "set": "cleric",
+      "en": "Big Honking Sword of Character Whupping",
+      "name": "Большой жуткий меч унижения персонажей",
+      "type": "enhancer",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+10 к силе одного монстра. Изменение награды: +2 сокровищ (минимум одно).",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-underdressed",
+      "set": "cleric",
+      "en": "Underdressed",
+      "name": "В неглиже",
+      "type": "enhancer",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 к силе одного монстра. Изменение награды: 0 сокровищ (минимум одно).",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric--from-hell",
+      "set": "cleric",
+      "en": ". . . From Hell",
+      "name": "…из Ада",
+      "type": "enhancer",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 к силе одного монстра. Изменение награды: +1 сокровищ (минимум одно). Ещё +5 против клириков.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-very-depressed",
+      "set": "cleric",
+      "en": "Very Depressed",
+      "name": "Крайне подавленный",
+      "type": "enhancer",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "-5 к силе одного монстра. Изменение награды: -1 сокровищ (минимум одно).",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-typographical-error",
+      "set": "cleric",
+      "en": "Typographical Error",
+      "name": "Типаграфская ошибка",
+      "type": "special",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В бою базовый уровень одного монстра становится 1. Усиления, реакции на бойцов, непотребство и награды сохраняются.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-exploding-kneecaps",
+      "set": "cleric",
+      "en": "Curse! Exploding Kneecaps",
+      "name": "Проклятие! Наколенный взрыв",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Потеряй 1 уровень. Если надеты колючие коленки или наколенники развода — потеряй их и 2 уровня вместо одного.",
+      "rulesNote": "Сверено по изображению старой русской карты; редакция 2010+ и актуальная английская печать сверяются отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-barrel-of-monkeys",
+      "set": "cleric",
+      "en": "Barrel of Monkeys",
+      "name": "Бочка мартышек",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+2 против хафлингов. Непотребство: потеряй 1 уровень и одну небольшую шмотку из игры на свой выбор.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-filthy-geats",
+      "set": "cleric",
+      "en": "Filthy Geats",
+      "name": "Грязные вандалы",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "−3 против бардов. Непотребство: потеряй надетую обувку; впредь не можешь пользоваться обувкой.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-fowl-fiend",
+      "set": "cleric",
+      "en": "Fowl Fiend",
+      "name": "Куродемон",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 против клириков, +3 против волшебников; складываются. Непотребство: потеряй головняк, а если его нет — 2 уровня. За убийство 2 уровня.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-gothyanki",
+      "set": "cleric",
+      "en": "Gothyanki",
+      "name": "Готьянки",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 против суперманчкинов, +5 против полукровок; бонусы складываются. Непотребство: остальные игроки ниже твоего уровня получают по уровню (максимум до 9-го); ты теряешь столько уровней, сколько они получили.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-lord-yahoo",
+      "set": "cleric",
+      "en": "Lord Yahoo",
+      "name": "Лорд Яху",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 против эльфа, барда или хафлинга, однократно. Непотребство: потеряй головняк.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-over-bear",
+      "set": "cleric",
+      "en": "Over Bear",
+      "name": "Надмедведь",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 против хафлинга или дварфа, однократно. Непотребство: если надета броня, ничего; иначе потеряй 1 уровень.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-poison-ivy-kudzu-flytrap",
+      "set": "cleric",
+      "en": "Poison Ivy Kudzu Flytrap",
+      "name": "Кудзу — ядовитая мухоловка",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Растение. −4 против эльфов. Непотребство: потеряй надетую броню и головняк. За убийство 2 уровня.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-resident-weevil",
+      "set": "cleric",
+      "en": "Resident Weevil",
+      "name": "Обнаглый пшиц",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3 против бойцов без класса. Непотребство: сбрось одну карту из руки на выбор.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-redneck-tree",
+      "set": "cleric",
+      "en": "Redneck Tree",
+      "name": "Деревенщина",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Растение. +5 против орков и +5 против волшебников; складываются. Непотребство: потеряй броню и 2 уровня; до конца игры −10 к твоей силе в боях с растениями.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-seven-year-lich",
+      "set": "cleric",
+      "en": "Seven Year Lich",
+      "name": "Семилетняя мэрлич",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Нежить. +5 против воинов. Не преследует 1–2 уровень. Непотребство: потеряй 1 уровень и умри. За убийство 2 уровня.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-the-dead-sea-trolls",
+      "set": "cleric",
+      "en": "The Dead Sea Trolls",
+      "name": "Мёртвоморские тролли",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Нежить. +5 против эльфов. Всем +1 к смывке. Непотребство: брось кубик и потеряй столько уровней.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-male-chauvinist-pig",
+      "set": "cleric",
+      "en": "Male Chauvinist Pig",
+      "name": "Хряк-шовинист",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 против женщин. Если помогает женщина, за победу ещё 1 сокровище. Непотребство: женщина теряет броню, мужчина — 2 уровня.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-medusa",
+      "set": "cleric",
+      "en": "Medusa",
+      "name": "Медуза",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4 против эльфов. Непотребство: смерть без разграбления вещей — они окаменели. За убийство 2 уровня.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-stick-figure",
+      "set": "cleric",
+      "en": "Stick Figure",
+      "name": "Палочник",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4 против хафлингов. Непотребство: стань бесполым палочником. Когда другой игрок действительно сменит пол, стань того же пола и испытай те же эффекты.",
+      "rulesNote": "Индивидуальные параметры и непотребство прочитаны на старой печатной карте; полная сверка актуальной английской печати остаётся отдельной задачей.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-awful-socks",
+      "set": "cleric",
+      "en": "Awful Socks",
+      "name": "Ужасные носки",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4. Можно носить с другой обувкой; при её потере теряются и носки. Помогать может только другой владелец надетых Ужасных носков.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-casting-couch",
+      "set": "cleric",
+      "en": "Casting Couch",
+      "name": "Заклинательное ложе",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Большая. В начале боя можно стать также волшебником на этот бой: все преимущества и недостатки, −1 к смывке. Выбор до действий в бою.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-freudian-slippers",
+      "set": "cleric",
+      "en": "Freudian Slippers",
+      "name": "Опорки по Фрейду",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Можно в любой момент выбрать, каким полом считаться. Это не настоящая смена пола: не снимает и не вызывает связанные со сменой пола эффекты.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-gnomex-suit",
+      "set": "cleric",
+      "en": "Gnomex Suit",
+      "name": "Гномексовый комбез",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4, броня только для гнома. Можно носить поверх другой брони; при её потере теряется и комбез.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-magnificent-hat",
+      "set": "cleric",
+      "en": "Magnificent Hat",
+      "name": "Шапка величия",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+2. Направленное на тебя проклятие получает другой игрок с наименьшим броском кубика. При равенстве претенденты перебрасывают.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-slay-bells",
+      "set": "cleric",
+      "en": "Slay Bells",
+      "name": "Убенцы",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3, одна рука. Только барду.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-the-occasionally-reliable-amulet",
+      "set": "cleric",
+      "en": "The Occasionally Reliable Amulet",
+      "name": "Временами надёжный амулет",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "При проклятии брось кубик: 1–3 амулет сбрасывается, проклятие действует; 4–6 проклятие отменено; на 6 также +1 уровень (не победный).",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-the-other-ring",
+      "set": "cleric",
+      "en": "The Other Ring",
+      "name": "Другое кольцо",
+      "type": "item",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+2. Можно смыться из любого боя автоматически ценой уровня; кольцо остаётся. Можно вместо этого сбросить как Хотельное кольцо против проклятия.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-hot-pepper-sauce",
+      "set": "cleric",
+      "en": "Hot Pepper Sauce",
+      "name": "Острый соус",
+      "type": "potion",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Одноразовое: +3 стороне боя; +6, если в этом бою также используется Напалмовая палка или Зелье пламенного яда. Огненная атака.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-tasty-pie",
+      "set": "cleric",
+      "en": "Tasty Pie",
+      "name": "Ароматерный пирог",
+      "type": "potion",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Одноразовое: +2 любой стороне; +4, если среди бойцов есть орк или хафлинг.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-convenient-handles",
+      "set": "cleric",
+      "en": "Convenient Handles",
+      "name": "Ухватистые ручки",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Прикрепи к большой шмотке из игры: она перестаёт быть большой. Ручки остаются с вещью и не переносятся.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-monsters-are-busy",
+      "set": "cleric",
+      "en": "Monsters Are Busy",
+      "name": "Занятые монстры",
+      "type": "special",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В бою монстры отказываются драться. Бой кончается без наград. Затем каждый игрок может обменять карты повышения уровня на два открытых сокровища за каждую.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-deus-ex-machinegun",
+      "set": "cleric",
+      "en": "Deus Ex Machinegun",
+      "name": "Расправедники",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В любом бою уничтожь всех монстров без уровней, сокровищ и нового обыска комнаты.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-duck-of-many-things",
+      "set": "cleric",
+      "en": "Duck of Many Things",
+      "name": "Раздаютка",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "По порядку: отдай выбранную карту игроку слева, возьми выбранную карту у игрока справа, возьми верхнюю карту любого сброса, получи уровень и сбрось две карты.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-dwarf-tossing",
+      "set": "cleric",
+      "en": "Dwarf Tossing",
+      "name": "Дварфозаброс",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Если вне боя есть дварф, подбрось его: +6 любой стороне. Дварф ничего не теряет.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-feline-intervention",
+      "set": "cleric",
+      "en": "Feline Intervention",
+      "name": "Котошественное вмешательство",
+      "type": "die",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "После любого броска: все сыгранные карты изменения этого броска игнорируются; результат исходный, новые вмешательства прекращаются.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-one-size-fits-all",
+      "set": "cleric",
+      "en": "One Size Fits All",
+      "name": "Универсальный размер",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Вне боя найди сверху сброса сокровищ первую носимую шмотку и получи её. Она игнорирует обычные ограничения расы, класса, пола и размера.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-potion-of-apathy",
+      "set": "cleric",
+      "en": "Potion of Apathy",
+      "name": "Зелье апатии",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В любом бою выгони помощника: он теряет часть добычи и не может вмешиваться картами до конца этого боя.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-restraining-order",
+      "set": "cleric",
+      "en": "Restraining Order",
+      "name": "Запретительное постановление",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Выбери соперника. Все его сыгранные карты текущего боя возвращаются ему в руку и перестают действовать. До конца твоего хода он не может применять на тебя новые карты.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-semi-final-strike",
+      "set": "cleric",
+      "en": "Semi-Final Strike",
+      "name": "Недобивающий удар",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В одном бою утрой бонус своей используемой неодноразовой шмотки. После боя брось кубик: на 6 сохрани вещь, иначе сбрось.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-senseless-act-of-kindness-gual",
+      "set": "cleric",
+      "en": "Senseless Act of Kindness (GUAL)",
+      "name": "Бессмысленный жест доброй воли",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Получить обычный уровень либо дать уровень сопернику, который отдаст тебе свою шмотку с наибольшим боевым бонусом. Победного уровня нет.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-steal-the-credit-gual",
+      "set": "cleric",
+      "en": "Steal The Credit (GUAL)",
+      "name": "Укради почести",
+      "type": "level",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "После победы другого манчкина получи 1 уровень. Победного уровня нет.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-take-me-take-me",
+      "set": "cleric",
+      "en": "Take Me! Take Me!",
+      "name": "Выбери меня!",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Когда игрок может попросить помощь, заставь его принять тебя без платы. Уровень эльфа за помощь сохраняется.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-the-dungeon-casino",
+      "set": "cleric",
+      "en": "The Dungeon Casino",
+      "name": "Казино подземейцев",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В любой момент вне боя: сбрось 500 золотых шмотками и брось кубик. 1: −1 уровень; 2: убери одну свою карту из партии; 3–4: 1 сокровище; 5: 2; 6: 3. Сокровища открытые.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-clerical-error",
+      "set": "cleric",
+      "en": "Curse! Clerical Error",
+      "name": "Клирическая ошибка",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Последний монстр из сброса возвращается нежитью и атакует. Во время боя присоединяется к монстрам.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-dwarven-ale",
+      "set": "cleric",
+      "en": "Curse! Dwarven Ale",
+      "name": "Дварфийский эль",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+4 к силе в текущем или следующем бою; для дварфа −4 вместо +4.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-dying-curse",
+      "set": "cleric",
+      "en": "Curse! Dying Curse",
+      "name": "Посмертная пакость",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Испытай непотребство последнего монстра из сброса без смывки.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-hungry-backpack",
+      "set": "cleric",
+      "en": "Curse! Hungry Backpack",
+      "name": "Голодный рюкзак",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "В конце каждого своего хода перед раздачей лишних карт брось кубик и сбрось столько карт из руки. На 6 проклятие заканчивается без потери карт.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-temporary-amnesia",
+      "set": "cleric",
+      "en": "Curse! Temporary Amnesia",
+      "name": "Временная амнезия",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "До самостоятельного убийства монстра или помощи в убийстве считайся человеком без класса. Карты рас и классов сохраняются, но не действуют.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-tourist-trap",
+      "set": "cleric",
+      "en": "Curse! Tourist Trap",
+      "name": "Капкан на туриста",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Нельзя искать неприятности до следующей помощи в убийстве монстра.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-curse-trip-over-your-own-chest",
+      "set": "cleric",
+      "en": "Curse! Trip Over Your Own Chest",
+      "name": "Роковая запинка",
+      "type": "curse",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Остальные игроки, начиная слева, могут взять по одному открытому сокровищу.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-bobble-head",
+      "set": "cleric",
+      "en": "Bobble-Head",
+      "name": "Трясоглав",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Эльф не может сражаться с ним или помогать против него. Эльф просто сбрасывает монстра без наград. Непотребство: каждый орк в игре берёт одну случайную карту из твоей руки.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-dryad",
+      "set": "cleric",
+      "en": "Dryad",
+      "name": "Дриада",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Каждый встретившийся с ней волшебник немедленно теряет свой класс волшебника. Непотребство: сбрось все шмотки, дающие тебе бонус больше +2.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-dopplegangsters",
+      "set": "cleric",
+      "en": "Dopplegangsters",
+      "name": "Доппельгангстеры",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3 против бардов. Непотребство: потеряй две небольшие шмотки на выбор, остальные шмотки выбрось. Кому нужны лишние проблемы?",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-gummi-golem",
+      "set": "cleric",
+      "en": "Gummi Golem",
+      "name": "Жвачный голем",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Бой только уровнями, без шмоток и магических бонусов. Непотребство: в каждом чужом бою обязан предлагать бесплатную помощь, до следующего проигранного боя.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-kali",
+      "set": "cleric",
+      "en": "Kali",
+      "name": "Кали",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+5 против клириков, ещё +5, если у бойца нет хотя бы двух собственных оружий. Непотребство: смерть и пропуск следующего хода. За убийство 2 уровня.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-kamikaze-kobolds",
+      "set": "cleric",
+      "en": "Kamikaze Kobolds",
+      "name": "Кобольды-камикадзе",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "+3 против волшебников. Непотребство: потеряй 2 шмотки на выбор; остальные игроки теряют по 1 на свой выбор.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-pack-rat",
+      "set": "cleric",
+      "en": "Pack Rat",
+      "name": "Запасюк",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Если у тебя нет шмоток в игре, можешь вместо боя выбрать одно из двух открытых сокровищ. Непотребство: сбрось самую дорогую шмотку из игры и возьми открытое сокровище.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-perfectly-ordinary-bunny-rabbit",
+      "set": "cleric",
+      "en": "Perfectly Ordinary Bunny Rabbit",
+      "name": "Абсолютно обычный кролик",
+      "type": "monster",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "После выбора помощника брось кубик. На 6 это кролик из того фильма: базовый уровень 15, помощник уже не может отказаться. Непотребство: смерть.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-filthy-rich",
+      "set": "cleric",
+      "en": "Filthy Rich",
+      "name": "Бессовестно богатый",
+      "type": "enhancer",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://disk.yandex.ru/i/PmgpY0oCmgTu4",
+      "implementedDescription": "Сыграй на монстра. Если получена его добыча, каждое сокровище можно один раз сбросить после просмотра и взять замену.",
+      "rulesNote": "Реализовано по прочитанным изображениям карт с поправками 2010+; сравнение всех современных печатей отдельно.",
+      "publisherMembershipConfirmed": true
+    },
+    {
       "id": "wandering-base",
       "set": "base",
       "en": "Wandering Monster",
@@ -10100,6 +11320,201 @@
     {
       "id": "axe-copy-base-wishing-ring",
       "set": "axe",
+      "en": "Wishing Ring",
+      "name": "Кольцо желания",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://github.com/ionagamed/munchkin/tree/master/logic/packs/pack1",
+      "implementedDescription": "Отмени одно проклятие до его разрешения или сними одно продолжающееся проклятие с любого игрока. Одноразовая шмотка.",
+      "rulesNote": "Механика реализована по доступным транскрипциям. Полная сверка печатного текста ещё требуется.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-base-cheat",
+      "set": "cleric",
+      "en": "Cheat!",
+      "name": "Чит!",
+      "type": "special",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://munchkin.game/gameplay/faq/",
+      "implementedDescription": "Вне своего боя прикрепи к одной своей шмотке. Для неё игнорируются ограничения расы, класса, пола, рук, размера и слота. Чит сбрасывается вместе со шмоткой.",
+      "rulesNote": "Реализованы отдельный эффект и проверки взаимодействий. Различия редакций и непроверенные тексты отмечены в reference/rules/base-progress.md.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-cleric-class",
+      "set": "cleric",
+      "en": "Cleric",
+      "name": "Клирик",
+      "type": "class",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Против нежити: до 3 сбросов за бой, каждый даёт +3. Воскрешение: вместо открытой двери возьми верхнюю карту сброса дверей, заплатив картой из руки.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-dwarf",
+      "set": "cleric",
+      "en": "Dwarf",
+      "name": "Дварф",
+      "type": "race",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Можно оставить 6 карт в руке в конце хода. Ограничения на большие шмотки сняты.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-elf",
+      "set": "cleric",
+      "en": "Elf",
+      "name": "Эльф",
+      "type": "race",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "+1 к смывке. За помощь получает по уровню за каждого убитого монстра; так можно победить!",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-half-breed",
+      "set": "cleric",
+      "en": "Half-Breed",
+      "name": "Полукровка",
+      "type": "multirace",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Можно иметь две разные расы. Сначала нужна хотя бы одна раса.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-halfling",
+      "set": "cleric",
+      "en": "Halfling",
+      "name": "Хафлинг",
+      "type": "race",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Первую выбранную шмотку за ход можно продать вдвое дороже. После неудачной смывки можно сбросить карту и перебросить кубик.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-orc",
+      "set": "cleric",
+      "en": "Orc",
+      "name": "Орк",
+      "type": "race",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Может отменить направленное на него проклятие потерей 1 уровня, кроме первого. Если побеждает без помощника с перевесом больше 10, получает дополнительный уровень.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-super-munchkin",
+      "set": "cleric",
+      "en": "Super Munchkin",
+      "name": "Суперманчкин",
+      "type": "multiclass",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Можно иметь два разных класса. Сначала нужен хотя бы один класс.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-thief",
+      "set": "cleric",
+      "en": "Thief",
+      "name": "Вор",
+      "type": "class",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Подрезка: сбрось карту, чтобы дать −2 чужой стороне в бою, один раз на каждого бойца. Воровство вне боя: сбрось карту, брось 4–6 и укради небольшую шмотку; иначе −1 уровень.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-axe-undead",
+      "set": "cleric",
+      "en": "Undead",
+      "name": "Нежить",
+      "type": "enhancer",
+      "deck": "doors",
+      "rulesStatus": "partial",
+      "rulesSource": "https://slotobzor.com/wp-content/uploads/2017/11/Nastolnaya-igra-Manchkin-2-Dikij-Topor.pdf",
+      "implementedDescription": "+5 к силе одного монстра, +2 к его сокровищам. Делает монстра нежитью; уже к нежити неприменима.",
+      "rulesNote": "Параметры и эффект сверены по изображению старой карты. Применены известные поправки 2010+; актуальная английская редакция требует отдельной сверки.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-warrior",
+      "set": "cleric",
+      "en": "Warrior",
+      "name": "Воин",
+      "type": "class",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "В ничьей побеждает сторона воина. Ярость: сбрось до 3 карт за бой, каждая даёт +1.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-wizard",
+      "set": "cleric",
+      "en": "Wizard",
+      "name": "Волшебник",
+      "type": "class",
+      "deck": "doors",
+      "rulesStatus": "not-classified",
+      "rulesSource": null,
+      "implementedDescription": "Зачарование: сбрось всю руку (минимум 3 карты), убери одного монстра и получи его сокровища после победы над остальными. Уровня за него нет. Полёт: после неудачной смывки до 3 сброшенных карт дают по +1 к броску.",
+      "rulesNote": null,
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-base-hireling",
+      "set": "cleric",
+      "en": "Hireling",
+      "name": "Наёмничек",
+      "type": "hireling",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://munchkin.game/gameplay/faq/",
+      "implementedDescription": "+1 к силе. Несёт одну шмотку, игнорируя её ограничения. При потере наёмника шмотка тоже теряется. Можно пожертвовать им для смывки от одного монстра. Можно пожертвовать для смывки от одного монстра.",
+      "rulesNote": "Реализованы отдельный эффект и проверки взаимодействий. Различия редакций и непроверенные тексты отмечены в reference/rules/base-progress.md.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-base-loaded-die",
+      "set": "cleric",
+      "en": "Loaded Die",
+      "name": "Читёрский кубик",
+      "type": "special",
+      "deck": "treasures",
+      "rulesStatus": "partial",
+      "rulesSource": "https://munchkin.game/gameplay/errata/",
+      "implementedDescription": "После своего броска замени выпавшее число любым от 1 до 6. Чужой бросок менять нельзя. Одноразовая шмотка.",
+      "rulesNote": "Механика реализована по доступным транскрипциям. Полная сверка печатного текста ещё требуется.",
+      "publisherMembershipConfirmed": true
+    },
+    {
+      "id": "cleric-copy-base-wishing-ring",
+      "set": "cleric",
       "en": "Wishing Ring",
       "name": "Кольцо желания",
       "type": "special",
@@ -14176,9 +15591,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-barrel-of-monkeys"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14188,9 +15607,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-big-honking-sword-of-character-whupping"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14200,9 +15623,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-bobble-head"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14212,9 +15639,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-base-cheat"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14224,9 +15655,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-cleric-class"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14236,9 +15671,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-clerical-error"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14248,9 +15687,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-dwarven-ale"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14260,9 +15703,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-dying-curse"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14272,9 +15719,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-exploding-kneecaps"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14284,9 +15735,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-hungry-backpack"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14296,9 +15751,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-temporary-amnesia"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14308,9 +15767,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-tourist-trap"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14320,9 +15783,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-curse-trip-over-your-own-chest"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14332,9 +15799,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-dopplegangsters"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14344,9 +15815,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-dryad"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14356,9 +15831,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-dwarf"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14368,9 +15847,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-elf"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14380,9 +15863,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-filthy-geats"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14392,9 +15879,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-filthy-rich"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14404,9 +15895,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-fowl-fiend"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14416,9 +15911,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric--from-hell"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14444,9 +15943,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-goldfish"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14456,9 +15959,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-gothyanki"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14468,9 +15975,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-gummi-golem"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14480,9 +15991,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-half-breed"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14492,9 +16007,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-halfling"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14504,9 +16023,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-kali"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14516,9 +16039,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-kamikaze-kobolds"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14528,9 +16055,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-lord-yahoo"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14540,9 +16071,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-male-chauvinist-pig"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14552,9 +16087,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-medusa"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14564,9 +16103,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-monsters-are-busy"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14576,9 +16119,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-orc"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14588,9 +16135,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-over-bear"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14600,9 +16151,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-pack-rat"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14612,9 +16167,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-perfectly-ordinary-bunny-rabbit"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14624,9 +16183,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-poison-ivy-kudzu-flytrap"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14636,9 +16199,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-rapier-twit"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14648,9 +16215,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-redneck-tree"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14660,9 +16231,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-resident-weevil"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14672,9 +16247,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-seven-year-lich"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14684,9 +16263,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-stick-figure"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14696,9 +16279,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-super-munchkin"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14724,9 +16311,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-the-dead-sea-trolls"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14736,9 +16327,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-thief"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14748,9 +16343,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-typographical-error"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14760,9 +16359,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-axe-undead"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14772,9 +16375,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-underdressed"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14784,9 +16391,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-very-depressed"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14812,9 +16423,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-warrior"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14824,9 +16439,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-wizard"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "not-classified"
+      ]
     },
     {
       "set": "cleric",
@@ -14836,9 +16455,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-awful-socks"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14848,9 +16471,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-big-fat-lyre"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14860,9 +16487,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-blessed"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14872,9 +16503,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-casting-couch"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14900,9 +16535,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-convenient-handles"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14912,9 +16551,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-deus-ex-machinegun"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14924,9 +16567,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-duck-of-many-things"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14936,9 +16583,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-dwarf-tossing"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14948,9 +16599,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-fake-ears"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14960,9 +16615,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-feline-intervention"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14972,9 +16631,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-foot-mounted-mace"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14984,9 +16647,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-freudian-slippers"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -14996,9 +16663,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-ghoul-lash"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15008,9 +16679,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-gnomex-suit"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15020,9 +16695,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-base-hireling"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15032,9 +16711,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-hot-pepper-sauce"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15044,9 +16727,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-illustrate-your-character-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15056,9 +16743,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-joy-buzzer"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15068,9 +16759,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-liquid-wench"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15080,9 +16775,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-base-loaded-die"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15092,9 +16791,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-magnificent-hat"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15104,9 +16807,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-monster-chow"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15116,9 +16823,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-oil-of-boiling"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15128,9 +16839,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-one-size-fits-all"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15140,9 +16855,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-poisoned"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15152,9 +16871,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-potion-of-apathy"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15164,9 +16887,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-remember-the-gm-s-birthday-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15176,9 +16903,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-restraining-order"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15188,9 +16919,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-rewrite-that-dirty-old-character-sheet-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15200,9 +16935,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-royal-oil"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15212,9 +16951,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-semi-final-strike"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15224,9 +16967,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-senseless-act-of-kindness-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15236,9 +16983,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-shiny-dice-spinning-spinning-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15248,9 +16999,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-slay-bells"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15276,9 +17031,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-steal-the-credit-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15288,9 +17047,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-take-me-take-me"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15300,9 +17063,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-tasty-pie"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15312,9 +17079,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-the-dungeon-casino"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15324,9 +17095,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-the-occasionally-reliable-amulet"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15336,9 +17111,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-the-other-ring"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15348,9 +17127,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-threaten-to-switch-systems-gual"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15360,9 +17143,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-two-handed-sword"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15372,9 +17159,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-vorpal-blade"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "cleric",
@@ -15384,9 +17175,13 @@
       "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
       "customizationOnly": false,
       "printedCopies": 1,
-      "definitionIds": [],
-      "present": false,
-      "rulesStatuses": []
+      "definitionIds": [
+        "cleric-copy-base-wishing-ring"
+      ],
+      "present": true,
+      "rulesStatuses": [
+        "partial"
+      ]
     },
     {
       "set": "munchkin-4-the-need-for-steed",

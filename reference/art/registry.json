@@ -17,15 +17,15 @@
     }
   },
   "summary": {
-    "readyImages": 252,
-    "coveredCardDefinitions": 273,
+    "readyImages": 276,
+    "coveredCardDefinitions": 312,
     "archivedVariants": 3,
-    "pendingUniqueCards": 1202,
-    "totalUniqueCards": 1454,
-    "playableUniqueCards": 486,
-    "pendingPlayableCards": 234,
-    "publishedListRecords": 1404,
-    "runtimeBytes": 16799753
+    "pendingUniqueCards": 1257,
+    "totalUniqueCards": 1533,
+    "playableUniqueCards": 566,
+    "pendingPlayableCards": 290,
+    "publishedListRecords": 1628,
+    "runtimeBytes": 18578714
   },
   "setCoverage": [
     {
@@ -41,22 +41,22 @@
     {
       "id": "axe",
       "name": "Дикий топор",
-      "scope": "local-sample",
+      "scope": "publisher-list",
       "ready": 102,
-      "pending": 0,
-      "total": 102,
+      "pending": 1,
+      "total": 103,
       "playable": 102,
       "playableReady": 102
     },
     {
       "id": "cleric",
       "name": "Клирические ошибки",
-      "scope": "local-sample",
-      "ready": 6,
-      "pending": 2,
-      "total": 8,
-      "playable": 8,
-      "playableReady": 6
+      "scope": "publisher-list",
+      "ready": 45,
+      "pending": 58,
+      "total": 103,
+      "playable": 103,
+      "playableReady": 45
     },
     {
       "id": "munchkin-4-the-need-for-steed",
@@ -854,7 +854,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Hydrant",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Сердитый пожарный гидрант устроил потоп в подземелье.",
@@ -893,7 +901,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Tentacle Demon",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Обидчивый щупальцевый демон запутался в собственных щупальцах и чашках.",
@@ -932,7 +948,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Teddy Bear",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Плюшевый мишка с деревянным мечом и слишком большой кастрюлей на голове.",
@@ -971,7 +995,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Grassy Gnoll",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Травяной гнолл с садовыми ножницами и ромашкой в причёске.",
@@ -1010,7 +1042,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Tequila Mockingbird",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Текиловая пересмешница в огромном сомбреро едва удерживает равновесие.",
@@ -1049,7 +1089,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Bad Ass",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Невероятно упрямый осёл перекрыл дверь и отказывается двигаться.",
@@ -1088,7 +1136,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Auntie Paladin",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Тётушка-паладин вооружилась священной скалкой и щитом-противнем.",
@@ -1127,7 +1183,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Unnatural Axe",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-25",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Самодовольный Дикий топор с кривой рукоятью и кокетливым бантиком.",
@@ -1265,6 +1329,13 @@
           "set": "axe",
           "type": "class",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-warrior",
+          "name": "Воин",
+          "set": "cleric",
+          "type": "class",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1274,6 +1345,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Warrior",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Warrior",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1340,6 +1425,13 @@
           "set": "axe",
           "type": "class",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-wizard",
+          "name": "Волшебник",
+          "set": "cleric",
+          "type": "class",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1349,6 +1441,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Wizard",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Wizard",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1408,6 +1514,13 @@
           "set": "axe",
           "type": "class",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-cleric-class",
+          "name": "Клирик",
+          "set": "cleric",
+          "type": "class",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1417,6 +1530,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Cleric",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Cleric",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1476,6 +1603,13 @@
           "set": "axe",
           "type": "class",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-thief",
+          "name": "Вор",
+          "set": "cleric",
+          "type": "class",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1485,6 +1619,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Thief",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Thief",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1540,6 +1688,13 @@
         }
       ],
       "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Bard",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 5
+        },
         {
           "set": "munchkin-4-the-need-for-steed",
           "printedName": "Bard",
@@ -1598,6 +1753,13 @@
           "set": "axe",
           "type": "race",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-dwarf",
+          "name": "Дварф",
+          "set": "cleric",
+          "type": "race",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1607,6 +1769,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Dwarf",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Dwarf",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1673,6 +1849,13 @@
           "set": "axe",
           "type": "race",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-elf",
+          "name": "Эльф",
+          "set": "cleric",
+          "type": "race",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1682,6 +1865,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Elf",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Elf",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1752,6 +1949,13 @@
       ],
       "catalogMembership": [
         {
+          "set": "cleric",
+          "printedName": "Gnome",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 5
+        },
+        {
           "set": "munchkin-4-the-need-for-steed",
           "printedName": "Gnome",
           "section": "Doors (78)",
@@ -1816,6 +2020,13 @@
           "set": "axe",
           "type": "race",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-halfling",
+          "name": "Хафлинг",
+          "set": "cleric",
+          "type": "race",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -1825,6 +2036,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Halfling",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Halfling",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -1884,9 +2109,30 @@
           "set": "axe",
           "type": "race",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-orc",
+          "name": "Орк",
+          "set": "cleric",
+          "type": "race",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Orc",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 4
+        },
+        {
+          "set": "cleric",
+          "printedName": "Orc",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        },
         {
           "set": "munchkin-4-the-need-for-steed",
           "printedName": "Orc",
@@ -2782,6 +3028,13 @@
           "set": "axe",
           "type": "multiclass",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-super-munchkin",
+          "name": "Суперманчкин",
+          "set": "cleric",
+          "type": "multiclass",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -2791,6 +3044,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 2
+        },
+        {
+          "set": "axe",
+          "printedName": "Super Munchkin",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Super Munchkin",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -2871,6 +3138,13 @@
           "set": "axe",
           "type": "multirace",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-half-breed",
+          "name": "Полукровка",
+          "set": "cleric",
+          "type": "multirace",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -2880,6 +3154,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 2
+        },
+        {
+          "set": "axe",
+          "printedName": "Half-Breed",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Half-Breed",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -3004,6 +3292,20 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 3
+        },
+        {
+          "set": "axe",
+          "printedName": "Wandering Monster",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 2
+        },
+        {
+          "set": "cleric",
+          "printedName": "Wandering Monster",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 2
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -4683,6 +4985,13 @@
           "set": "axe",
           "type": "special",
           "deck": "treasures"
+        },
+        {
+          "id": "cleric-copy-base-loaded-die",
+          "name": "Читёрский кубик",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
         }
       ],
       "catalogMembership": [
@@ -4691,6 +5000,20 @@
           "printedName": "Loaded Die",
           "section": "Treasures (73)",
           "source": "https://munchkin.game/products/games/munchkin/",
+          "listedCopies": 1
+        },
+        {
+          "set": "axe",
+          "printedName": "Loaded Die",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 2
+        },
+        {
+          "set": "cleric",
+          "printedName": "Loaded Die",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
           "listedCopies": 1
         },
         {
@@ -7028,6 +7351,13 @@
           "set": "axe",
           "type": "special",
           "deck": "treasures"
+        },
+        {
+          "id": "cleric-copy-base-wishing-ring",
+          "name": "Кольцо желания",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
         }
       ],
       "catalogMembership": [
@@ -7037,6 +7367,20 @@
           "section": "Treasures (73)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 2
+        },
+        {
+          "set": "axe",
+          "printedName": "Wishing Ring",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Wishing Ring",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
         },
         {
           "set": "munchkin-4-the-need-for-steed",
@@ -7580,6 +7924,13 @@
           "set": "axe",
           "type": "special",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-base-cheat",
+          "name": "Чит!",
+          "set": "cleric",
+          "type": "special",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
@@ -7588,6 +7939,20 @@
           "printedName": "Cheat!",
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
+          "listedCopies": 1
+        },
+        {
+          "set": "axe",
+          "printedName": "Cheat!",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Cheat!",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
           "listedCopies": 1
         },
         {
@@ -7730,6 +8095,13 @@
           "set": "base",
           "type": "hireling",
           "deck": "treasures"
+        },
+        {
+          "id": "cleric-copy-base-hireling",
+          "name": "Наёмничек",
+          "set": "cleric",
+          "type": "hireling",
+          "deck": "treasures"
         }
       ],
       "catalogMembership": [
@@ -7738,6 +8110,13 @@
           "printedName": "Hireling",
           "section": "Treasures (73)",
           "source": "https://munchkin.game/products/games/munchkin/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Hireling",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
           "listedCopies": 1
         }
       ],
@@ -8686,6 +9065,13 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 1
+        },
+        {
+          "set": "axe",
+          "printedName": "Curse! Lose a Big Item",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
         }
       ],
       "generatedAt": "2026-10-26",
@@ -8740,6 +9126,13 @@
           "section": "Doors (95)",
           "source": "https://munchkin.game/products/games/munchkin/",
           "listedCopies": 2
+        },
+        {
+          "set": "axe",
+          "printedName": "Curse! Lose a Small Item",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
         }
       ],
       "generatedAt": "2026-10-27",
@@ -9157,7 +9550,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Cat Girl",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Взрослая рыжая девушка-кошка в зелёном костюме плутовки угрожает смешной метёлкой.",
@@ -9196,7 +9597,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Crawling Hand",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Ползучая синеватая рука с пятью пальцами заманивает искателя золотым кольцом.",
@@ -9235,7 +9644,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Frost Giant",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромный морозный великан зябко держит крошечную чашку рядом с маленькой свечой.",
@@ -9274,7 +9691,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Fungus",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Фиолетовый гриб-богатырь гордо тренируется с нелепо маленькой деревянной гантелью.",
@@ -9313,7 +9738,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Giant Cockroach",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Гигантский таракан в маленькой каске похитил рыцарский шлем и гордится добычей.",
@@ -9352,7 +9785,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Giant Skunk",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Пухлый гигантский скунс восседает на брошенных доспехах, разгоняя всех зелёными завитками запаха.",
@@ -9391,7 +9832,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Jabberwock",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Бирюзовый зубастый бармаглот в маленькой волшебной шляпе обиженно разглядывает сломанный тренировочный меч.",
@@ -9430,7 +9879,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Judge Fredd",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Суровый судья-рыцарь в огромном белом парике несёт молоток и конфискованный сундук.",
@@ -9469,7 +9926,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "M.T. Suit",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Пустой деловой костюм шагает сам по себе, а галстук изображает язык.",
@@ -9508,7 +9973,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Lust Monster",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Розовый рогатый монстр обнимает мешок золота и протягивает ему цветок.",
@@ -9547,7 +10020,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Monster The GM Made Up Himself",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Нелепый зелёный монстр собран из несовместимых частей и гордится собой.",
@@ -9586,7 +10067,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Moon Maidens",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Две лунные волшебницы в серебристых мантиях сердито чистят месяц метёлками.",
@@ -9625,7 +10114,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Piñata",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Радужная пиньята-ослик воинственно размахивает своей палкой, рассыпая конфеты.",
@@ -9664,7 +10161,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Plague Rats",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Три чумные крысы в лоскутных капюшонах торжественно везут зловонный кусок сыра.",
@@ -9703,7 +10208,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Psycho Squirrel",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Взъерошенная белка в шлеме из скорлупы защищает желудь огромной деревянной ложкой.",
@@ -9742,7 +10255,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Pterodactyl",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Бирюзовый птеродактиль в лётных очках запутался клювом в носке.",
@@ -9781,7 +10302,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Santa",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Сердитый Санта в красной шубе проверяет пустой мешок и выставляет уголь вместо подарков.",
@@ -9820,7 +10349,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Scary Clowns",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Два клоуна-скелета с нелепыми причёсками и пищащим резиновым цыплёнком.",
@@ -9859,7 +10396,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Snot Elemental",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Зелёный сопливый элементаль сморкается в крошечный платочек.",
@@ -9898,7 +10443,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "The Mighty Germ",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Крошечный усатый микроб в плаще силача поднимает пуговицу как штангу.",
@@ -9937,7 +10490,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "The Shadow Nose",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Призрачный фиолетовый летающий нос со светящимися глазами преследует монету.",
@@ -9976,7 +10537,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Thing With A Name So Long There's No Room For A Picture On the Card",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромное мохнатое нечто прячется за бесконечно длинным пустым свитком.",
@@ -10015,7 +10584,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Were-Turtle",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Черепаха-оборотень с клыками и пушистыми бакенбардами воет на крошечную луну.",
@@ -10054,7 +10631,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Funny-Looking Sword",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Нелепый орочий меч с кривым волнистым клинком и смешным набалдашником.",
@@ -10093,7 +10678,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Slug Thrower",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Деревянный слизнемёт выпускает довольного слизня в кожаном лётном шлеме.",
@@ -10132,7 +10725,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Tweezers of Terror",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромный эльфийский пинцет торжественно держит один крошечный волосок.",
@@ -10171,7 +10772,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Skull Helmet",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Черепной шлем с клыками стоит на подушке, а паучок выглядывает из глазницы.",
@@ -10210,7 +10819,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Sword of Slaying Everything Except Squid",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Испуганный меч с цельным клинком отклоняется от самодовольного кальмара.",
@@ -10250,7 +10867,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Scary False Teeth",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Вставная челюсть с клыками пугает собственную зубную щётку.",
@@ -10289,7 +10914,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Familiar",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Фиолетовый кот-фамильяр в колпаке заснул на раскрытой книге заклинаний.",
@@ -10328,7 +10961,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Raincoat",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Жёлтый дождевик на пустых доспехах отражает брызги волшебного зелья.",
@@ -10367,7 +11008,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Knight Light",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Маленький фонарик на рыцарском шлеме ослепляет самого любопытного мотылька.",
@@ -10406,7 +11055,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Fake Beard",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Рыжая накладная борода с роскошными усами маскирует маленький деревянный манекен.",
@@ -10445,7 +11102,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Bag of Caltrops",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Из потрёпанного мешка высыпались железные шипы, а ботинок опасливо обходит их.",
@@ -10484,7 +11149,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Barbecue Fork",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромная вилка для барбекю с сосиской выглядит как грозное оружие хафлинга.",
@@ -10523,7 +11196,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Blessed Mallet of St. Eeeeeeuuuuuuuuw",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Сияющая святая кувалда заставляет маленького призрака брезгливо зажать нос.",
@@ -10562,7 +11243,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Boomdagger",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Серебряный кинжал-бумеранг возвращается к кошельку по дуге.",
@@ -10601,7 +11290,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Cute Shoulder Dragon",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Крошечный дракончик на плече доспеха поджаривает зефир своим огоньком.",
@@ -10640,7 +11337,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Helm of Peripheral Vision",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Рыцарский шлем снабжён двумя нелепыми боковыми зеркальцами.",
@@ -10679,7 +11384,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Lawn Roller",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Тяжёлый газонный каток аккуратно раскатывает крошечный пучок травы в подземелье.",
@@ -10718,7 +11431,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Spiked Codpiece",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Шипастая деталь доспеха так грозна, что даже подушка под ней залатана.",
@@ -10757,7 +11478,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Coat of Arms",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Пальто с четырьмя рукавами одновременно держит чашку, щётку, меч и щит.",
@@ -10796,7 +11525,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Siege Engine",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Крошечная осадная машина приготовилась метнуть нелепо большой камень.",
@@ -10835,7 +11572,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Tinfoil Hat",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Смешная шапочка из фольги отражает фиолетовую молнию проклятия.",
@@ -10874,7 +11619,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Very Holy Book",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромная святая книга сияет так ярко, что её закладка надела тёмные очки.",
@@ -10913,7 +11666,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Potion of Flight",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Пузатый флакон с крылышками взлетел и оставил пробку на земле.",
@@ -10952,7 +11713,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Druid Fluid",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Лесное зелье прорастает веточками, а его пробка превратилась в жёлудь.",
@@ -10991,7 +11760,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Lemming Juice",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Три крошечных лемминга маршируют к стаканчику рядом с флаконом.",
@@ -11030,7 +11807,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Baby Oil",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Флакон масла оставил такую скользкую лужицу, что сапоги уехали в разные стороны.",
@@ -11069,7 +11854,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Your Shoe's Untied!",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Суровый рыцарь растерялся из-за огромного развязанного шнурка.",
@@ -11108,7 +11901,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Find A Map",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Искатель нашёл карту сокровищ, но держит её вверх ногами.",
@@ -11147,7 +11948,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Garage Sale",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "На прилавке подземелья продаются помятый шлем, треснувший щит и чайник с клыками.",
@@ -11186,7 +11995,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": ". . . of Doom!",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Обычная деревянная ложка обрела зловещее сияние и пугает мышонка.",
@@ -11225,7 +12042,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Itching Powder",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Порошок из баночки заставляет пустую кольчугу чесаться собственной щёткой.",
@@ -11264,7 +12089,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Potion of Cowardice",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Бутылочка зелья трусости сама прячется за крошечным щитом.",
@@ -11303,7 +12136,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Potion of Disbelief",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "От бирюзового зелья грозный монстр превращается в прозрачный контур.",
@@ -11342,7 +12183,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! Tiny Hands",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Могучий воин с крошечными ладонями безуспешно пытается поднять огромный топор.",
@@ -11381,7 +12230,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! B.O.",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Самодовольный искатель отпугнул даже муху облаком зелёного запаха.",
@@ -11420,7 +12277,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! Big Feet",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Удивлённый искатель вырос из сапог, а огромные ступни заняли почти весь пол.",
@@ -11459,7 +12324,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! Cursed Thingy",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 2
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Проклятый шлем вцепился в деревянный манекен и не желает сниматься.",
@@ -11498,7 +12371,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! Fool's Gold",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Сокровище оказалось блестящими фантиками и покрашенными камнями.",
@@ -11537,7 +12418,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! Generosity",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Воин щедро раздаёт своё снаряжение, оставшись в смешном стёганом поддоспешнике.",
@@ -11576,7 +12465,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! Necrophobia",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Рыцарь спрятался за щитом от крошечного призрака с ромашкой.",
@@ -11615,7 +12512,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Curse! New Edition Rules",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Новая книга правил упала на старую, подняв тучу пыли и кубики.",
@@ -11654,7 +12559,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Contemplate Your Navel (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Воин так увлёкся созерцанием пупка, что бабочка села ему на нос.",
@@ -11693,7 +12606,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Promise The GM You'll Stop Telling Him About Your Character (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Разговорчивый игрок запечатал рот и протягивает мастеру цветок примирения.",
@@ -11732,7 +12653,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Fold, Spindle, and Mutilate (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Грозный молоток и канцелярский штырь расправились с безобидным листом бумаги.",
@@ -11771,7 +12700,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Pay For The Pizza (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Рыцарская перчатка оплачивает пиццу горстью золотых монет.",
@@ -11810,7 +12747,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Unnecessary Roughness (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Варвар расколол орех огромной кувалдой и удивился результату.",
@@ -11849,7 +12794,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Wash The GM's Car (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Рыцарь старательно моет маленькую машину, всё вокруг в пене.",
@@ -11888,7 +12841,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Switch Character Sheets (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Два свитка с портретами мышонка и дракона тайком меняются местами.",
@@ -11927,7 +12888,15 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Trojan Horse",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Игрушечный деревянный конь прячет внутри довольного зелёного монстра.",
@@ -11966,7 +12935,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Annihilation",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Карта исчезает в крошечной чёрной дыре, оставляя только удивлённый уголок.",
@@ -12005,7 +12982,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Deck Of Too Many Things",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Из маленькой колоды вываливаются чайник, сапог, рыба и корона.",
@@ -12044,7 +13029,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Friendly",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Клыкастый монстр дружелюбно предлагает корзинку сокровищ с бантиком.",
@@ -12083,7 +13076,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Brood",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Пять маленьких зелёных монстриков выстроились за одним большим печеньем.",
@@ -12122,7 +13123,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Sleeping",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромный монстр спит на мешке сокровищ и обнимает плюшевого рыцаря.",
@@ -12159,9 +13168,30 @@
           "set": "axe",
           "type": "enhancer",
           "deck": "doors"
+        },
+        {
+          "id": "cleric-copy-axe-undead",
+          "name": "Нежить",
+          "set": "cleric",
+          "type": "enhancer",
+          "deck": "doors"
         }
       ],
       "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Undead",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        },
+        {
+          "set": "cleric",
+          "printedName": "Undead",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        },
         {
           "set": "munchkin-7-cheat-with-both-hands",
           "printedName": "Undead",
@@ -12208,7 +13238,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Dead",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Монстр театрально лежит лапами кверху, а муха проверяет его нос.",
@@ -12247,7 +13285,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Dead Broke",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Огромный монстр вытряхивает пустой кошелёк, откуда выпала только пуговица.",
@@ -12286,7 +13332,15 @@
           "deck": "doors"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "axe",
+          "printedName": "Mommy",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-2-unnatural-axe/",
+          "listedCopies": 1
+        }
+      ],
       "generatedAt": "2026-10-29",
       "tool": "image_gen.imagegen (built-in)",
       "alt": "Маленький монстрик позвал огромную маму, которая принесла ему забытый шарфик.",
@@ -12303,6 +13357,1134 @@
         "path": "public/assets/illustrations/axe-art-mommy-v1.jpg",
         "bytes": 69415,
         "sha256": "0df03eacba01f0be7c33810d767703520ef00f7ef4deb48a754a9465b7934a88",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-goldfish",
+      "version": "v1",
+      "status": "ready",
+      "en": "Goldfish",
+      "name": "Золотая рыбка",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-goldfish",
+          "name": "Золотая рыбка",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Goldfish",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Невозмутимая золотая рыбка в миске выпускает пузырьки, пока крошечный шлем лежит снаружи.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One plump bright orange goldfish with exactly two side fins and one tail, swimming smugly in a round glass fishbowl on a dungeon stool. A tiny abandoned knight helmet outside the bowl; bubbles suggest its unimpressed laughter. The little fish is the only character, full fishbowl visible.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-dc823642-52b5-4c6c-bd5c-2545d8c0236d.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-goldfish-v1.png",
+        "bytes": 3218743,
+        "sha256": "fe7b727cd10f743113ee0dae1eaee4fb2b5c11fbe290425f827658486c44f804",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-goldfish-v1.jpg",
+        "bytes": 77461,
+        "sha256": "1a1bb5550f17f24b495f2a2ff6be7282e1fca1c3bcf00dce2bedda35616b2660",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-rapier-twit",
+      "version": "v1",
+      "status": "ready",
+      "en": "Rapier Twit",
+      "name": "Задира с рапирой",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-rapier-twit",
+          "name": "Задира с рапирой",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Rapier Twit",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Самодовольный дуэлянт в нелепом перьевом берете демонстрирует тонкую рапиру.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One pompous lanky fantasy duelist in a purple doublet and absurdly large feathered beret. Exactly two arms: right hand holding one straight narrow rapier with a clearly attached cup guard, pointed safely upward, left hand theatrically on his chest. He smirks with an upturned nose, mismatched striped stockings and tiny shoes. Whole figure visible, no extra swords.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-3fd53d9c-9958-4931-8332-1a61916657ea.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-rapier-twit-v1.png",
+        "bytes": 3198957,
+        "sha256": "84e25a389ff8a70c0c4cc039472dcd355a152d757954ae006db5f0df3d35e287",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-rapier-twit-v1.jpg",
+        "bytes": 64822,
+        "sha256": "fa58c2b199971bbc978af720019f47aaf6abf75786db2d6291fa992d23ed317f",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-barrel-of-monkeys",
+      "version": "v1",
+      "status": "ready",
+      "en": "Barrel of Monkeys",
+      "name": "Бочка мартышек",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-barrel-of-monkeys",
+          "name": "Бочка мартышек",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Barrel of Monkeys",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Три озорные мартышки выглядывают из тесной деревянной бочки с украденным башмаком.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: Exactly three expressive brown cartoon monkeys crammed into one wooden barrel. The front monkey has two visible arms, one holding a single oversized stolen boot above the rim, the other grasping the barrel edge. Behind it only the heads of two other monkeys peek out, no additional arms or tails. Funny overcrowded faces, whole barrel visible.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-422e15f0-8e9f-4c13-a18e-5735e6b98c0f.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-barrel-of-monkeys-v1.png",
+        "bytes": 3268636,
+        "sha256": "4c1d6ff712ef975f27db16a64799fa2cc84e5fbb2be7ec6b55ddeefe33654fa0",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-barrel-of-monkeys-v1.jpg",
+        "bytes": 75581,
+        "sha256": "e8ce6ba20dcb2b3bbf19e5a85f24063dbe3038b1918c42246cdd3596e2bcb082",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-filthy-geats",
+      "version": "v1",
+      "status": "ready",
+      "en": "Filthy Geats",
+      "name": "Грязные вандалы",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-filthy-geats",
+          "name": "Грязные вандалы",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Filthy Geats",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Два чумазых варвара радостно несут украденные сапоги, сами стоя босиком в грязи.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: Exactly two grubby squat medieval barbarian vandals, barefoot in a mud puddle, each with exactly two arms and two legs. One holds one pair of stolen shiny boots together in both hands, the other points at the boots with one hand and rests the other on his belly. Ragged tunics and ridiculous unkempt hair, mud splashes, proud stupid grins. Clear separate silhouettes, no weapons.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-f7d83d6d-ba09-47f1-bd6b-bb33cec1c7b5.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-filthy-geats-v1.png",
+        "bytes": 3539263,
+        "sha256": "8fca0976dcabb3ed18d40f9d99324956da6cae6d8ea5d5380111c346225889dc",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-filthy-geats-v1.jpg",
+        "bytes": 95582,
+        "sha256": "aaa290a3af6a2b9bfe70fc71728b41b94a3151acc3a2fe07b2dd2e2c7dc1a5ba",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-fowl-fiend",
+      "version": "v1",
+      "status": "ready",
+      "en": "Fowl Fiend",
+      "name": "Куродемон",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-fowl-fiend",
+          "name": "Куродемон",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Fowl Fiend",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Рогатый куродемон с перепончатыми крыльями важно восседает на пустом шлеме.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One ridiculous demonic chicken: plump red-feathered chicken body, a yellow beak, two tiny curved horns, exactly two batlike wings instead of arms, exactly two chicken legs with clawed feet. It perches triumphantly on a battered empty knight helmet, wings spread, eyes officiously angry. Whole animal visible, no hands or extra limbs.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-9430184c-ec0f-4894-8b5f-b5fa93ef6fe2.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-fowl-fiend-v1.png",
+        "bytes": 3202984,
+        "sha256": "a247d683db02d8536317924a20de5369273b2a38fc8dc4c9c8dda79f9bbd00a3",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-fowl-fiend-v1.jpg",
+        "bytes": 69580,
+        "sha256": "7b2b49717fc8e1e8aec0c17ee85211b579abe3c46f904096d88d60208442f7d9",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-gothyanki",
+      "version": "v1",
+      "status": "ready",
+      "en": "Gothyanki",
+      "name": "Готьянки",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-gothyanki",
+          "name": "Готьянки",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Gothyanki",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Мрачный готический воин в чёрных латах с раздражением держит чрезмерно яркий зонтик.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One sullen original fantasy goth warrior with pale elongated face, pointy ears, black spiky armor, purple cape and dramatic dark eye makeup. Exactly two arms, one holding a ridiculously cheerful small pink parasol overhead, the other crossed over the chest. Two armored legs and boots visible. He scowls at the sunny parasol. No weapons, no insignia, simple parchment background.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-900cc6e4-9815-4c62-884b-03fe3a90653a.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-gothyanki-v1.png",
+        "bytes": 3194258,
+        "sha256": "28e9010cd21a95a8166c8fa09829cfc77da60d20ca92c384e3c40548135faaac",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-gothyanki-v1.jpg",
+        "bytes": 64090,
+        "sha256": "0358c723483f4a9c5f5a469c8b607e29e15ca252f691e51ebe6a786a00a81718",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-lord-yahoo",
+      "version": "v1",
+      "status": "ready",
+      "en": "Lord Yahoo",
+      "name": "Лорд Яху",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-lord-yahoo",
+          "name": "Лорд Яху",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Lord Yahoo",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Надменный лорд с огромным париком размахивает шляпой, запутавшись в собственной мантии.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One pompous round medieval fantasy lord with huge white curled wig, red velvet robe and gold trim. Exactly two arms: one hand flourishes a feathered hat, the other gathers up his excessively long robe. His two small shoes visibly trip over the hem, indignant face and raised eyebrow. Whole figure visible, simple parchment backdrop, no lettering or logos.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-0282546f-1bbf-4f5b-b709-0d7ba94876f2.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-lord-yahoo-v1.png",
+        "bytes": 3367027,
+        "sha256": "f64645d687df05f2c55eafefa8c6532209a069ed36beb8df74da90fe23f33261",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-lord-yahoo-v1.jpg",
+        "bytes": 80010,
+        "sha256": "cbfebc220ac5dc153ea65ecc6b07db8fa8828f30db5f91cb7a4f48c3e7eb9e1b",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-over-bear",
+      "version": "v1",
+      "status": "ready",
+      "en": "Over Bear",
+      "name": "Надмедведь",
+      "batch": "batch-2026-11-25-cleric-01",
+      "cards": [
+        {
+          "id": "cleric-over-bear",
+          "name": "Надмедведь",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Over Bear",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Огромный медведь с крошечными очками укоризненно смотрит сверху на пустой доспех.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One enormous upright brown bear looming over a comically tiny empty suit of plate armor on the ground. Bear has exactly two arms and two legs, one paw on its hip and the other pointing sternly down at the armor; tiny round spectacles on its nose and a patronizing smile. Full bear and armor visible with clear separation, size difference is the joke. No humans inside armor, no additional animals.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-04e0d28e-b627-4225-800b-bbd0b4976b92.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-over-bear-v1.png",
+        "bytes": 3234509,
+        "sha256": "d7949c578195c80e13eebf18f35e599bb50d7786e9a1c004edcc8d6ceb6f51d8",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-over-bear-v1.jpg",
+        "bytes": 69307,
+        "sha256": "a3f7eca6a801d1633a545bcc8f4b3ffc45f1b236d9e27dc9d56e32254e5b8cf2",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-poison-ivy-kudzu-flytrap",
+      "version": "v1",
+      "status": "ready",
+      "en": "Poison Ivy Kudzu Flytrap",
+      "name": "Кудзу — ядовитая мухоловка",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-poison-ivy-kudzu-flytrap",
+          "name": "Кудзу — ядовитая мухоловка",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Poison Ivy Kudzu Flytrap",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Огромная зубастая мухоловка в лианах смущённо выплёвывает пустой рыцарский шлем.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One giant carnivorous fantasy plant with a single broad green Venus-flytrap mouth lined with rounded teeth, spotted red inside. Exactly two leafy side branches curl outward from one thick stem. Tangled kudzu vines and ivy leaves at its base. One small empty knight helmet caught between the front teeth as if the plant bit something too crunchy; embarrassed crossed eyes above the mouth. Entire plant visible with breathing room, no humans, no human hands, no extra heads.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-85d4e27b-bb7e-4242-99fd-2a35bd766f1e.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-poison-ivy-kudzu-flytrap-v1.png",
+        "bytes": 3211302,
+        "sha256": "6eeac81f88824af2fcaeb2828bc2be85772dc9b66afd0507355cad7042832f7e",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-poison-ivy-kudzu-flytrap-v1.jpg",
+        "bytes": 80612,
+        "sha256": "9d0f799ad7a9d29e58b65f9f1170a577fd4304774ca5438225f2e2bd2c554b8e",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-resident-weevil",
+      "version": "v1",
+      "status": "ready",
+      "en": "Resident Weevil",
+      "name": "Обнаглый пшиц",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-resident-weevil",
+          "name": "Обнаглый пшиц",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Resident Weevil",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Самодовольный долгоносик в домашнем халате захватил маленький дом из ореховой скорлупы.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One smug cartoon weevil beetle, with a long curved snout, exactly two antennae, and exactly six clearly separated limbs: two forelimbs in the sleeves of a purple dressing gown, two middle limbs resting visibly on the armchair, two hindlegs in slippers. It sits in an oversized nutshell armchair beside a tiny walnut-shell house, one forelimb holding an acorn teacup, the other waving visitors away. Insect fantasy caricature, not a human or zombie, all body parts readable and whole subject visible.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-a131c574-1d8a-482c-99c6-377c7e703e15.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-resident-weevil-v1.png",
+        "bytes": 3497195,
+        "sha256": "c608db9099c946496b172dd55158439694d521db909eb1a1330fb13b2a9f8e48",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-resident-weevil-v1.jpg",
+        "bytes": 88122,
+        "sha256": "e19d659152761aaa73420be7788092e1af36e9706e61ff591c5883bfadaea30f",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-redneck-tree",
+      "version": "v1",
+      "status": "ready",
+      "en": "Redneck Tree",
+      "name": "Деревенщина",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-redneck-tree",
+          "name": "Деревенщина",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Redneck Tree",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Дерево-деревенщина в клетчатом жилете сердито охраняет свою грядку, подпирая бок ветвью.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One squat anthropomorphic oak tree with an expressive grumpy face in the trunk, exactly two thick branch arms, spreading root feet and leafy crown. A tiny blank straw hat on top, a red plaid vest around the trunk. One branch-hand on hip, the other points sternly at a tiny neat row of three mushrooms. Rural gardener joke, whole tree visible, no tools, no human limbs, no lettering.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-438af6e7-ac82-458c-abfc-48e67621fc45.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-redneck-tree-v1.png",
+        "bytes": 3484656,
+        "sha256": "1768ee6cd680377c8df77f36b5ba31b3a34b89fa91e61d8b2b1a221bb66d18fe",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-redneck-tree-v1.jpg",
+        "bytes": 84334,
+        "sha256": "4e9f137c941bbddfcf33eb36256299b1439b10086934338d423ec70e2fc76097",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-seven-year-lich",
+      "version": "v1",
+      "status": "ready",
+      "en": "Seven Year Lich",
+      "name": "Семилетняя мэрлич",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-seven-year-lich",
+          "name": "Семилетняя мэрлич",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Seven Year Lich",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Костлявый лич в потрёпанном халате тщетно чешет спину деревянной чесалкой.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One comical ancient skeletal lich wearing a tattered turquoise dressing gown with purple cuffs and a small crooked crown. Exactly two skeletal arms and two skeletal legs: one hand reaches behind his shoulder holding a simple wooden back-scratcher whose little rake end touches the middle of his back; other hand rests on his hip. He twists awkwardly with an exasperated eye-socket expression, whole figure visible. Sparse wisps of harmless purple magic, no gore, no extra bones or limbs.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-94d26a42-36e8-4b55-8048-271db90db590.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-seven-year-lich-v1.png",
+        "bytes": 3201217,
+        "sha256": "f67f0cfb6e2f1fe5581b50769b6697f26faa824f91bc6ddde57b1cee1c1c9a3f",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-seven-year-lich-v1.jpg",
+        "bytes": 70262,
+        "sha256": "943bb790278e34061e2450c52827f9dc6eb61d073c9efc2834c299cc111baf76",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-dead-sea-trolls",
+      "version": "v1",
+      "status": "ready",
+      "en": "The Dead Sea Trolls",
+      "name": "Мёртвоморские тролли",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-the-dead-sea-trolls",
+          "name": "Мёртвоморские тролли",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "The Dead Sea Trolls",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Два солёных тролля-нежити возмущённо дрейфуют в мелкой луже, прилипнув к спасательному кругу.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: Exactly two funny undead sea trolls with pale sea-green skin, broad lumpy noses, seaweed hair and patches of white salt crystals. Both squeezed into one oversized orange lifebuoy floating in a shallow blue brine puddle. Show two heads and exactly four arms, one pair belonging clearly to each troll, resting over the ring rim; legs entirely hidden below the water and ring, no extra limbs. One looks seasick, the other indignantly pinches his nose. No gore or text, whole lifebuoy visible.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-eaaffdf3-3670-4288-bd0d-44ca52b45f53.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-dead-sea-trolls-v1.png",
+        "bytes": 3258220,
+        "sha256": "555b7679ddf03055113d041718f155a7693cb8b4a00381c678c0b7edfb642b0d",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-dead-sea-trolls-v1.jpg",
+        "bytes": 81975,
+        "sha256": "d6cbb32247282b2b046958b1e3000bae1fc0bfe180342cea3ef96e07fc1f108c",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-male-chauvinist-pig",
+      "version": "v1",
+      "status": "ready",
+      "en": "Male Chauvinist Pig",
+      "name": "Хряк-шовинист",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-male-chauvinist-pig",
+          "name": "Хряк-шовинист",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Male Chauvinist Pig",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Самодовольный хряк в жилетке и крошечной короне раздувает грудь перед пустым зеркалом.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One absurdly self-important male pink anthropomorphic pig in a burgundy waistcoat, bow tie and tiny golden crown balanced on one ear. Exactly two arms with cloven-hoof hands: one proudly holds a small oval hand mirror facing away from viewer, the other points to his own puffed-out chest. Exactly two short legs with hoof feet. Smug raised eyebrow, large curled moustache, curly tail. Whole figure visible, no writing or other characters.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-8b61dcdf-c0b7-4db2-aea2-3d85f99ce956.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-male-chauvinist-pig-v1.png",
+        "bytes": 3190001,
+        "sha256": "a309ca853513fcb3dd293de9749962c5b2b44cf14cc3f769ffcffe6d32a4a576",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-male-chauvinist-pig-v1.jpg",
+        "bytes": 64854,
+        "sha256": "8df3a1f22fb368e6dcd146c8a2e0857000fa0ca8fededb0d553e386c80379520",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-medusa",
+      "version": "v1",
+      "status": "ready",
+      "en": "Medusa",
+      "name": "Медуза",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-medusa",
+          "name": "Медуза",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Medusa",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Медуза в тёмных очках старается причесать шипящих змей, одна из которых держит бантик.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One humorous fantasy gorgon with a green-skinned human upper body, dark round sunglasses, purple tunic and exactly two arms. Five clearly distinct green snakes form her hair, each with one head and a continuous visible neck, no other heads. One snake wears a small pink bow and looks proud. Gorgon holds a single wide-tooth comb in one hand, the other hand palm-up in resignation. Lower body is one thick coiled snake tail rather than legs. Clear silhouette and simple clean composition, no mirror, no petrified people, no gore.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-f6d8b37d-a752-430c-a71c-f6b36adae090.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-medusa-v1.png",
+        "bytes": 3279695,
+        "sha256": "7650ecb557a0fad9b5867cbb5c4acffc8053339a4a6c982d76589e6edcc5e60a",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-medusa-v1.jpg",
+        "bytes": 78168,
+        "sha256": "0afe20412473478a3a20bdb14b31baa19170bf884b7aaabba6a8c1a8a14b93b8",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-stick-figure",
+      "version": "v1",
+      "status": "ready",
+      "en": "Stick Figure",
+      "name": "Палочник",
+      "batch": "batch-2026-11-25-cleric-02",
+      "cards": [
+        {
+          "id": "cleric-stick-figure",
+          "name": "Палочник",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Stick Figure",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Тонкий чернильный палочник с возмущённым лицом примеряет огромный объёмный шлем.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One deliberately flat black ink stick figure come to life on warm parchment: one round head with an indignant simple cartoon face, one thin straight torso, exactly two thin arms, exactly two thin legs. Its two hands hold the sides of a huge three-dimensional steel knight helmet balanced askew on its head. The helmet is comically far too wide for the tiny flat body; a tiny shadow under its feet highlights the contrast. Whole figure visible, no human muscle anatomy, no extra limbs or other characters.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-609240ec-8f83-4b28-9e6e-02e9ff6cc720.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-stick-figure-v1.png",
+        "bytes": 3142360,
+        "sha256": "469ee51e008640ab8344f5967e3879793daba669a8690b91fb147d8621653b4f",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-stick-figure-v1.jpg",
+        "bytes": 65609,
+        "sha256": "c125630f9773f9d2038b12db78227bcd6cf81d2dfd0ae3684b7a4daecbee558d",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-bobble-head",
+      "version": "v1",
+      "status": "ready",
+      "en": "Bobble-Head",
+      "name": "Трясоглав",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-bobble-head",
+          "name": "Трясоглав",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Bobble-Head",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Зелёный монстрик с огромной болтающейся головой на пружине тщетно старается её удержать.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One small green fantasy monster with an absurdly oversized round head mounted on one clearly visible short metal spring neck. Exactly two arms and two short legs, both hands raised beside the head trying to steady it without covering the spring. Head tilted sideways, comically dizzy eyes, huge pointy ears, little patched tunic and boots. Only two subtle curved motion marks beside the head, no duplicate heads. Whole figure visible, generous margin above head.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-33516e3f-20a1-489e-b444-b04b40043845.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-bobble-head-v1.png",
+        "bytes": 3073403,
+        "sha256": "d7c1352b36ddfa786eafd7f4471e63dd00b39fb1fafb358264840a92cc6624da",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-bobble-head-v1.jpg",
+        "bytes": 61784,
+        "sha256": "fa39b06413fef7ad1bc1e3115f443c03a9761f9e446303261e17d84eb48877c4",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-dryad",
+      "version": "v1",
+      "status": "ready",
+      "en": "Dryad",
+      "name": "Дриада",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-dryad",
+          "name": "Дриада",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Dryad",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Лесная дриада превращает кончик волшебной палочки в листочки, с улыбкой вернув её владельцу.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One whimsical adult fantasy dryad with warm bark-brown skin, leafy emerald hair, a modest flowing dress made of layered green leaves, exactly two arms and two legs. In one hand she holds a single short wooden magic wand which has sprouted three fresh leaves at its tip; the other hand rests on her hip. Amused knowing smile, a small empty purple wizard hat lies at her feet. Whole figure visible, no other people, no extra branch arms, no text.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-69c66d71-c8fc-4605-bd5f-1f58fa2370f3.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-dryad-v1.png",
+        "bytes": 3076093,
+        "sha256": "3c375400edb5e64c153fb26dd04579ad90e99db71e9a82c6c3f1d19ebf5b7c5b",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-dryad-v1.jpg",
+        "bytes": 66810,
+        "sha256": "5caeb19f657233ceda43dddba628f8dfcb447a6d202ff898be6e2366f99946fc",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-dopplegangsters",
+      "version": "v1",
+      "status": "ready",
+      "en": "Dopplegangsters",
+      "name": "Доппельгангстеры",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-dopplegangsters",
+          "name": "Доппельгангстеры",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Dopplegangsters",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Два одинаковых гангстера-монстрика пытаются украсть друг у друга кошельки.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: Exactly two identical squat purple fantasy monster gangsters with round snouts, small tusks, pinstriped waistcoats and dark fedoras. They stand back to back, each with exactly two arms and two legs. Each has one hand on his own chest and the other reaching behind his back to hold the OTHER monster's coin purse; keep the two reaching arms visibly separate at different heights, not intertwined. Both look smugly away, unaware of the mutual theft. Two purses total, no weapons, full figures visible.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-432c935e-dc38-4eb8-8b67-29403a53d011.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-dopplegangsters-v1.png",
+        "bytes": 3378564,
+        "sha256": "601d28e1ec16044a6121c772d08cd28cf1b69203690992493054702349763b3d",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-dopplegangsters-v1.jpg",
+        "bytes": 77018,
+        "sha256": "b8cb28a56f6132aad9c1ab29ae5d7dff68977fb23f8d1bf89daddbf945106c4d",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-gummi-golem",
+      "version": "v1",
+      "status": "ready",
+      "en": "Gummi Golem",
+      "name": "Жвачный голем",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-gummi-golem",
+          "name": "Жвачный голем",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Gummi Golem",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Прозрачный янтарный голем с прилипшим к животу сапогом растерянно разводит липкие руки.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One huge translucent amber-yellow gummy-candy golem with rounded bear-like ears, chunky torso, exactly two thick arms and two thick legs, glossy jelly highlights and bubbles visible inside. A single empty knight boot stuck firmly to the front of its belly, sole facing out. Golem spreads its two empty hands in helpless confusion, embarrassed little smile, two short sticky threads stretch only between its hands and its own sides. Whole figure visible, simple parchment background, no candy wrappers or text.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-f1f0459c-c776-4435-bc93-b48b0e8930b9.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-gummi-golem-v1.png",
+        "bytes": 3085377,
+        "sha256": "2d6dfb0b3bcd67974bda2d9e30d6126174e9758b9cc4c39acd385700b9afafc3",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-gummi-golem-v1.jpg",
+        "bytes": 68792,
+        "sha256": "c70a714f52ce4c88f45b2928233f6adec7aaf923945049264e959a142f18c158",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-kali",
+      "version": "v1",
+      "status": "ready",
+      "en": "Kali",
+      "name": "Кали",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-kali",
+          "name": "Кали",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Kali",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Синяя четырёхрукая воительница уверенно держит меч и щит, одновременно обмахиваясь веером и попивая чай.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One powerful dignified blue-skinned adult fantasy warrior goddess inspired by Kali, standing in a confident balanced pose. Exactly FOUR arms, all clearly separated: upper left holds one curved sword pointing upward, upper right holds one small round shield, lower left holds a tiny teacup near her waist, lower right holds a decorative folding fan. Exactly two legs visible under a modest red and gold outfit, gold crown and jewelry, long black hair, calm raised eyebrow. Humorous multitasking, no gore, severed heads, skulls, religious text, extra arms or other characters. Whole figure visible with generous margins.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-c4a129b1-f061-4d34-b92d-70e222c29161.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-kali-v1.png",
+        "bytes": 3063669,
+        "sha256": "a370eaa8231e7a42e8f4a2cfa5b1843ddadeb115f791239b74cc708d3617f20b",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-kali-v1.jpg",
+        "bytes": 74611,
+        "sha256": "90e79925b7a839f6a03834a07c9501195b98d770a25d5f1850b09f35600036d0",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-kamikaze-kobolds",
+      "version": "v1",
+      "status": "ready",
+      "en": "Kamikaze Kobolds",
+      "name": "Кобольды-камикадзе",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-kamikaze-kobolds",
+          "name": "Кобольды-камикадзе",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Kamikaze Kobolds",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Два перепуганных кобольда тащат одну слишком большую бочку с комически коротким фитилём.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: Exactly two small scaly orange fantasy kobolds with pointed ears and long snouts carry one enormous round wooden cartoon powder barrel between them. Each kobold has exactly two arms gripping its own side of the barrel and two short legs with feet clearly visible below; no extra hands. They wear leather vests and oversized cooking-pot helmets, look nervously at one very short sputtering fuse on top of the barrel. Tiny harmless sparks only, no explosion, no injuries, no instructions or lettering. Whole pair and barrel visible, simple parchment.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-338b8a64-578f-4d86-a2b4-5648aff9f1e6.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-kamikaze-kobolds-v1.png",
+        "bytes": 3066113,
+        "sha256": "247ba85ebb69f12f0526d1ed41a0462846cf18facc68720b83e3ef988a065e5d",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-kamikaze-kobolds-v1.jpg",
+        "bytes": 71941,
+        "sha256": "f4a4eac21656414f0ce1f6f8fd6996192314b886cd16f9553444eeb3af6cbc1d",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-pack-rat",
+      "version": "v1",
+      "status": "ready",
+      "en": "Pack Rat",
+      "name": "Запасюк",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-pack-rat",
+          "name": "Запасюк",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Pack Rat",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Запасливая крыса с огромным рюкзаком сокровищ предлагает на выбор две разные блестящие вещи.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One scruffy gray anthropomorphic pack rat with a long pink tail, exactly two arms and two legs. Enormous overstuffed backpack behind its shoulders, containing a clearly separate rolled blanket, a small empty helmet and a wooden spoon. Rat holds out one shiny gold goblet in one hand and one small blue jewel in the other, inviting an impossible choice, shrewd friendly smile. Tiny spectacles perched on its long nose. Full body and backpack visible, no extra arms, minimal clutter and no text.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-6cfb774b-3029-47fb-b257-2efdfc8fd1d3.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-pack-rat-v1.png",
+        "bytes": 3381804,
+        "sha256": "fff0464d7ec8f3c2ba5db7fbc5587300f6a0e26305734a2f0e578e14244c7a21",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-pack-rat-v1.jpg",
+        "bytes": 81028,
+        "sha256": "86cf23439a02f67cd742424826a71f0a84548e66262d1b2027e6f857633ab9af",
+        "format": "JPEG",
+        "width": 384,
+        "height": 384,
+        "quality": 80
+      }
+    },
+    {
+      "id": "cleric-art-ordinary-bunny",
+      "version": "v1",
+      "status": "ready",
+      "en": "Perfectly Ordinary Bunny Rabbit",
+      "name": "Абсолютно обычный кролик",
+      "batch": "batch-2026-11-25-cleric-03",
+      "cards": [
+        {
+          "id": "cleric-perfectly-ordinary-bunny-rabbit",
+          "name": "Абсолютно обычный кролик",
+          "set": "cleric",
+          "type": "monster",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Perfectly Ordinary Bunny Rabbit",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "generatedAt": "2026-11-25",
+      "tool": "image_gen.imagegen (built-in)",
+      "alt": "Невинный белый кролик жуёт морковку, отбрасывая пугающе зубастую тень.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One small fluffy white bunny rabbit sitting innocently on parchment-colored ground with two long ears, two front paws holding one orange carrot, two hind feet tucked beside its round body, one tiny round tail. Sweet wide eyes and a tiny smile, no blood or weapons. Behind it on the ground is a single exaggerated dark shadow shaped like the same rabbit but with a large jagged-toothed grin; the shadow is flat and clearly connected to the bunny, not another creature. Funny contrast between harmless rabbit and ominous shadow, full subject visible.",
+      "sourceCachePath": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-02b1b5b2-f394-4c95-b433-5da4f19df899.png",
+      "original": {
+        "path": "reference/art/originals/cleric-art-ordinary-bunny-v1.png",
+        "bytes": 3174027,
+        "sha256": "aa0ea414c6d20fdafc4ed123fbd7a444e4741b7009ca8d69581fd8add6ac571e",
+        "width": 1254,
+        "height": 1254
+      },
+      "runtime": {
+        "path": "public/assets/illustrations/cleric-art-ordinary-bunny-v1.jpg",
+        "bytes": 66608,
+        "sha256": "5ef93d23eb8c90d994ef67d10fc661e00438300510013cb9cebc28ec84c40430",
         "format": "JPEG",
         "width": 384,
         "height": 384,

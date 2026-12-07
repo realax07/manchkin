@@ -542,6 +542,7 @@
           }
         ],
         "undead": false,
+        "plant": true,
         "copies": 1,
         "printedPower": 5,
         "printedReward": 2

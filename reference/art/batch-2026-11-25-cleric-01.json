@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-25",
+  "status": "completed",
+  "tool": "image_gen.imagegen (built-in)",
+  "scope": "Clerical Errors illustrations, batch 01, eight monsters",
+  "jobs": [
+    {
+      "id": "cleric-art-goldfish",
+      "en": "Goldfish",
+      "name": "Золотая рыбка",
+      "alt": "Невозмутимая золотая рыбка в миске выпускает пузырьки, пока крошечный шлем лежит снаружи.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One plump bright orange goldfish with exactly two side fins and one tail, swimming smugly in a round glass fishbowl on a dungeon stool. A tiny abandoned knight helmet outside the bowl; bubbles suggest its unimpressed laughter. The little fish is the only character, full fishbowl visible.",
+      "file": "assets/illustrations/cleric-art-goldfish-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-dc823642-52b5-4c6c-bd5c-2545d8c0236d.png"
+    },
+    {
+      "id": "cleric-art-rapier-twit",
+      "en": "Rapier Twit",
+      "name": "Задира с рапирой",
+      "alt": "Самодовольный дуэлянт в нелепом перьевом берете демонстрирует тонкую рапиру.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One pompous lanky fantasy duelist in a purple doublet and absurdly large feathered beret. Exactly two arms: right hand holding one straight narrow rapier with a clearly attached cup guard, pointed safely upward, left hand theatrically on his chest. He smirks with an upturned nose, mismatched striped stockings and tiny shoes. Whole figure visible, no extra swords.",
+      "file": "assets/illustrations/cleric-art-rapier-twit-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-3fd53d9c-9958-4931-8332-1a61916657ea.png"
+    },
+    {
+      "id": "cleric-art-barrel-of-monkeys",
+      "en": "Barrel of Monkeys",
+      "name": "Бочка мартышек",
+      "alt": "Три озорные мартышки выглядывают из тесной деревянной бочки с украденным башмаком.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: Exactly three expressive brown cartoon monkeys crammed into one wooden barrel. The front monkey has two visible arms, one holding a single oversized stolen boot above the rim, the other grasping the barrel edge. Behind it only the heads of two other monkeys peek out, no additional arms or tails. Funny overcrowded faces, whole barrel visible.",
+      "file": "assets/illustrations/cleric-art-barrel-of-monkeys-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-422e15f0-8e9f-4c13-a18e-5735e6b98c0f.png"
+    },
+    {
+      "id": "cleric-art-filthy-geats",
+      "en": "Filthy Geats",
+      "name": "Грязные вандалы",
+      "alt": "Два чумазых варвара радостно несут украденные сапоги, сами стоя босиком в грязи.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: Exactly two grubby squat medieval barbarian vandals, barefoot in a mud puddle, each with exactly two arms and two legs. One holds one pair of stolen shiny boots together in both hands, the other points at the boots with one hand and rests the other on his belly. Ragged tunics and ridiculous unkempt hair, mud splashes, proud stupid grins. Clear separate silhouettes, no weapons.",
+      "file": "assets/illustrations/cleric-art-filthy-geats-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-f7d83d6d-ba09-47f1-bd6b-bb33cec1c7b5.png"
+    },
+    {
+      "id": "cleric-art-fowl-fiend",
+      "en": "Fowl Fiend",
+      "name": "Куродемон",
+      "alt": "Рогатый куродемон с перепончатыми крыльями важно восседает на пустом шлеме.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One ridiculous demonic chicken: plump red-feathered chicken body, a yellow beak, two tiny curved horns, exactly two batlike wings instead of arms, exactly two chicken legs with clawed feet. It perches triumphantly on a battered empty knight helmet, wings spread, eyes officiously angry. Whole animal visible, no hands or extra limbs.",
+      "file": "assets/illustrations/cleric-art-fowl-fiend-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-9430184c-ec0f-4894-8b5f-b5fa93ef6fe2.png"
+    },
+    {
+      "id": "cleric-art-gothyanki",
+      "en": "Gothyanki",
+      "name": "Готьянки",
+      "alt": "Мрачный готический воин в чёрных латах с раздражением держит чрезмерно яркий зонтик.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One sullen original fantasy goth warrior with pale elongated face, pointy ears, black spiky armor, purple cape and dramatic dark eye makeup. Exactly two arms, one holding a ridiculously cheerful small pink parasol overhead, the other crossed over the chest. Two armored legs and boots visible. He scowls at the sunny parasol. No weapons, no insignia, simple parchment background.",
+      "file": "assets/illustrations/cleric-art-gothyanki-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-900cc6e4-9815-4c62-884b-03fe3a90653a.png"
+    },
+    {
+      "id": "cleric-art-lord-yahoo",
+      "en": "Lord Yahoo",
+      "name": "Лорд Яху",
+      "alt": "Надменный лорд с огромным париком размахивает шляпой, запутавшись в собственной мантии.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One pompous round medieval fantasy lord with huge white curled wig, red velvet robe and gold trim. Exactly two arms: one hand flourishes a feathered hat, the other gathers up his excessively long robe. His two small shoes visibly trip over the hem, indignant face and raised eyebrow. Whole figure visible, simple parchment backdrop, no lettering or logos.",
+      "file": "assets/illustrations/cleric-art-lord-yahoo-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-0282546f-1bbf-4f5b-b709-0d7ba94876f2.png"
+    },
+    {
+      "id": "cleric-art-over-bear",
+      "en": "Over Bear",
+      "name": "Надмедведь",
+      "alt": "Огромный медведь с крошечными очками укоризненно смотрит сверху на пустой доспех.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subjects with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Anatomically clear separate limbs and objects. Subject: One enormous upright brown bear looming over a comically tiny empty suit of plate armor on the ground. Bear has exactly two arms and two legs, one paw on its hip and the other pointing sternly down at the armor; tiny round spectacles on its nose and a patronizing smile. Full bear and armor visible with clear separation, size difference is the joke. No humans inside armor, no additional animals.",
+      "file": "assets/illustrations/cleric-art-over-bear-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-04e0d28e-b627-4225-800b-bbd0b4976b92.png"
+    }
+  ]
+}

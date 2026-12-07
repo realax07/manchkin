@@ -15,11 +15,13 @@ const baseList = JSON.parse(await read('reference/art/base-publisher-list.json')
 assert.equal(baseList.groups[0].names.length,95);
 assert.equal(baseList.groups[1].names.length,73);
 const published = JSON.parse(await read('public/data/publisher-catalog.json'));
-const catalogs = [{...baseList,id:'base'},...published.sets];
+const coreLists = JSON.parse(await read('reference/core-publisher-lists.json'));
+const catalogs = [{...baseList,id:'base'},...coreLists.sets.filter(s=>s.id!=='base'),...published.sets];
 // The local sample shortens this printed name; do not generate it twice.
 const canonical = en => en==='Curse! Lose a Level' ? 'Lose a Level' : en;
 const memberships = new Map();
 for(const set of catalogs) for(const group of set.groups) for(const name of group.names){
+  if(name==='(Blank)')continue;
   const en=canonical(name);
   if(!memberships.has(en)) memberships.set(en,[]);
   const links=memberships.get(en);

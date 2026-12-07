@@ -1,3 +1,4 @@
+import {clericOptions,playCleric,offerRestraintWindow} from './cleric-specials.js';
 import {axeSpecialOptions,playAxeSpecial} from './axe-specials.js';
 import {canUsePotion} from './card-effects.js';
 import {beginMap} from './axe-effects.js';
@@ -8,6 +9,7 @@ import {retainCombatCard} from './combat-cards.js';
 export function specialOptions(g,actor,c){
  if(!canUsePotion(g,actor,c)||g.winner!==null||g.forcedEscapeReason||g.pendingAxe||g.pendingMap||g.pendingEncounter||g.pendingDivine||g.pendingCurse||g.players[actor]?.dead)return null;
  if(c.effect==='peekDoors')return{targets:[],text:'Посмотреть верхние двери'};
+ const cleric=clericOptions(g,actor,c);if(cleric)return cleric;
  const axe=axeSpecialOptions(g,actor,c);if(axe)return axe.targets.length||['exchangeHand','cowardice','friendly'].includes(c.effect)?axe:null;
  const advanced=advancedOptions(g,actor,c);if(advanced)return advanced.targets.length?advanced:null;
  if(['outToLunch','magicLamp','pollymorph','friendship'].includes(c.effect)&&g.phase==='combat'&&!g.fleeingDeclared&&!g.forcedEscapeReason){if(c.effect==='magicLamp'&&actor!==g.turn)return null;const targets=(g.monsters||[g.monster]).filter(Boolean).map(m=>({uid:m.uid,name:m.name}));return targets.length?{targets:['magicLamp','pollymorph'].includes(c.effect)?targets:[],text:'Убрать монстров'}:null}
@@ -17,6 +19,8 @@ export function specialOptions(g,actor,c){
 }
 export function playSpecialCard(g,actor,uid,options={}){
  const p=g.players[actor],c=p?.hand.find(c=>c.uid===uid);if(!c||!specialOptions(g,actor,c))return{ok:false,reason:'Эта карта сейчас недоступна.'};
+ if(offerRestraintWindow(g,actor,c,options))return{ok:true,text:'Окно запретительного постановления.'};
+ if(clericOptions(g,actor,c))return playCleric(g,actor,c,options);
  if(axeSpecialOptions(g,actor,c))return playAxeSpecial(g,actor,c,options);
  if(c.effect==='peekDoors')return beginMap(g,actor,uid);
  if(advancedOptions(g,actor,c))return playAdvanced(g,actor,c,options);

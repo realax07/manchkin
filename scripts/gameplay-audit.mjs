@@ -69,7 +69,7 @@ export async function buildAudit(){
    note:'Проверка структуры и существующих обработчиков, не полная сверка печатных текстов.',
    byType:Object.fromEntries(unique(CARDS.map(c=>c.type)).map(type=>[type,{definitions:CARDS.filter(c=>c.type===type).length,rulesStatuses:tally(CARDS.filter(c=>c.type===type).map(c=>c.rulesStatus||'not-classified'))}])),
    gaps:[
-    {area:'Проклятия дополнений',definitions:CARDS.filter(c=>c.type==='curse'&&!CURSES[c.en]&&!c.axeCurse).map(c=>c.id),implementation:'База использует индивидуальный движок public/curses.js. Неподтверждённые проклятия дополнений пока сохраняют базовую адаптацию −1 уровня.'},
+    {area:'Проклятия дополнений',definitions:CARDS.filter(c=>c.type==='curse'&&!CURSES[c.en]&&!c.axeCurse&&!c.clericCurse).map(c=>c.id),implementation:'База использует индивидуальный движок public/curses.js. Неподтверждённые проклятия дополнений пока сохраняют базовую адаптацию −1 уровня.'},
     {area:'Подземелья',definitions:CARDS.filter(c=>c.type==='dungeon').map(c=>c.id),implementation:'Разыгрываются как двери с общей прибавкой к силе монстров; отдельная колода и печатные эффекты не реализованы.'},
     {area:'Манчкиномикон',definitions:CARDS.filter(c=>c.en==='Munchkinomicon').map(c=>c.id),implementation:'Только предмет +5; дополнительная колода заклинаний не реализована.'},
     {area:'Частично сверенные карты',definitions:CARDS.filter(c=>c.rulesStatus==='partial').map(c=>c.id),implementation:'Ограничения отражены в implementedDescription каждого определения.'}

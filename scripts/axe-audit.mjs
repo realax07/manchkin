@@ -46,7 +46,8 @@ function markdown(a){return `# «Дикий топор»: состав и мех
 
 ## Следующий этап
 
-Отрисовка «Дикого топора» небольшими партиями по бэклогу; текущие подходящие картинки сохранять. Новые картинки в этой работе не генерировались. Отсутствующих игровых названий: **${a.missing.length}**.
-`;}
+29.10.2026 отрисовка «Дикого топора» завершена: **102/102** игровых названия имеют оригинальные иллюстрации, недостающих рисунков **0**. Проверена загрузка всех 102 JPG с локального сервера, реестр и 11 профильных тестов. Все PNG, запросы и история исправлений сохранены; существующие подходящие картинки переиспользованы. [Журнал](../qa/axe-art-complete-2026-10-29.md). Отсутствующих игровых названий: **0**, физических экземпляров: **108**.
+
+Следующий набор по бэклогу — «Клирические ошибки»: сначала сверка состава и игровых эффектов, затем проверка и отрисовка.\n`;}
 export async function run(check=false){const a=await buildAxeAudit();for(const [name,content]of [['axe-implementation.json',JSON.stringify(a,null,2)+'\n'],['axe-progress.md',markdown(a)]]){const url=new URL('../reference/rules/'+name,import.meta.url);if(check){if(await readFile(url,'utf8')!==content)throw Error('Stale Axe audit: '+name)}else await writeFile(url,content)}console.log(JSON.stringify({definitions:a.implementedDefinitions,copies:a.implementedCopies,expected:a.expectedUnique,missing:a.missing.length}));}
 if(process.argv[1]&&fileURLToPath(import.meta.url)===fileURLToPath(pathToFileURL(process.argv[1])))await run(process.argv.includes('--check'));

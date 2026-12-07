@@ -13,6 +13,8 @@
     "art:check": "node scripts/art-inventory.mjs --check",
     "art:import": "node scripts/import-art-batch.mjs",
     "cards:axe": "node scripts/axe-audit.mjs",
-    "cards:axe:check": "node scripts/axe-audit.mjs --check"
+    "cards:axe:check": "node scripts/axe-audit.mjs --check",
+    "cards:cleric": "node scripts/cleric-audit.mjs",
+    "cards:cleric:check": "node scripts/cleric-audit.mjs --check"
   }
 }

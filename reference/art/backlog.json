@@ -2,6 +2,182 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "en": ". . . From Hell",
+      "cards": [
+        {
+          "id": "cleric--from-hell",
+          "name": "…из Ада",
+          "set": "cleric",
+          "type": "enhancer",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": ". . . From Hell",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        },
+        {
+          "set": "munchkin-4-the-need-for-steed",
+          "printedName": ". . . From Hell",
+          "section": "Doors (78)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-4-the-need-for-steed/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric",
+        "munchkin-4-the-need-for-steed"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Awful Socks",
+      "cards": [
+        {
+          "id": "cleric-awful-socks",
+          "name": "Ужасные носки",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Awful Socks",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Big Fat Lyre",
+      "cards": [
+        {
+          "id": "cleric-big-fat-lyre",
+          "name": "Неприкрытая лжира",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Big Fat Lyre",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Big Honking Sword of Character Whupping",
+      "cards": [
+        {
+          "id": "cleric-big-honking-sword-of-character-whupping",
+          "name": "Большой жуткий меч унижения персонажей",
+          "set": "cleric",
+          "type": "enhancer",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Big Honking Sword of Character Whupping",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Blessed",
+      "cards": [
+        {
+          "id": "cleric-blessed",
+          "name": "Благословенный",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Blessed",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Casting Couch",
+      "cards": [
+        {
+          "id": "cleric-casting-couch",
+          "name": "Заклинательное ложе",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Casting Couch",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
       "en": "Chainmail Bikini",
       "cards": [
         {
@@ -12,7 +188,1079 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Chainmail Bikini",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Convenient Handles",
+      "cards": [
+        {
+          "id": "cleric-convenient-handles",
+          "name": "Ухватистые ручки",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Convenient Handles",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Clerical Error",
+      "cards": [
+        {
+          "id": "cleric-curse-clerical-error",
+          "name": "Клирическая ошибка",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Clerical Error",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Dwarven Ale",
+      "cards": [
+        {
+          "id": "cleric-curse-dwarven-ale",
+          "name": "Дварфийский эль",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Dwarven Ale",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Dying Curse",
+      "cards": [
+        {
+          "id": "cleric-curse-dying-curse",
+          "name": "Посмертная пакость",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Dying Curse",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Exploding Kneecaps",
+      "cards": [
+        {
+          "id": "cleric-curse-exploding-kneecaps",
+          "name": "Проклятие! Наколенный взрыв",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Exploding Kneecaps",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Hungry Backpack",
+      "cards": [
+        {
+          "id": "cleric-curse-hungry-backpack",
+          "name": "Голодный рюкзак",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Hungry Backpack",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Temporary Amnesia",
+      "cards": [
+        {
+          "id": "cleric-curse-temporary-amnesia",
+          "name": "Временная амнезия",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Temporary Amnesia",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Tourist Trap",
+      "cards": [
+        {
+          "id": "cleric-curse-tourist-trap",
+          "name": "Капкан на туриста",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Tourist Trap",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Curse! Trip Over Your Own Chest",
+      "cards": [
+        {
+          "id": "cleric-curse-trip-over-your-own-chest",
+          "name": "Роковая запинка",
+          "set": "cleric",
+          "type": "curse",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Curse! Trip Over Your Own Chest",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Deus Ex Machinegun",
+      "cards": [
+        {
+          "id": "cleric-deus-ex-machinegun",
+          "name": "Расправедники",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Deus Ex Machinegun",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Duck of Many Things",
+      "cards": [
+        {
+          "id": "cleric-duck-of-many-things",
+          "name": "Раздаютка",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Duck of Many Things",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Dwarf Tossing",
+      "cards": [
+        {
+          "id": "cleric-dwarf-tossing",
+          "name": "Дварфозаброс",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Dwarf Tossing",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Fake Ears",
+      "cards": [
+        {
+          "id": "cleric-fake-ears",
+          "name": "Нахлобушки",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Fake Ears",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Feline Intervention",
+      "cards": [
+        {
+          "id": "cleric-feline-intervention",
+          "name": "Котошественное вмешательство",
+          "set": "cleric",
+          "type": "die",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Feline Intervention",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Filthy Rich",
+      "cards": [
+        {
+          "id": "cleric-filthy-rich",
+          "name": "Бессовестно богатый",
+          "set": "cleric",
+          "type": "enhancer",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Filthy Rich",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Foot-Mounted Mace",
+      "cards": [
+        {
+          "id": "cleric-foot-mounted-mace",
+          "name": "Ножная булава",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Foot-Mounted Mace",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Freudian Slippers",
+      "cards": [
+        {
+          "id": "cleric-freudian-slippers",
+          "name": "Опорки по Фрейду",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Freudian Slippers",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Ghoul Lash",
+      "cards": [
+        {
+          "id": "cleric-ghoul-lash",
+          "name": "Лич-бич",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Ghoul Lash",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Gnomex Suit",
+      "cards": [
+        {
+          "id": "cleric-gnomex-suit",
+          "name": "Гномексовый комбез",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Gnomex Suit",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Hot Pepper Sauce",
+      "cards": [
+        {
+          "id": "cleric-hot-pepper-sauce",
+          "name": "Острый соус",
+          "set": "cleric",
+          "type": "potion",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Hot Pepper Sauce",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Illustrate Your Character (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-illustrate-your-character-gual",
+          "name": "Нарисуй своего персонажа",
+          "set": "cleric",
+          "type": "level",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Illustrate Your Character (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Joy Buzzer",
+      "cards": [
+        {
+          "id": "cleric-joy-buzzer",
+          "name": "Розззыгрыжжж",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Joy Buzzer",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Liquid Wench",
+      "cards": [
+        {
+          "id": "cleric-liquid-wench",
+          "name": "Проточная девица",
+          "set": "cleric",
+          "type": "potion",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Liquid Wench",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Magnificent Hat",
+      "cards": [
+        {
+          "id": "cleric-magnificent-hat",
+          "name": "Шапка величия",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Magnificent Hat",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Monster Chow",
+      "cards": [
+        {
+          "id": "cleric-monster-chow",
+          "name": "Монстрикорм",
+          "set": "cleric",
+          "type": "potion",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Monster Chow",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Monsters Are Busy",
+      "cards": [
+        {
+          "id": "cleric-monsters-are-busy",
+          "name": "Занятые монстры",
+          "set": "cleric",
+          "type": "special",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Monsters Are Busy",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Oil of Boiling",
+      "cards": [
+        {
+          "id": "cleric-oil-of-boiling",
+          "name": "Маслёнка-палёнка",
+          "set": "cleric",
+          "type": "potion",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Oil of Boiling",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "One Size Fits All",
+      "cards": [
+        {
+          "id": "cleric-one-size-fits-all",
+          "name": "Универсальный размер",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "One Size Fits All",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Poisoned",
+      "cards": [
+        {
+          "id": "cleric-poisoned",
+          "name": "Ядированный",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Poisoned",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Potion of Apathy",
+      "cards": [
+        {
+          "id": "cleric-potion-of-apathy",
+          "name": "Зелье апатии",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Potion of Apathy",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Remember the GM's Birthday (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-remember-the-gm-s-birthday-gual",
+          "name": "Вспомни о днюхе мастера",
+          "set": "cleric",
+          "type": "level",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Remember the GM's Birthday (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Restraining Order",
+      "cards": [
+        {
+          "id": "cleric-restraining-order",
+          "name": "Запретительное постановление",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Restraining Order",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Rewrite That Dirty Old Character Sheet (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-rewrite-that-dirty-old-character-sheet-gual",
+          "name": "Перепиши старую грязную карточку персонажа",
+          "set": "cleric",
+          "type": "level",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Rewrite That Dirty Old Character Sheet (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Royal Oil",
+      "cards": [
+        {
+          "id": "cleric-royal-oil",
+          "name": "Царска смазка",
+          "set": "cleric",
+          "type": "potion",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Royal Oil",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Semi-Final Strike",
+      "cards": [
+        {
+          "id": "cleric-semi-final-strike",
+          "name": "Недобивающий удар",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Semi-Final Strike",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Senseless Act of Kindness (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-senseless-act-of-kindness-gual",
+          "name": "Бессмысленный жест доброй воли",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Senseless Act of Kindness (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Shiny Dice . . . Spinning . . . Spinning . . . (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-shiny-dice-spinning-spinning-gual",
+          "name": "Смотри на кубики…",
+          "set": "cleric",
+          "type": "level",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Shiny Dice . . . Spinning . . . Spinning . . . (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Slay Bells",
+      "cards": [
+        {
+          "id": "cleric-slay-bells",
+          "name": "Убенцы",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Slay Bells",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
       "sets": [
         "cleric"
       ],
@@ -32,7 +1280,351 @@
           "deck": "treasures"
         }
       ],
-      "catalogMembership": [],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Stab-A-Matic",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Steal The Credit (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-steal-the-credit-gual",
+          "name": "Укради почести",
+          "set": "cleric",
+          "type": "level",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Steal The Credit (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Take Me! Take Me!",
+      "cards": [
+        {
+          "id": "cleric-take-me-take-me",
+          "name": "Выбери меня!",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Take Me! Take Me!",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Tasty Pie",
+      "cards": [
+        {
+          "id": "cleric-tasty-pie",
+          "name": "Ароматерный пирог",
+          "set": "cleric",
+          "type": "potion",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Tasty Pie",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "The Dungeon Casino",
+      "cards": [
+        {
+          "id": "cleric-the-dungeon-casino",
+          "name": "Казино подземейцев",
+          "set": "cleric",
+          "type": "special",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "The Dungeon Casino",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "The Occasionally Reliable Amulet",
+      "cards": [
+        {
+          "id": "cleric-the-occasionally-reliable-amulet",
+          "name": "Временами надёжный амулет",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "The Occasionally Reliable Amulet",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "The Other Ring",
+      "cards": [
+        {
+          "id": "cleric-the-other-ring",
+          "name": "Другое кольцо",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "The Other Ring",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Threaten to Switch Systems (GUAL)",
+      "cards": [
+        {
+          "id": "cleric-threaten-to-switch-systems-gual",
+          "name": "Угрожай сменить систему",
+          "set": "cleric",
+          "type": "level",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Threaten to Switch Systems (GUAL)",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Two-Handed Sword",
+      "cards": [
+        {
+          "id": "cleric-two-handed-sword",
+          "name": "Двуручный меч",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Two-Handed Sword",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Typographical Error",
+      "cards": [
+        {
+          "id": "cleric-typographical-error",
+          "name": "Типаграфская ошибка",
+          "set": "cleric",
+          "type": "special",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Typographical Error",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Underdressed",
+      "cards": [
+        {
+          "id": "cleric-underdressed",
+          "name": "В неглиже",
+          "set": "cleric",
+          "type": "enhancer",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Underdressed",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Very Depressed",
+      "cards": [
+        {
+          "id": "cleric-very-depressed",
+          "name": "Крайне подавленный",
+          "set": "cleric",
+          "type": "enhancer",
+          "deck": "doors"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Very Depressed",
+          "section": "Doors (66)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
+      "sets": [
+        "cleric"
+      ],
+      "playable": true,
+      "status": "pending",
+      "currentArt": "SVG fallback",
+      "priority": 1
+    },
+    {
+      "en": "Vorpal Blade",
+      "cards": [
+        {
+          "id": "cleric-vorpal-blade",
+          "name": "Ворпал-клинок",
+          "set": "cleric",
+          "type": "item",
+          "deck": "treasures"
+        }
+      ],
+      "catalogMembership": [
+        {
+          "set": "cleric",
+          "printedName": "Vorpal Blade",
+          "section": "Treasures (46)",
+          "source": "https://munchkin.game/products/games/munchkin/munchkin-3-clerical-errors/",
+          "listedCopies": 1
+        }
+      ],
       "sets": [
         "cleric"
       ],
@@ -75,26 +1667,6 @@
       ],
       "sets": [
         "munchkin-monster-enhancers"
-      ],
-      "playable": false,
-      "status": "pending",
-      "currentArt": "not imported into game",
-      "priority": 2
-    },
-    {
-      "en": ". . . From Hell",
-      "cards": [],
-      "catalogMembership": [
-        {
-          "set": "munchkin-4-the-need-for-steed",
-          "printedName": ". . . From Hell",
-          "section": "Doors (78)",
-          "source": "https://munchkin.game/products/games/munchkin/munchkin-4-the-need-for-steed/",
-          "listedCopies": 1
-        }
-      ],
-      "sets": [
-        "munchkin-4-the-need-for-steed"
       ],
       "playable": false,
       "status": "pending",

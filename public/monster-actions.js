@@ -1,3 +1,4 @@
+import {ensureClericDecisions} from './cleric-specials.js';
 import {refreshAxeCombat,afflicted} from './axe-mechanics.js';
 import {targetsIdentity,itemUsable,monsterIdentity} from './card-effects.js';
 import {has} from './traits.js';
@@ -6,12 +7,15 @@ import {discard,deckOf,takeTreasure} from './decks.js';
 import {removeCombatMonster,finishWithoutKill} from './combat-outcomes.js';
 import {guaranteeEscape} from './escape-state.js';
 export function syncPeacefulMonsters(g){
+ for(const p of g.players)if(p.stickFigure){const changed=g.players.findIndex((other,i)=>other!==p&&other.sex!==p.stickFigure.sexes[i]);if(changed>=0){p.sex=g.players[changed].sex;delete p.stickFigure;const penalty=(g.players[changed].curses||[]).find(c=>c.curseKey==='sex');if(penalty){p.curses??=[];p.curses.push({...penalty,uid:`stick-sex-${g.combatSerial}-${g.players.indexOf(p)}`,virtual:true})}}}
  if(g.phase!=='combat'||g.fleeingDeclared||g.pendingEncounter)return;
- refreshAxeCombat(g);if(g.pendingAxe)return;
+ refreshAxeCombat(g);if(g.pendingAxe)return;ensureClericDecisions(g);if(g.pendingAxe)return;
  const fighters=[g.turn,...(g.helper===null?[]:[g.helper])];
  const forced=(g.monsters||[]).find(m=>fighters.some(i=>g.players[i].equipment.some(c=>c.forceRunFrom&&c.forceRunFrom===m.en&&itemUsable(g.players[i],c))));
  if(forced){g.mustRunAway=true;g.fleeingDeclared=true;g.forcedEscapeReason=`Меч требует немедленно смыться от ${forced.name}.`;return}
  for(const m of [...(g.monsters||[])]){
+  if(m.stripWizard){for(const actor of fighters){const p=g.players[actor],lost=p.equipment.filter(c=>c.en==='Wizard');p.equipment=p.equipment.filter(c=>c.en!=='Wizard');p.couchActive=false;discard(g,lost);if(!p.equipment.some(c=>c.type==='class')){const mods=p.equipment.filter(c=>c.type==='multiclass');p.equipment=p.equipment.filter(c=>!mods.includes(c));discard(g,mods)}}}
+  if(m.noFightRace&&has(g.players[g.turn],m.noFightRace)){removeCombatMonster(g,m.uid);if(!g.monsters.length){g.phase='loot';g.lootRoomOnly=true}continue}
   if(afflicted(g.players[g.turn],'bo')&&m.nose){removeCombatMonster(g,m.uid,{treasures:m.reward})}
   else if(m.peacefulSex&&fighters.some(i=>g.players[i].sex===m.peacefulSex)||m.peacefulItem&&fighters.some(i=>g.players[i].equipment.some(c=>c.en===m.peacefulItem&&itemUsable(g.players[i],c)))){g.log?.unshift({text:`${m.name} не дерётся и оставляет одно сокровище.`,kind:'gold'});removeCombatMonster(g,m.uid,{treasures:m.peacefulTreasure||0})}
   else if(m.peacefulIdentity&&m.peacefulTreasure&&fighters.some(i=>monsterIdentity(g.players[i],m.peacefulIdentity))){removeCombatMonster(g,m.uid,{treasures:m.reward})}
@@ -24,6 +28,7 @@ export function monsterActions(g,actor){
  if(g.phase!=='combat'||g.pendingEncounter||g.pendingDivine||g.mustRunAway||g.fleeingDeclared||![g.turn,g.helper].includes(actor))return[];
  const p=g.players[actor],fighters=[g.turn,...(g.helper===null?[]:[g.helper])],out=[];
  for(const m of g.monsters||[]){
+  if(m.bunny&&!m.bunnyRolled&&actor===g.turn)out.push({id:`bunny:${m.uid}`,key:'bunny',monster:m,name:'Проверить кролика после выбора помощника'});
   if(m.ringAlly)for(const c of p.hand.filter(c=>c.effect==='wishingRing'))out.push({id:`ringAlly:${m.uid}:${c.uid}`,key:'ringAlly',monster:m,card:c,name:`Подружиться с рукой за ${c.name}`});
   if(m.halflingStomp&&has(p,'Halfling'))out.push({id:`stomp:${m.uid}`,key:'stomp',monster:m,name:'Раздавить микроба: сокровище без уровня'});
   if(m.mayIgnore&&!fighters.some(i=>targetsIdentity(g.players[i],m.mustFightIdentity)))out.push({id:`ignore:${m.uid}`,key:'ignore',monster:m,name:`Пройти мимо: ${m.name}`});
@@ -32,6 +37,6 @@ export function monsterActions(g,actor){
  }
  return out;
 }
-export function playMonsterAction(g,actor,id){const a=monsterActions(g,actor).find(a=>a.id===id);if(!a)return{ok:false};if(a.card)discard(g,detach(g.players[actor],a.card.uid));if(a.key==='ringAlly'){const m=a.monster;g.players[actor].equipment.push({...m,type:'ally',slot:'none',bonus:3,discardAs:structuredClone(m),name:'Союзник: '+m.name,desc:'+3 к силе. Дружба, купленная кольцом.'});g.monsters=g.monsters.filter(x=>x.uid!==m.uid);g.monster=g.monsters[0]||null;if(!g.monsters.length)finishWithoutKill(g);return{ok:true,text:'Ползучая рука стала союзником +3.'}}removeCombatMonster(g,a.monster.uid,{treasures:['cleric','stomp'].includes(a.key)?a.monster.reward:0});return{ok:true,text:`${g.players[actor].name}: ${a.name}. Без уровня.`}}
+export function playMonsterAction(g,actor,id){const a=monsterActions(g,actor).find(a=>a.id===id);if(!a)return{ok:false};if(a.key==='bunny'){g.pendingAxe={kind:'ccBunny',actor,uid:a.monster.uid};return{ok:true,text:'Проверяем кролика.'}}if(a.card)discard(g,detach(g.players[actor],a.card.uid));if(a.key==='ringAlly'){const m=a.monster;g.players[actor].equipment.push({...m,type:'ally',slot:'none',bonus:3,discardAs:structuredClone(m),name:'Союзник: '+m.name,desc:'+3 к силе. Дружба, купленная кольцом.'});g.monsters=g.monsters.filter(x=>x.uid!==m.uid);g.monster=g.monsters[0]||null;if(!g.monsters.length)finishWithoutKill(g);return{ok:true,text:'Ползучая рука стала союзником +3.'}}removeCombatMonster(g,a.monster.uid,{treasures:['cleric','stomp'].includes(a.key)?a.monster.reward:0});return{ok:true,text:`${g.players[actor].name}: ${a.name}. Без уровня.`}}
 export function poleEscapeOptions(g,actor,m){return m.discardPoleEscape?ownedItems(g.players[actor]).filter(c=>/wand|pole|staff/i.test(c.en||'')):[]}
 export function tossPole(g,actor,m,uid){const c=poleEscapeOptions(g,actor,m).find(c=>c.uid===uid);if(!c)return{ok:false};discard(g,detach(g.players[actor],uid));guaranteeEscape(g,actor,[m]);return{ok:true}}

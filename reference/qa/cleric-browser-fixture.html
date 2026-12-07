@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Проверка карточек</title><style>body{background:#1b1425;color:#f8efd9;font:20px system-ui;padding:40px}button{padding:20px;margin:8px;cursor:pointer}</style><h1>Проверка новых карт</h1><p>Тестовая партия в отдельном origin 127.0.0.1. Сохранение на localhost не затрагивается.</p><div id="cases"></div><script type="module">
+import{makeGame,CARDS,startCombat,win}from'/engine.js';import{playSpecialCard}from'/special-cards.js';import{startCurse}from'/curses.js';
+let uid=91000000;const c=en=>({...structuredClone(CARDS.find(c=>c.en===en)),uid:uid++});
+for(const mode of ['Ложе','Удар','Шапка','Рюкзак','Запрет','Казино','Раздаютка']){const b=document.createElement('button');b.textContent=mode;document.querySelector('#cases').append(b);b.onclick=()=>{const g=makeGame(['Проверка карт','Бот Борис','Бот Лутослава'],['base','axe','cleric'],'bots');delete g.pendingDivine;for(const p of g.players){p.hand=[];p.equipment=[];p.level=5}g.discards={doors:[],treasures:[]};const p=g.players[0];g.treasures=Array.from({length:20},()=>c('Scary False Teeth'));
+if(mode==='Ложе'){p.equipment=[c('Casting Couch')];startCombat(g,c('Net Troll'))}
+if(mode==='Удар'){const item=c('Foot-Mounted Mace'),spell=c('Semi-Final Strike');p.equipment=[item];p.hand=[spell];startCombat(g,c('Goldfish'));playSpecialCard(g,0,spell.uid,{targetUid:item.uid});win(g)}
+if(mode==='Шапка'){p.equipment=[c('Magnificent Hat')];startCurse(g,c('Curse! Duck of Doom'),0)}
+if(mode==='Рюкзак'){p.curses=[{...c('Curse! Hungry Backpack'),curseKey:'backpack'}];g.phase='done'}
+if(mode==='Запрет'){const stop=c('Restraining Order'),kill=c('Deus Ex Machinegun');p.hand=[stop];g.players[1].hand=[kill];startCombat(g,c('Net Troll'));playSpecialCard(g,1,kill.uid)}
+if(mode==='Казино'){const casino=c('The Dungeon Casino');p.equipment=[c('Chainmail Bikini')];p.hand=[casino,c('Elf')];playSpecialCard(g,0,casino.uid)}
+if(mode==='Раздаютка'){const duck=c('Duck of Many Things');p.hand=[duck,c('Elf'),c('Dwarf'),c('Warrior')];g.players[2].hand=[c('Halfling')];g.discards.doors=[c('Thief')];playSpecialCard(g,0,duck.uid)}
+localStorage.setItem('tavern-game',JSON.stringify(g));location.href='/';}}
+</script>

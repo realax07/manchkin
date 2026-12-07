@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-25",
+  "status": "completed",
+  "tool": "image_gen.imagegen (built-in)",
+  "scope": "Clerical Errors illustrations, batch 03, final eight unillustrated monsters",
+  "jobs": [
+    {
+      "id": "cleric-art-bobble-head",
+      "en": "Bobble-Head",
+      "name": "Трясоглав",
+      "alt": "Зелёный монстрик с огромной болтающейся головой на пружине тщетно старается её удержать.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One small green fantasy monster with an absurdly oversized round head mounted on one clearly visible short metal spring neck. Exactly two arms and two short legs, both hands raised beside the head trying to steady it without covering the spring. Head tilted sideways, comically dizzy eyes, huge pointy ears, little patched tunic and boots. Only two subtle curved motion marks beside the head, no duplicate heads. Whole figure visible, generous margin above head.",
+      "file": "assets/illustrations/cleric-art-bobble-head-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-33516e3f-20a1-489e-b444-b04b40043845.png"
+    },
+    {
+      "id": "cleric-art-dryad",
+      "en": "Dryad",
+      "name": "Дриада",
+      "alt": "Лесная дриада превращает кончик волшебной палочки в листочки, с улыбкой вернув её владельцу.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One whimsical adult fantasy dryad with warm bark-brown skin, leafy emerald hair, a modest flowing dress made of layered green leaves, exactly two arms and two legs. In one hand she holds a single short wooden magic wand which has sprouted three fresh leaves at its tip; the other hand rests on her hip. Amused knowing smile, a small empty purple wizard hat lies at her feet. Whole figure visible, no other people, no extra branch arms, no text.",
+      "file": "assets/illustrations/cleric-art-dryad-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-69c66d71-c8fc-4605-bd5f-1f58fa2370f3.png"
+    },
+    {
+      "id": "cleric-art-dopplegangsters",
+      "en": "Dopplegangsters",
+      "name": "Доппельгангстеры",
+      "alt": "Два одинаковых гангстера-монстрика пытаются украсть друг у друга кошельки.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: Exactly two identical squat purple fantasy monster gangsters with round snouts, small tusks, pinstriped waistcoats and dark fedoras. They stand back to back, each with exactly two arms and two legs. Each has one hand on his own chest and the other reaching behind his back to hold the OTHER monster's coin purse; keep the two reaching arms visibly separate at different heights, not intertwined. Both look smugly away, unaware of the mutual theft. Two purses total, no weapons, full figures visible.",
+      "file": "assets/illustrations/cleric-art-dopplegangsters-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-432c935e-dc38-4eb8-8b67-29403a53d011.png"
+    },
+    {
+      "id": "cleric-art-gummi-golem",
+      "en": "Gummi Golem",
+      "name": "Жвачный голем",
+      "alt": "Прозрачный янтарный голем с прилипшим к животу сапогом растерянно разводит липкие руки.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One huge translucent amber-yellow gummy-candy golem with rounded bear-like ears, chunky torso, exactly two thick arms and two thick legs, glossy jelly highlights and bubbles visible inside. A single empty knight boot stuck firmly to the front of its belly, sole facing out. Golem spreads its two empty hands in helpless confusion, embarrassed little smile, two short sticky threads stretch only between its hands and its own sides. Whole figure visible, simple parchment background, no candy wrappers or text.",
+      "file": "assets/illustrations/cleric-art-gummi-golem-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-f1f0459c-c776-4435-bc93-b48b0e8930b9.png"
+    },
+    {
+      "id": "cleric-art-kali",
+      "en": "Kali",
+      "name": "Кали",
+      "alt": "Синяя четырёхрукая воительница уверенно держит меч и щит, одновременно обмахиваясь веером и попивая чай.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One powerful dignified blue-skinned adult fantasy warrior goddess inspired by Kali, standing in a confident balanced pose. Exactly FOUR arms, all clearly separated: upper left holds one curved sword pointing upward, upper right holds one small round shield, lower left holds a tiny teacup near her waist, lower right holds a decorative folding fan. Exactly two legs visible under a modest red and gold outfit, gold crown and jewelry, long black hair, calm raised eyebrow. Humorous multitasking, no gore, severed heads, skulls, religious text, extra arms or other characters. Whole figure visible with generous margins.",
+      "file": "assets/illustrations/cleric-art-kali-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-c4a129b1-f061-4d34-b92d-70e222c29161.png"
+    },
+    {
+      "id": "cleric-art-kamikaze-kobolds",
+      "en": "Kamikaze Kobolds",
+      "name": "Кобольды-камикадзе",
+      "alt": "Два перепуганных кобольда тащат одну слишком большую бочку с комически коротким фитилём.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: Exactly two small scaly orange fantasy kobolds with pointed ears and long snouts carry one enormous round wooden cartoon powder barrel between them. Each kobold has exactly two arms gripping its own side of the barrel and two short legs with feet clearly visible below; no extra hands. They wear leather vests and oversized cooking-pot helmets, look nervously at one very short sputtering fuse on top of the barrel. Tiny harmless sparks only, no explosion, no injuries, no instructions or lettering. Whole pair and barrel visible, simple parchment.",
+      "file": "assets/illustrations/cleric-art-kamikaze-kobolds-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-338b8a64-578f-4d86-a2b4-5648aff9f1e6.png"
+    },
+    {
+      "id": "cleric-art-pack-rat",
+      "en": "Pack Rat",
+      "name": "Запасюк",
+      "alt": "Запасливая крыса с огромным рюкзаком сокровищ предлагает на выбор две разные блестящие вещи.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One scruffy gray anthropomorphic pack rat with a long pink tail, exactly two arms and two legs. Enormous overstuffed backpack behind its shoulders, containing a clearly separate rolled blanket, a small empty helmet and a wooden spoon. Rat holds out one shiny gold goblet in one hand and one small blue jewel in the other, inviting an impossible choice, shrewd friendly smile. Tiny spectacles perched on its long nose. Full body and backpack visible, no extra arms, minimal clutter and no text.",
+      "file": "assets/illustrations/cleric-art-pack-rat-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-6cfb774b-3029-47fb-b257-2efdfc8fd1d3.png"
+    },
+    {
+      "id": "cleric-art-ordinary-bunny",
+      "en": "Perfectly Ordinary Bunny Rabbit",
+      "name": "Абсолютно обычный кролик",
+      "alt": "Невинный белый кролик жуёт морковку, отбрасывая пугающе зубастую тень.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One small fluffy white bunny rabbit sitting innocently on parchment-colored ground with two long ears, two front paws holding one orange carrot, two hind feet tucked beside its round body, one tiny round tail. Sweet wide eyes and a tiny smile, no blood or weapons. Behind it on the ground is a single exaggerated dark shadow shaped like the same rabbit but with a large jagged-toothed grin; the shadow is flat and clearly connected to the bunny, not another creature. Funny contrast between harmless rabbit and ominous shadow, full subject visible.",
+      "file": "assets/illustrations/cleric-art-ordinary-bunny-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-02b1b5b2-f394-4c95-b433-5da4f19df899.png"
+    }
+  ]
+}

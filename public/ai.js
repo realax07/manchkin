@@ -1,13 +1,13 @@
-import {helperAllowed,noHelpFor} from './axe-mechanics.js';
+import {helperAllowed,noHelpFor,canInterfere} from './axe-mechanics.js';
 import {monsterActions} from './monster-actions.js';
 import {kneepadTargets,hirelingOptions} from './advanced-specials.js';
-import {specialOptions} from './special-cards.js';
+import {specialOptions,playSpecialCard} from './special-cards.js';
 import {playLevelCard,levelTargets} from './level-cards.js';
 import {equipPlan,equipCard} from './equipment.js';
 import {abilityOptions,abilityCosts,combatStrength} from './abilities.js';
 import {combatMonsters,monsterPower,combatRewards,wanderingOptions} from './combat.js';
 import {has} from './traits.js';
-import {treasureActions,canSellCard,canUsePotion} from './card-effects.js';
+import {treasureActions,canSellCard,canUsePotion,itemBonus} from './card-effects.js';
 import {canWin,power} from './engine.js';
 // Profiles affect actual decisions; random selection is persisted in the save.
 export const BOT_PROFILES=[
@@ -50,14 +50,15 @@ export function chooseBotAction(g,actor,stage,rng=Math.random){
   const load=hirelingOptions(g,actor).find(o=>{const c=[...p.hand,...p.equipment].find(c=>c.uid===o.itemUid);const current=p.equipment.filter(x=>x.hirelingUid===o.hirelingUid).reduce((n,x)=>n+(x.bonus||0),0);return p.hand.includes(c)&&(c.bonus||0)>current});if(stage==='prepare'&&load)return{type:'hireling',id:load.id};
   const cheat=p.hand.find(c=>c.effect==='cheat');if(stage==='prepare'&&cheat){const options=specialOptions(g,actor,cheat);const target=options?.targets.find(t=>p.hand.some(c=>c.uid===t.uid&&(c.bonus||0)>0));if(target)return{type:'special',uid:cheat.uid,targetUid:target.uid}}
   const level=p.hand.find(c=>c.type==='level'&&levelTargets(g,actor,c).includes(actor));if(level&&p.level<9){const rest=p.hand.filter(c=>c.uid!==level.uid);if(level.levelCondition==='navel'&&p.level<=7&&rest.length>=3&&profile.spend>.6&&rest.every(c=>cardKeepValue(p,c,profile)<5))return{type:'level',uid:level.uid,target:actor,discardHand:true};return{type:'play',uid:level.uid}};
-  const axe=p.hand.find(c=>['ofDoom','garageSale','exchangeHand'].includes(c.effect)&&specialOptions(g,actor,c));if(axe){const o=specialOptions(g,actor,axe),target=o.targets[0];return{type:'special',uid:axe.uid,targetUid:target?.uid}}
+  const axe=p.hand.find(c=>['ofDoom','garageSale','exchangeHand'].includes(c.effect)&&specialOptions(g,actor,c));if(axe){const o=specialOptions(g,actor,axe),target=axe.effect==='ofDoom'?[...o.targets].sort((a,b)=>itemBonus(p,p.equipment.find(c=>c.uid===b.uid))-itemBonus(p,p.equipment.find(c=>c.uid===a.uid)))[0]:o.targets[0];return{type:'special',uid:axe.uid,targetUid:target?.uid}}
+  const utility=p.hand.find(c=>['oneSize','kindness','handles','casino','duck'].includes(c.effect)&&specialOptions(g,actor,c));if(utility){const o=specialOptions(g,actor,utility);return{type:'special',uid:utility.uid,targetUid:utility.effect==='kindness'?(o.targets.find(t=>t.uid===actor)||o.targets[0])?.uid:o.targets[0]?.uid}}
   const map=p.hand.find(c=>c.effect==='peekDoors'&&specialOptions(g,actor,c));if(map)return{type:'special',uid:map.uid};
   const stealLevel=p.hand.find(c=>c.effect==='stealLevel'&&specialOptions(g,actor,c));if(stealLevel){const target=[...specialOptions(g,actor,stealLevel).targets].sort((a,b)=>g.players[b.uid].level-g.players[a.uid].level)[0];return{type:'special',uid:stealLevel.uid,targetUid:target.uid}}const sell=p.hand.filter(canSellCard).sort((a,b)=>cardKeepValue(p,a,profile)-cardKeepValue(p,b,profile))[0];if(sell&&p.level<9&&profile.trade>.3&&(profile.trade>.8||p.hand.length>5))return{type:'sell',uid:sell.uid};
   const curse=p.hand.find(c=>c.type==='curse');if(curse&&profile.spite>.4){const targets=g.players.map((x,i)=>({p:x,i,score:x.level*2+(profile.id==='avenger'?(p.aiMemory?.[i]||0)*5:0)})).filter(x=>x.i!==actor&&!x.p.dead&&x.p.level>1).sort((a,b)=>b.score-a.score);if(targets[0])return{type:'play',uid:curse.uid,target:targets[0].i}}
   const theft=abilities.find(a=>a.key==='steal');if(theft&&profile.steal>.35&&!g.aiTheftUsed){const target=theft.targets.map(t=>({t,c:g.players.flatMap(p=>p.equipment).find(c=>c.uid===t.uid)})).sort((a,b)=>(b.c.bonus||0)-(a.c.bonus||0))[0];if(target&&(target.c.bonus||0)>=2&&cheap.length)return{type:'ability',key:'steal',targetUid:target.t.uid,costUids:[cheap[0].uid]}}
   return{type:'door'};
  }
- if(stage==='react'){
+ if(stage==='react'){if(!canInterfere(g,actor))return{type:'pass'};
   const level=p.hand.find(c=>c.type==='level'&&levelTargets(g,actor,c).includes(actor));if(level)return{type:'level',uid:level.uid,target:actor};if(g.reaction?.pending==='aftermath')return{type:'pass'};if(actor===g.helper)return{type:'pass'};
   const fighter=g.players[g.turn],winning=fighter.level+combatRewards(g).levels>=10,revenge=profile.id==='avenger'&&(p.aiMemory?.[g.turn]||0)>0;
   if(!winning&&!revenge&&(rng()>profile.spite||!canWin(g)))return{type:'pass'};
@@ -73,10 +74,10 @@ export function chooseBotAction(g,actor,stage,rng=Math.random){
   if(decisive.length)return decisive[0];if((winning||revenge||profile.id==='saboteur')&&strikes.length)return strikes.sort((a,b)=>b.impact-a.impact)[0];return{type:'pass'};
  }
  if(stage==='loot'){
-  if(!g.lootRoomOnly&&rng()<profile.hunt){const candidates=p.hand.filter(c=>c.type==='monster').map(c=>{const sim=pretend(g);sim.monsters=[{...c}];sim.monster=sim.monsters[0];sim.phase='combat';sim.boost=0;sim.helper=null;return{c,margin:combatStrength(sim)-monsterPower(sim),win:canWin(sim)}}).filter(x=>x.win&&x.margin>=Math.max(0,2-profile.risk)).sort((a,b)=>(b.c.reward*1.5+(b.c.levels||1)*3)-(a.c.reward*1.5+(a.c.levels||1)*3));if(candidates.length)return{type:'trouble',uid:candidates[0].c.uid}}
+  if(!g.lootRoomOnly&&!(p.curses||[]).some(c=>c.curseKey==='tourist')&&rng()<profile.hunt){const candidates=p.hand.filter(c=>c.type==='monster').map(c=>{const sim=pretend(g);sim.monsters=[{...c}];sim.monster=sim.monsters[0];sim.phase='combat';sim.boost=0;sim.helper=null;return{c,margin:combatStrength(sim)-monsterPower(sim),win:canWin(sim)}}).filter(x=>x.win&&x.margin>=Math.max(0,2-profile.risk)).sort((a,b)=>(b.c.reward*1.5+(b.c.levels||1)*3)-(a.c.reward*1.5+(a.c.levels||1)*3));if(candidates.length)return{type:'trouble',uid:candidates[0].c.uid}}
   return{type:'loot'};
  }
- if(stage==='combat'){const friendly=p.hand.find(c=>c.effect==='friendly'&&specialOptions(g,actor,c));if(friendly)return{type:'special',uid:friendly.uid,targetUid:'peace'};if(g.mustRunAway)return{type:'run'};
+ if(stage==='combat'){const bunny=monsterActions(g,actor).find(a=>a.key==='bunny');if(bunny)return{type:'monster-action',id:bunny.id};const friendly=p.hand.find(c=>c.effect==='friendly'&&specialOptions(g,actor,c));if(friendly)return{type:'special',uid:friendly.uid,targetUid:'peace'};if(g.mustRunAway)return{type:'run'};
   if(canWin(g))return{type:'fight'};
   const deficit=monsterPower(g)-combatStrength(g)+1;
   const actions=[];
@@ -86,7 +87,8 @@ export function chooseBotAction(g,actor,stage,rng=Math.random){
    if(a.wholeHand&&profile.spend<.5&&p.hand.length>4)continue;if(a.key==='charm'){const sim=pretend(g);sim.monsters=sim.monsters.filter(m=>m.uid!==target);sim.monster=sim.monsters[0]||null;if(sim.monsters.length&&!canWin(sim))continue;}
    actions.push({type:'ability',key:a.key,targetUid:target,costUids,priority:['turn','claws','illusion'].includes(a.key)?6:a.key==='berserk'?4:a.key==='enthrall'?2:1});
   }}
-  for(const c of p.hand.filter(c=>['outToLunch','friendship','pollymorph','magicLamp','deadMonster','disbelief'].includes(c.effect))){const option=specialOptions(g,actor,c);if(!option)continue;const targets=[...option.targets].sort((a,b)=>combatMonsters(g).find(m=>m.uid===b.uid).power-combatMonsters(g).find(m=>m.uid===a.uid).power);const removed=combatMonsters(g).find(m=>m.uid===targets[0]?.uid);if(!removed||combatStrength(g)>monsterPower(g)-removed.power)actions.push({type:'special',uid:c.uid,targetUid:removed?.uid,priority:2})}
+  for(const c of p.hand.filter(c=>c.effect==='typographical')){const o=specialOptions(g,actor,c);if(!o)continue;for(const t of o.targets){const sim=pretend(g);if(playSpecialCard(sim,actor,c.uid,{targetUid:t.uid}).ok&&canWin(sim))actions.push({type:'special',uid:c.uid,targetUid:t.uid,priority:7})}}
+  for(const c of p.hand.filter(c=>['deus','busy','outToLunch','friendship','pollymorph','magicLamp','deadMonster','disbelief'].includes(c.effect))){const option=specialOptions(g,actor,c);if(!option)continue;const targets=[...option.targets].sort((a,b)=>combatMonsters(g).find(m=>m.uid===b.uid).power-combatMonsters(g).find(m=>m.uid===a.uid).power);const removed=combatMonsters(g).find(m=>m.uid===targets[0]?.uid);if(!removed||combatStrength(g)>monsterPower(g)-removed.power)actions.push({type:'special',uid:c.uid,targetUid:removed?.uid,priority:2})}
   for(const c of p.hand.filter(c=>['helpMe','killNose','dowsing'].includes(c.effect))){const options=specialOptions(g,actor,c);if(options?.targets.length){const target=c.effect==='dowsing'?options.targets.find(t=>[...(g.discards?.doors||[]),...(g.discards?.treasures||[])].some(x=>x.uid===t.uid&&(x.type==='level'&&p.level<9||x.effect==='hoard'||x.type==='potion'))):options.targets[0];if(target)actions.push({type:'special',uid:c.uid,targetUid:target.uid,priority:c.effect==='dowsing'?3:7})}}
   const doppel=p.hand.find(c=>c.effect==='doppleganger'&&specialOptions(g,actor,c));if(doppel&&combatStrength(g)*2>monsterPower(g))actions.push({type:'special',uid:doppel.uid,priority:4});const potion=p.hand.filter(c=>c.type==='potion'&&(!c.perIdentity||[g.turn,...(g.helper===null?[]:[g.helper])].some(i=>has(g.players[i],c.perIdentity)))).sort((a,b)=>(a.bonus>=deficit?0:1)-(b.bonus>=deficit?0:1)||a.bonus-b.bonus)[0];if(potion&&(profile.spend>.5||potion.bonus>=deficit))actions.push({type:'play',uid:potion.uid,priority:5});
   if(actions.length)return actions.sort((a,b)=>b.priority-a.priority)[0];
@@ -122,12 +124,12 @@ export function chooseCurseResponse(g,prompt){
 }
 
 // Choose a legal die result for the particular roll: a low Orc roll means death.
-export function chooseDieResponse(g,{actor,roller,result,cards,monster,purpose='escape'}){
+export function chooseDieResponse(g,{actor,roller,result,raw=result,cards,monster,purpose='escape'}){
  const p=g.players[actor],own=actor===roller,low=purpose==='badStuff';
  const allies=actor===g.turn&&roller===g.helper||actor===g.helper&&roller===g.turn;
  const orc=low&&monster?.badStuff?.some(e=>e.type==='orcStomp');
  const penalty=-(g.players[roller].curses||[]).filter(c=>c.curseKey==='chicken').length;
  const desired=own?(low?(orc?Math.min(6,3-penalty):1):6):(low?(orc?1:6):1);
  const worthwhile=own?(low?(orc?result!==desired:result>2):result<5):!allies&&(g.players[roller].level>=8||botProfile(p).spite>.6);
- return worthwhile&&result!==desired&&cards.length?{uid:cards[0].uid,value:desired}:null;
+ const normal=cards.find(c=>c.action!=='felineIntervention'),cat=cards.find(c=>c.action==='felineIntervention');if(normal&&worthwhile&&result!==desired)return{uid:normal.uid,value:desired};if(cat&&raw!==result&&(own?(low?raw<result:raw>result):!allies&&(low?raw>result:raw<result)))return{uid:cat.uid};return null;
 }

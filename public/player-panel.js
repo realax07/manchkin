@@ -45,6 +45,7 @@ export function personalEffects(game,actor,catalog){
   card:entry.card||findCard(afflictionSources[entry.id.split('-')[0]])
  }));
  const buffs=[];
+ if(player.couchActive)buffs.push({card:player.equipment.find(c=>c.couch),name:'Заклинательное ложе',amount:0,detail:'Также волшебник до конца боя; −1 к смывке.'});
  if(!levelsOnly){
   for(const item of player.equipment){
    if(['class-aura','race-aura'].includes(item.slot)){

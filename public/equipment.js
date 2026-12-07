@@ -35,14 +35,14 @@ export function equipPlan(p,c,replaceUid=null){
     return replacement?{ok:true,remove:[replacement]}:{ok:false,choices:same,reason:'Все места заняты. Выбери карту, которую заменишь.'};
   }
   if(c.big&&!c.ignoreBigLimit&&c.slot!=='steed'&&!has(p,'Dwarf')&&p.equipment.some(x=>x.big&&!x.ignoreBigLimit&&x.slot!=='steed'&&!exceptionalItem(p,x)&&!same.includes(x)))return{ok:false,reason:'Можно носить только одну большую шмотку. Дварфу можно больше.'};
-  if(['head','body'].includes(c.slot)){const remove=same.filter(x=>(!!x.overSlot&&!x.cursedThingy)===!!c.overSlot);if(remove.some(c=>c.cursedThingy))return{ok:false,reason:'Слот занят проклятой вещью.'};return{ok:true,remove}};
+  if(['head','body'].includes(c.slot)||c.slot==='feet'&&(c.overSlot||same.some(x=>x.overSlot))){const remove=same.filter(x=>(!!x.overSlot&&!x.cursedThingy)===!!c.overSlot);if(remove.some(c=>c.cursedThingy))return{ok:false,reason:'Слот занят проклятой вещью.'};return{ok:true,remove}};
   if(c.slot==='none')return{ok:true,remove:[]};
   if(c.slot==='steed'&&!has(p,'Centaur')){const limit=1+p.equipment.reduce((n,x)=>n+(itemUsable(p,x)?x.extraSteeds||0:0),0);if(same.length<limit)return{ok:true,remove:[]};if(same.length>1){const replacement=same.find(x=>x.uid===replaceUid);return replacement?{ok:true,remove:[replacement]}:{ok:false,choices:same,reason:'Выбери скакуна для замены.'}}}
   if(c.slot==='hand'){
-    const cost=handCost(c,p),used=same.reduce((n,x)=>n+handCost(x,p),0);
-    if(cost>handCapacity(p))return{ok:false,reason:'Нужно больше двух рук.'};
-    if(used+cost<=handCapacity(p))return{ok:true,remove:[]};
-    if(cost>=handCapacity(p)||same.length===1)return same.some(c=>c.cursedThingy)?{ok:false,reason:'Рука занята проклятой вещью.'}:{ok:true,remove:same};
+    const capacity=handCapacity(p)+(!c.cursedThingy?c.extraHands||0:0),cost=handCost(c,p),used=same.reduce((n,x)=>n+handCost(x,p),0);
+    if(cost>capacity)return{ok:false,reason:'Нужно больше двух рук.'};
+    if(used+cost<=capacity)return{ok:true,remove:[]};
+    if(cost>=capacity||same.length===1)return same.some(c=>c.cursedThingy)?{ok:false,reason:'Рука занята проклятой вещью.'}:{ok:true,remove:same};
     const replacement=same.find(x=>x.uid===replaceUid&&!x.cursedThingy);
     return replacement?{ok:true,remove:[replacement]}:{ok:false,choices:same,reason:'Обе руки заняты. Выбери оружие для замены.'};
   }
@@ -50,7 +50,7 @@ export function equipPlan(p,c,replaceUid=null){
   if(has(p,'Centaur')&&c.slot==='feet'){if(same.length<2)return{ok:true,remove:[]};const replacement=same.find(x=>x.uid===replaceUid);return replacement?{ok:true,remove:[replacement]}:{ok:false,choices:same,reason:'Выбери одну из двух обувок для замены.'}}
   return{ok:true,remove:same};
 }
-function normalizeGear(p){const overflow=[],feet=p.equipment.filter(c=>c.slot==='feet'&&!exceptionalItem(p,c)),steeds=p.equipment.filter(c=>c.slot==='steed'&&!exceptionalItem(p,c)),big=p.equipment.filter(c=>c.big&&!c.ignoreBigLimit&&c.slot!=='steed'&&!exceptionalItem(p,c));if(!has(p,'Centaur')){overflow.push(...feet.slice(1));const limit=1+p.equipment.reduce((n,c)=>n+(itemUsable(p,c)?c.extraSteeds||0:0),0);overflow.push(...steeds.slice(limit))}if(!has(p,'Dwarf'))overflow.push(...big.slice(1));p.equipment=p.equipment.filter(c=>!overflow.includes(c));return [...new Map(overflow.map(c=>[c.uid,c])).values()]}
+export function normalizeGear(p){const overflow=[],feet=p.equipment.filter(c=>c.slot==='feet'&&!c.overSlot&&!exceptionalItem(p,c)),steeds=p.equipment.filter(c=>c.slot==='steed'&&!exceptionalItem(p,c)),big=p.equipment.filter(c=>c.big&&!c.ignoreBigLimit&&c.slot!=='steed'&&!exceptionalItem(p,c));if(!has(p,'Centaur')){overflow.push(...feet.slice(1));const limit=1+p.equipment.reduce((n,c)=>n+(itemUsable(p,c)?c.extraSteeds||0:0),0);overflow.push(...steeds.slice(limit))}if(!has(p,'Dwarf'))overflow.push(...big.slice(1));p.equipment=p.equipment.filter(c=>!overflow.includes(c));return [...new Map(overflow.map(c=>[c.uid,c])).values()]}
 export function syncOverlays(p){p.equipment=p.equipment.map(c=>c.overSlot?{...c,overlayBaseUid:p.equipment.find(base=>base.slot===c.slot&&!base.overSlot&&!exceptionalItem(p,base))?.uid??null}:c)}
 export function equipCard(p,c,replaceUid=null){
   const plan=equipPlan(p,c,replaceUid);if(!plan.ok)return plan;if(c.hirelingUid&&!exceptionalItem(p,c))delete c.hirelingUid;
@@ -67,7 +67,7 @@ export function unequip(p,uid){
     if(!identities.length)excess.push(...p.equipment.filter(x=>[`${kind}-mod`,`${kind}-aura`].includes(x.slot)));
     p.equipment=p.equipment.filter(x=>!excess.some(r=>r.uid===x.uid));removed.push(...excess);
   }
-  removed.push(...normalizeGear(p),...normalizeHands(p));p.hand.push(...removed);syncOverlays(p);return removed;
+  removed.push(...normalizeGear(p));const handOverflow=normalizeHands(p);p.hand.push(...removed);removed.push(...handOverflow);syncOverlays(p);return removed;
 }
 export function gearLayout(p){
   const hands=p.equipment.filter(c=>c.slot==='hand'&&!exceptionalItem(p,c));
@@ -75,7 +75,7 @@ export function gearLayout(p){
   const baseSlots=[...GEAR_SLOTS,...Array.from({length:Math.max(0,handCapacity(p)-2)},(_,i)=>({slot:'hand',name:`Дополнительная рука ${i+1}`,icon:'sword',index:i+2}))];
   const slots=baseSlots.flatMap(s=>has(p,'Centaur')&&s.slot==='feet'?[s,{...s,index:1,name:'Вторая обувка'}]:(has(p,'Centaur')||p.equipment.some(c=>c.extraSteeds))&&s.slot==='steed'?Array.from({length:p.equipment.filter(c=>c.slot==='steed').length+1},(_,i)=>({...s,index:i,name:`Скакун ${i+1}`})):[s]);
   slots.push(...p.equipment.filter(c=>c.slot==='none').map((c,i)=>({slot:'none',name:'Прочая шмотка',icon:c.icon,index:i})));
-  slots.push(...p.equipment.filter(c=>c.overSlot&&!exceptionalItem(p,c)).map(c=>({slot:c.slot,name:c.slot==='head'?'Поверх головняка':'Поверх брони',icon:c.icon,overlay:true})));
+  slots.push(...p.equipment.filter(c=>c.overSlot&&!exceptionalItem(p,c)).map(c=>({slot:c.slot,name:c.slot==='head'?'Поверх головняка':c.slot==='feet'?'Поверх обувки':'Поверх брони',icon:c.icon,overlay:true})));
   const normal=slots.map(s=>({...s,...(s.slot==='hand'?held[s.index]:{card:p.equipment.filter(c=>c.slot===s.slot&&!exceptionalItem(p,c)&&!!c.overSlot===!!s.overlay)[s.index||0]})}));
   return[...normal,...p.equipment.filter(c=>exceptionalItem(p,c)).map(c=>({slot:c.slot,name:c.cheatCard?'Шмотка с читом':'Шмотка наёмника',icon:c.icon,card:c}))];
 }

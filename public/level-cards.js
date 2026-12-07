@@ -3,6 +3,7 @@ export function hirelings(g){return g.players.flatMap((p,actor)=>p.equipment.fil
 export function levelTargets(g,actor,card){
  if(g.winner!==null||g.forcedEscapeReason||(g.pendingAxe||g.pendingMap)||g.pendingCurse||g.pendingEncounter||g.pendingDivine||!g.players[actor]||g.players[actor].dead||card.type!=='level')return[];
  if(card.levelCondition==='afterCombat'&&!(g.phase!=='combat'&&g.lastCombat?.turn===g.turn&&g.lastCombat?.round===g.round))return[];
+ if(card.levelCondition==='otherVictory'&&!(g.lastCombat?.won&&g.lastCombat.round===g.round&&g.lastCombat.turn!==actor))return[];
  if(card.levelCondition==='hireling'&&!hirelings(g).length)return[];
  const highest=Math.max(...g.players.map(p=>p.level));
  return g.players.flatMap((p,i)=>!p.dead&&p.level<9&&(card.levelCondition!=='notHighest'||p.level<highest)?[i]:[]);

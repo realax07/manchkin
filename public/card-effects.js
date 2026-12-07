@@ -1,3 +1,4 @@
+import {monsterLevel} from './monster-level.js';
 import {afflicted,canInterfere,boomReturn,clothing} from './axe-mechanics.js';
 import {exceptionalItem} from './item-links.js';
 import {CHOICE_BAD_STUFF,runBadStuffChoices,badStuffChoices,defaultBadStuffChoice} from './bad-stuff-choices.js';
@@ -5,7 +6,7 @@ import {guaranteeEscape,hasEscapeGuarantee} from './escape-state.js';
 import {finishCombatCards} from './combat-cards.js';
 import {hasMirror,curseCombatPenalty,finishCombatCurses,loseHeadgearCurse,diePenalty,cleanIdentities,itemsInPlay} from './curses.js';
 import {CHECKED_RULES} from './card-rules-data.js';
-import {has,traitBonus} from './traits.js';
+import {has,traitBonus,effectiveSex} from './traits.js';
 import {discard,takeTreasure,deckOf,discardOverlays} from './decks.js';
 // Checked card metadata is separate from the sample catalog. Unknown printed
 // rules are flagged rather than inferred from artwork or the card's name.
@@ -14,15 +15,15 @@ export const RULE_SOURCE='https://munchkin.game/gameplay/faq/';
 export function registerRules(rules){Object.assign(CARD_RULES,rules)}
 export function applyCardRules(c){const r=CARD_RULES[c.en];if(r){Object.assign(c,structuredClone(r));c.rulesStatus=r.rulesStatus||'verified';c.rulesSource=r.source||RULE_SOURCE;if(c.type==='monster')c.printedPower=c.power}else if(['monster','item','potion','escape','level'].includes(c.type)){c.rulesStatus??='unverified';c.rulesNote??='Печатный текст пока не подтверждён. Показан базовый эффект адаптации.'}return c}
 const singleProtected=(p,kind)=>p.equipment.filter(c=>c.slot===kind).length===1&&p.equipment.some(c=>c.slot===`${kind}-mod`);
-const itemIdentity=(p,en)=>p.equipment.some(c=>c.itemIdentity===en);
+const itemIdentity=(p,en)=>p.equipment.some(c=>c.itemIdentity===en&&!c.cursedThingy);
 const raceNames=['Human','Elf','Dwarf','Halfling','Orc','Gnome','Centaur','Lizard Guy','Bug'];
 export const monsterIdentity=(p,en)=>raceNames.includes(en)&&p.equipment.some(c=>c.itemIdentity&&!c.cursedThingy)?p.equipment.some(c=>c.itemIdentity===en&&!c.cursedThingy):has(p,en);
 export const targetsIdentity=(p,en)=>monsterIdentity(p,en)&&(p.equipment.some(c=>c.itemIdentity===en&&!c.cursedThingy)||en==='Human'||!singleProtected(p,raceNames.includes(en)?'race':'class'));
-export function itemUsable(p,c){if(c.cursedThingy)return false;if(exceptionalItem(p,c))return true;if(c.slot==='feet'&&afflicted(p,'bigFeet'))return false;if((p.curses||[]).some(c=>c.curseKey==='tinyHands')&&c.slot==='hand'&&(c.hands||1)>1)return false;if(c.requires&&!c.requires.some(en=>has(p,en)||itemIdentity(p,en)))return false;if(c.forbids?.some(en=>targetsIdentity(p,en)))return false;if(c.sexOnly&&p.sex!==c.sexOnly)return false;return true}
-export function itemBonus(p,c,g=null){if(g?.phase==='combat'&&c.slot==='hand'&&((g.monsters||[]).some(m=>m.noWeapons)||afflicted(p,'noWeaponsNext')))return 0;if(c.siege&&g?.phase==='combat'&&!g.siegeDecisions?.[c.uid])return 0;if(c.noBonusAgainst&&g?.phase==='combat'&&(g.monsters||[g.monster]).some(m=>m?.en===c.noBonusAgainst))return 0;if(!itemUsable(p,c)||g?.phase==='combat'&&hasMirror(p)&&(c.type==='item'||c.isItem)&&c.slot!=='body')return 0;let n=(c.bonus||0)+(c.itemEnhancers||[]).reduce((n,c)=>n+(c.bonus||0),0);for(const b of c.sexBonuses||[])if(p.sex===b.sex)n+=b.bonus;for(const b of c.identityBonuses||[])if(has(p,b.identity))n+=b.bonus;if(c.fire&&g?.phase==='combat'&&(g.monsters||[g.monster]).filter(Boolean).some(m=>m.immuneFire))return 0;if(c.fire&&g?.phase==='combat'&&(g.monsters||[]).some(m=>m.doubleFire))n*=2;return n}
+export function itemUsable(p,c){if(c.cursedThingy)return false;if(exceptionalItem(p,c))return true;if(c.slot==='feet'&&(p.noFootgear||afflicted(p,'bigFeet')))return false;if((p.curses||[]).some(c=>c.curseKey==='tinyHands')&&c.slot==='hand'&&(c.hands||1)>1)return false;if(c.requires&&!c.requires.some(en=>has(p,en)||itemIdentity(p,en)))return false;if(c.forbids?.some(en=>targetsIdentity(p,en)))return false;if(c.sexOnly&&effectiveSex(p)!==c.sexOnly)return false;return true}
+export function itemBonus(p,c,g=null){if(g?.phase==='combat'&&c.slot==='hand'&&((g.monsters||[]).some(m=>m.noWeapons)||afflicted(p,'noWeaponsNext')))return 0;if(c.siege&&g?.phase==='combat'&&!g.siegeDecisions?.[c.uid])return 0;if(c.noBonusAgainst&&g?.phase==='combat'&&(g.monsters||[g.monster]).some(m=>m?.en===c.noBonusAgainst))return 0;if(!itemUsable(p,c)||g?.phase==='combat'&&hasMirror(p)&&(c.type==='item'||c.isItem)&&c.slot!=='body')return 0;let n=(c.bonus||0)+(c.itemEnhancers||[]).reduce((n,c)=>n+(c.bonus||0),0);for(const b of c.sexBonuses||[])if(effectiveSex(p)===b.sex)n+=b.bonus;for(const b of c.identityBonuses||[])if(has(p,b.identity))n+=b.bonus;if(g?.phase==='combat'){const ms=(g.monsters||[g.monster]).filter(Boolean);if(c.undeadCombatBonus&&ms.some(m=>m.undead))n+=c.undeadCombatBonus;if(c.monsterInitialBonus&&ms.some(m=>(m.en||'').toUpperCase().startsWith(c.monsterInitialBonus.letter.toUpperCase())))n+=c.monsterInitialBonus.bonus}if(c.fire&&g?.phase==='combat'&&(g.monsters||[g.monster]).filter(Boolean).some(m=>m.immuneFire))return 0;if(c.fire&&g?.phase==='combat'&&(g.monsters||[]).some(m=>m.doubleFire))n*=2;if(g?.phase==='combat'&&(g.combatCards||[]).some(e=>e.itemMultiplier&&e.itemUid===c.uid))n*=3;return n}
 export function canUsePotion(g,actor,c){if(!canInterfere(g,actor))return false;if(g.phase!=='combat'||!(c.type==='potion'&&c.isPotion!==false&&c.en!=='Pretty Balloons'||/\bPotion\b/.test(c.en||'')))return true;const fighters=[g.turn,...(g.helper===null?[]:[g.helper])];return fighters.includes(actor)||!fighters.some(i=>g.players[i].equipment.some(item=>item.blockOutsidePotions&&itemUsable(g.players[i],item)))}
-export const characterPower=(p,g=null)=>p.level+p.equipment.reduce((n,c)=>n+itemBonus(p,c,g),0)+traitBonus(p)+(g?.phase==='combat'?curseCombatPenalty(p):0);
-export function monsterModifiers(g,m){const fighters=[g.players[g.turn],...(g.helper===null?[]:[g.players[g.helper]])];let n=0;for(const b of m.against||[])if(fighters.some(p=>targetsIdentity(p,b.identity)))n+=b.bonus;for(const b of m.againstAny||[])if(fighters.some(p=>b.identities.some(en=>targetsIdentity(p,en))))n+=b.bonus;if(m.soloBonus&&g.helper===null)n+=m.soloBonus;if(m.againstSex&&fighters.some(p=>p.sex===m.againstSex.sex))n+=m.againstSex.bonus;if(m.gmMonster&&(g.weekday??new Date().getDay())===6)n-=2;if(m.snot&&(g.monsters||[]).some(x=>x.nose)||m.nose&&(g.monsters||[]).some(x=>x.snot))n+=6;return n}
+export const characterPower=(p,g=null)=>p.level+p.equipment.reduce((n,c)=>n+itemBonus(p,c,g),0)+traitBonus(p)+(g?.phase==='combat'?curseCombatPenalty(p)-((g.monsters||[g.monster]).some(m=>m?.plant)?p.plantPenalty||0:0):0);
+export function monsterModifiers(g,m){const fighters=[g.players[g.turn],...(g.helper===null?[]:[g.players[g.helper]])];let n=m.againstClassless&&fighters.some(p=>!p.equipment.some(c=>c.type==='class'))?m.againstClassless:0;for(const b of m.against||[])if(fighters.some(p=>(b.bonus<0?monsterIdentity:targetsIdentity)(p,b.identity)))n+=b.bonus;for(const b of m.againstAny||[])if(fighters.some(p=>b.identities.some(en=>(b.bonus<0?monsterIdentity:targetsIdentity)(p,en))))n+=b.bonus;for(const b of m.againstModifiers||[])if(fighters.some(p=>p.equipment.some(c=>c.type===b.type)))n+=b.bonus;for(const e of g.combatCards||[])if(e.card.type==='enhancer'&&e.targets?.includes(m.uid))for(const b of e.card.against||[])if(fighters.some(p=>(b.bonus<0?monsterIdentity:targetsIdentity)(p,b.identity)))n+=b.bonus;if(m.twoWeaponsBonus&&fighters.some(p=>p.equipment.filter(c=>c.slot==='hand'&&itemUsable(p,c)).length<2))n+=m.twoWeaponsBonus;if(m.soloBonus&&g.helper===null)n+=m.soloBonus;if(m.againstSex&&fighters.some(p=>effectiveSex(p)===m.againstSex.sex))n+=m.againstSex.bonus;if(m.gmMonster&&(g.weekday??new Date().getDay())===6)n-=2;if(m.snot&&(g.monsters||[]).some(x=>x.nose)||m.nose&&(g.monsters||[]).some(x=>x.snot))n+=6;return n}
 export function automaticEscape(p,m){if(m.nose&&has(p,'Gnome'))return true;return !!(!m.noEscape&&(!!m.noPursuitBelow&&p.level<=m.noPursuitBelow&&(!m.pursuesIdentity||!targetsIdentity(p,m.pursuesIdentity))||!!m.neverPursues||m.noPursuitRace?.some(en=>has(p,en))))}
 export const itemPrice=c=>c.skunkDiscount?Math.floor((c.gold??0)/2):c.tamed?0:c.gold??(c.type==='item'||c.isItem?500:0);
 export const saleValue=c=>Number.isFinite(itemPrice(c))?Math.max(0,itemPrice(c)):0;
@@ -38,7 +39,16 @@ export function badStuff(g,p,m,options={}){
  const {rollDie=()=>1+Math.floor(Math.random()*6),chooseCards=null}=options;
  const effects=m.badStuff||[{type:m.death?'death':'levels',amount:1}],notes=[];
  for(const effect of effects){
+  if(effect.sex&&effectiveSex(p)!==effect.sex||effect.unlessSlot&&p.equipment.some(c=>c.slot===effect.unlessSlot))continue;
+  if(effect.type==='stickFigure'){p.stickFigure={sexes:g.players.map(x=>x.sex)};notes.push('Ты стал чёрным и плоским палочником без пола до смены пола другого игрока.')}
+  if(effect.type==='skipTurn'){p.skipTurns=(p.skipTurns||0)+1;notes.push('Следующий ход пропускается.')}
+  if(effect.type==='sugarRush'){p.sugarRush=true;notes.push('Обязан предлагать бесплатную помощь до следующего проигранного боя.')}
+  if(effect.type==='noFootgear'){p.noFootgear=true;notes.push('Больше нельзя пользоваться обувкой.')}
+  if(effect.type==='plantPenalty'){p.plantPenalty=(p.plantPenalty||0)+effect.amount;notes.push(`До конца игры −${effect.amount} в боях с растениями.`)}
+  if(effect.type==='guilt'){let lost=0;const original=p.level;for(const other of g.players)if(other!==p&&!other.dead&&other.level<original&&other.level<9){other.level++;lost++}p.level=Math.max(1,p.level-lost);notes.push(`Остальные потеряли ${lost} уровней; ты теряешь столько же.`)}
+  if(effect.type==='loseBonusItems'){const lost=itemsInPlay(p).filter(c=>!c.cursedThingy&&itemBonus(p,c)>effect.above);p.equipment=p.equipment.filter(c=>!lost.includes(c));p.carried=(p.carried||[]).filter(c=>!lost.includes(c));discard(g,lost);notes.push(`Потеряно шмоток с бонусом выше +${effect.above}: ${lost.length}.`)}
   if(CHOICE_BAD_STUFF.has(effect.type)){notes.push(runBadStuffChoices(g,p,m,effect,options));continue}
+  if(effect.type==='narrative')notes.push(effect.text);
   if(effect.type==='fungus'){const amount=(targetsIdentity(p,'Elf')?2:1)*(m.humongous?2:1);p.level=Math.max(1,p.level-amount);notes.push(`−${amount} ур.`)}
   if(effect.type==='loseFire'||effect.type==='loseRestricted'){const identities=p.equipment.filter(c=>c.type===effect.kind).map(c=>c.en),lost=itemsInPlay(p).filter(c=>!c.cursedThingy&&(effect.type==='loseFire'?c.fire:(c.requires||[]).some(en=>identities.includes(en))||(c.identityBonuses||[]).some(b=>identities.includes(b.identity))));p.equipment=p.equipment.filter(c=>!lost.includes(c));p.carried=(p.carried||[]).filter(c=>!lost.includes(c));discard(g,lost);notes.push(`Потеряно шмоток: ${lost.length}.`)}
   if(effect.type==='skunk'){const clothes=itemsInPlay(p).filter(clothing);p.skunkClothes=clothes.map(c=>c.uid);for(const c of clothes)c.skunkDiscount=true;notes.push('Пока вся нынешняя одежда не потеряна, никто не помогает. Цена этой одежды снижена вдвое.')}
@@ -76,16 +86,18 @@ export async function badStuffInteractive(g,p,m,{choose=null,rollDie=()=>1+Math.
 }
 // Active treasure effects operate on the same state as combat and AI.
 export function treasureActions(g,actor,{escaping=false}={}){
- const p=g.players[actor];if(!p)return[];const combat=g.phase==='combat',fighter=actor===g.turn||actor===g.helper,canAct=!p.dead&&g.winner===null&&!((g.pendingAxe||g.pendingMap)||g.pendingCurse)&&(escaping&&fighter||actor===g.turn&&!g.reaction||g.reaction?.order[g.reaction.index]===actor);
+ const p=g.players[actor];if(!p)return[];if(actor===g.turn&&!g.pendingAxe&&!g.pendingCurse&&!g.pendingMap&&g.winner===null&&p.equipment.some(c=>c.freudian&&!c.cursedThingy))return [{uid:p.equipment.find(c=>c.freudian&&!c.cursedThingy).uid,key:'freudian',name:'Опорки по Фрейду · выбрать пол',targets:[],consume:false},...treasureActionsWithoutSlippers(g,actor,{escaping})];return treasureActionsWithoutSlippers(g,actor,{escaping});}
+function treasureActionsWithoutSlippers(g,actor,{escaping=false}={}){const p=g.players[actor];if(!p)return[];const combat=g.phase==='combat',fighter=actor===g.turn||actor===g.helper,canAct=!p.dead&&g.winner===null&&!((g.pendingAxe||g.pendingMap)||g.pendingCurse)&&(escaping&&fighter||actor===g.turn&&!g.reaction||g.reaction?.order[g.reaction.index]===actor);
  if(!canAct||!fighter||!combat||actor!==g.turn&&!escaping)return[];
  const monsters=(g.monsters||[g.monster]).filter(m=>m&&!m.noEscape&&!hasEscapeGuarantee(g,actor,m));
  return [...p.hand,...p.equipment,...(p.carried||[])].filter(c=>c.action&&!c.cursedThingy).flatMap(c=>{
   const inPlay=p.equipment.includes(c)||(p.carried||[]).includes(c);
-  if(c.action==='ratEscape'&&inPlay){const targets=monsters.filter(m=>(m.printedPower??m.power)<=8);return targets.length?[{uid:c.uid,key:c.action,name:'Бросить крысу · смывка от одного монстра',targets:targets.map(m=>({uid:m.uid,name:m.name}))}]:[]}
+  if(c.action==='ratEscape'&&inPlay){const targets=monsters.filter(m=>monsterLevel(g,m)<=8);return targets.length?[{uid:c.uid,key:c.action,name:'Бросить крысу · смывка от одного монстра',targets:targets.map(m=>({uid:m.uid,name:m.name}))}]:[]}
   if(c.action==='sacrificeHireling'&&inPlay&&monsters.length)return[{uid:c.uid,key:c.action,name:'Пожертвовать наёмником · смывка от одного монстра',targets:monsters.map(m=>({uid:m.uid,name:m.name}))}];
   if(c.action==='sacrificeSteedAll'&&inPlay&&(g.monsters||[g.monster]).length>1&&monsters.length)return[{uid:c.uid,key:c.action,name:'Пожертвовать скакуном · смывка от всех доступных монстров',targets:[]}];
   if(c.action==='instantWall'&&monsters.length)return[{uid:c.uid,key:c.action,name:'Мгновенная стена · добровольная смывка из боя',targets:[]}];
   if(c.action==='babyOil'&&(g.monsters||[g.monster]).some(m=>m&&!hasEscapeGuarantee(g,actor,m)))return[{uid:c.uid,key:c.action,name:'Детское масло · смывка даже от неотпускающих монстров',targets:[]}];
+  if(c.action==='otherRingEscape'&&inPlay)return[{uid:c.uid,key:c.action,name:'Другое кольцо · потерять уровень и смыться',targets:[],consume:false}];
   if(c.action==='flight'&&monsters.length)return[{uid:c.uid,key:c.action,name:'Улететь от доступных монстров',targets:[]}];
   return[];
  });
@@ -94,14 +106,15 @@ export function useTreasure(g,actor,uid,targetUid=null,options={}){
  const action=treasureActions(g,actor,options).find(a=>a.uid===uid);if(!action)return{ok:false,reason:'Эффект этой карты сейчас недоступен.'};
  if(action.targets.length&&!action.targets.some(t=>t.uid===targetUid))return{ok:false,reason:'Нужна доступная цель.'};
  const p=g.players[actor],c=[...p.hand,...p.equipment,...(p.carried||[])].find(c=>c.uid===uid);
- p.hand=p.hand.filter(x=>x.uid!==uid);p.equipment=p.equipment.filter(x=>x.uid!==uid);if(p.carried)p.carried=p.carried.filter(x=>x.uid!==uid);discard(g,c);
+ if(action.key==='freudian'){g.pendingAxe={kind:'ccSex',actor};return{ok:true,text:'Выбери пол в опорках.',requiresRunAway:false}}
+ if(action.key==='otherRingEscape')p.level=Math.max(1,p.level-1);else{p.hand=p.hand.filter(x=>x.uid!==uid);p.equipment=p.equipment.filter(x=>x.uid!==uid);if(p.carried)p.carried=p.carried.filter(x=>x.uid!==uid);discard(g,c);}
  const monsters=(g.monsters||[g.monster]).filter(Boolean),targets=action.targets.length?monsters.filter(m=>m.uid===targetUid):monsters;
- guaranteeEscape(g,actor,targets,{ignoreNoEscape:action.key==='babyOil'});if(['instantWall','babyOil'].includes(action.key))for(const other of options.willingActors||[])if([g.turn,g.helper].includes(other)&&other!==null)guaranteeEscape(g,other,targets,{ignoreNoEscape:action.key==='babyOil'});g.combatRevision=(g.combatRevision||0)+1;
+ guaranteeEscape(g,actor,targets,{ignoreNoEscape:['babyOil','otherRingEscape'].includes(action.key)});if(['instantWall','babyOil'].includes(action.key))for(const other of options.willingActors||[])if([g.turn,g.helper].includes(other)&&other!==null)guaranteeEscape(g,other,targets,{ignoreNoEscape:['babyOil','otherRingEscape'].includes(action.key)});g.combatRevision=(g.combatRevision||0)+1;
  return{ok:true,text:`${p.name}: ${action.name}. Бой окончен, теперь смываемся.`,card:c,requiresRunAway:true};
 }
 export async function rollWithInterference(g,roller,raw,choose,context={}){
  let result=raw;const order=g.players.map((_,i)=>(roller+i)%g.players.length);let changes=0;
- for(;;){let changed=false;for(const actor of order){const p=g.players[actor],own=actor===roller,cards=p.hand.filter(c=>c.action===(own?'loadedDie':'reloadedDie'));if(!cards.length||p.dead)continue;const choice=await choose({actor,roller,result,cards:[...cards],...context});const card=cards.find(c=>c.uid===choice?.uid);if(!card||!Number.isInteger(choice.value)||choice.value<1||choice.value>6)continue;p.hand=p.hand.filter(c=>c.uid!==card.uid);discard(g,card);result=choice.value;changed=true;changes++;if(changes>100)return result}if(!changed)return result}
+ for(;;){let changed=false;for(const actor of order){const p=g.players[actor],own=actor===roller,cards=p.hand.filter(c=>c.action===(own?'loadedDie':'reloadedDie')||c.action==='felineIntervention');if(!cards.length||p.dead)continue;const choice=await choose({actor,roller,result,raw,cards:[...cards],...context});const card=cards.find(c=>c.uid===choice?.uid);if(card?.action==='felineIntervention'){p.hand=p.hand.filter(c=>c.uid!==card.uid);discard(g,card);return raw}if(!card||!Number.isInteger(choice.value)||choice.value<1||choice.value>6)continue;p.hand=p.hand.filter(c=>c.uid!==card.uid);discard(g,card);result=choice.value;changed=true;changes++;if(changes>100)return result}if(!changed)return result}
 }
 
 export function awardDarkAfterEscape(g,died=false){if(g.escapeResolved)return;g.escapeResolved=true;for(const actor of g.saboteurs||[]){const p=g.players[actor];if(p.equipment.some(c=>c.darkSabotage)){p.level=Math.min(died?10:9,p.level+1);if(p.level===10)g.winner=actor}}}

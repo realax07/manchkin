@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-25",
+  "status": "completed",
+  "tool": "image_gen.imagegen (built-in)",
+  "scope": "Clerical Errors illustrations, batch 02, eight monsters",
+  "jobs": [
+    {
+      "id": "cleric-art-poison-ivy-kudzu-flytrap",
+      "en": "Poison Ivy Kudzu Flytrap",
+      "name": "Кудзу — ядовитая мухоловка",
+      "alt": "Огромная зубастая мухоловка в лианах смущённо выплёвывает пустой рыцарский шлем.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One giant carnivorous fantasy plant with a single broad green Venus-flytrap mouth lined with rounded teeth, spotted red inside. Exactly two leafy side branches curl outward from one thick stem. Tangled kudzu vines and ivy leaves at its base. One small empty knight helmet caught between the front teeth as if the plant bit something too crunchy; embarrassed crossed eyes above the mouth. Entire plant visible with breathing room, no humans, no human hands, no extra heads.",
+      "file": "assets/illustrations/cleric-art-poison-ivy-kudzu-flytrap-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-85d4e27b-bb7e-4242-99fd-2a35bd766f1e.png"
+    },
+    {
+      "id": "cleric-art-resident-weevil",
+      "en": "Resident Weevil",
+      "name": "Обнаглый пшиц",
+      "alt": "Самодовольный долгоносик в домашнем халате захватил маленький дом из ореховой скорлупы.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One smug cartoon weevil beetle, with a long curved snout, exactly two antennae, and exactly six clearly separated limbs: two forelimbs in the sleeves of a purple dressing gown, two middle limbs resting visibly on the armchair, two hindlegs in slippers. It sits in an oversized nutshell armchair beside a tiny walnut-shell house, one forelimb holding an acorn teacup, the other waving visitors away. Insect fantasy caricature, not a human or zombie, all body parts readable and whole subject visible.",
+      "file": "assets/illustrations/cleric-art-resident-weevil-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-a131c574-1d8a-482c-99c6-377c7e703e15.png"
+    },
+    {
+      "id": "cleric-art-redneck-tree",
+      "en": "Redneck Tree",
+      "name": "Деревенщина",
+      "alt": "Дерево-деревенщина в клетчатом жилете сердито охраняет свою грядку, подпирая бок ветвью.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One squat anthropomorphic oak tree with an expressive grumpy face in the trunk, exactly two thick branch arms, spreading root feet and leafy crown. A tiny blank straw hat on top, a red plaid vest around the trunk. One branch-hand on hip, the other points sternly at a tiny neat row of three mushrooms. Rural gardener joke, whole tree visible, no tools, no human limbs, no lettering.",
+      "file": "assets/illustrations/cleric-art-redneck-tree-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-438af6e7-ac82-458c-abfc-48e67621fc45.png"
+    },
+    {
+      "id": "cleric-art-seven-year-lich",
+      "en": "Seven Year Lich",
+      "name": "Семилетняя мэрлич",
+      "alt": "Костлявый лич в потрёпанном халате тщетно чешет спину деревянной чесалкой.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One comical ancient skeletal lich wearing a tattered turquoise dressing gown with purple cuffs and a small crooked crown. Exactly two skeletal arms and two skeletal legs: one hand reaches behind his shoulder holding a simple wooden back-scratcher whose little rake end touches the middle of his back; other hand rests on his hip. He twists awkwardly with an exasperated eye-socket expression, whole figure visible. Sparse wisps of harmless purple magic, no gore, no extra bones or limbs.",
+      "file": "assets/illustrations/cleric-art-seven-year-lich-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-94d26a42-36e8-4b55-8048-271db90db590.png"
+    },
+    {
+      "id": "cleric-art-dead-sea-trolls",
+      "en": "The Dead Sea Trolls",
+      "name": "Мёртвоморские тролли",
+      "alt": "Два солёных тролля-нежити возмущённо дрейфуют в мелкой луже, прилипнув к спасательному кругу.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: Exactly two funny undead sea trolls with pale sea-green skin, broad lumpy noses, seaweed hair and patches of white salt crystals. Both squeezed into one oversized orange lifebuoy floating in a shallow blue brine puddle. Show two heads and exactly four arms, one pair belonging clearly to each troll, resting over the ring rim; legs entirely hidden below the water and ring, no extra limbs. One looks seasick, the other indignantly pinches his nose. No gore or text, whole lifebuoy visible.",
+      "file": "assets/illustrations/cleric-art-dead-sea-trolls-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-eaaffdf3-3670-4288-bd0d-44ca52b45f53.png"
+    },
+    {
+      "id": "cleric-art-male-chauvinist-pig",
+      "en": "Male Chauvinist Pig",
+      "name": "Хряк-шовинист",
+      "alt": "Самодовольный хряк в жилетке и крошечной короне раздувает грудь перед пустым зеркалом.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One absurdly self-important male pink anthropomorphic pig in a burgundy waistcoat, bow tie and tiny golden crown balanced on one ear. Exactly two arms with cloven-hoof hands: one proudly holds a small oval hand mirror facing away from viewer, the other points to his own puffed-out chest. Exactly two short legs with hoof feet. Smug raised eyebrow, large curled moustache, curly tail. Whole figure visible, no writing or other characters.",
+      "file": "assets/illustrations/cleric-art-male-chauvinist-pig-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-8b61dcdf-c0b7-4db2-aea2-3d85f99ce956.png"
+    },
+    {
+      "id": "cleric-art-medusa",
+      "en": "Medusa",
+      "name": "Медуза",
+      "alt": "Медуза в тёмных очках старается причесать шипящих змей, одна из которых держит бантик.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One humorous fantasy gorgon with a green-skinned human upper body, dark round sunglasses, purple tunic and exactly two arms. Five clearly distinct green snakes form her hair, each with one head and a continuous visible neck, no other heads. One snake wears a small pink bow and looks proud. Gorgon holds a single wide-tooth comb in one hand, the other hand palm-up in resignation. Lower body is one thick coiled snake tail rather than legs. Clear silhouette and simple clean composition, no mirror, no petrified people, no gore.",
+      "file": "assets/illustrations/cleric-art-medusa-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-f6d8b37d-a752-430c-a71c-f6b36adae090.png"
+    },
+    {
+      "id": "cleric-art-stick-figure",
+      "en": "Stick Figure",
+      "name": "Палочник",
+      "alt": "Тонкий чернильный палочник с возмущённым лицом примеряет огромный объёмный шлем.",
+      "prompt": "Use case: illustration-story. One square original illustration for a humorous fantasy card game, readable at 384x384. Funny expressive caricature, bold clean ink contours, watercolor and gouache on warm mottled parchment, saturated colors, chunky forms, strong silhouette. Centered subject with comfortable margins, simple background, one clear visual joke. No text, letters, numbers, logos, watermark, card frame, panels or copied published card artwork. Clear separate limbs and objects. Subject: One deliberately flat black ink stick figure come to life on warm parchment: one round head with an indignant simple cartoon face, one thin straight torso, exactly two thin arms, exactly two thin legs. Its two hands hold the sides of a huge three-dimensional steel knight helmet balanced askew on its head. The helmet is comically far too wide for the tiny flat body; a tiny shadow under its feet highlights the contrast. Whole figure visible, no human muscle anatomy, no extra limbs or other characters.",
+      "file": "assets/illustrations/cleric-art-stick-figure-v1.jpg",
+      "date": "2026-11-25",
+      "status": "ready",
+      "source": "/Users/ekotov/.codex/generated_images/01a1635a-ac10-74f2-af2f-83f9b3873185/exec-609240ec-8f83-4b28-9e6e-02e9ff6cc720.png"
+    }
+  ]
+}

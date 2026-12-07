@@ -1007,5 +1007,101 @@ export const GENERATED_CARD_ART={
   "Mommy": {
     "file": "assets/illustrations/axe-art-mommy-v1.jpg",
     "alt": "Маленький монстрик позвал огромную маму, которая принесла ему забытый шарфик."
+  },
+  "Goldfish": {
+    "file": "assets/illustrations/cleric-art-goldfish-v1.jpg",
+    "alt": "Невозмутимая золотая рыбка в миске выпускает пузырьки, пока крошечный шлем лежит снаружи."
+  },
+  "Rapier Twit": {
+    "file": "assets/illustrations/cleric-art-rapier-twit-v1.jpg",
+    "alt": "Самодовольный дуэлянт в нелепом перьевом берете демонстрирует тонкую рапиру."
+  },
+  "Barrel of Monkeys": {
+    "file": "assets/illustrations/cleric-art-barrel-of-monkeys-v1.jpg",
+    "alt": "Три озорные мартышки выглядывают из тесной деревянной бочки с украденным башмаком."
+  },
+  "Filthy Geats": {
+    "file": "assets/illustrations/cleric-art-filthy-geats-v1.jpg",
+    "alt": "Два чумазых варвара радостно несут украденные сапоги, сами стоя босиком в грязи."
+  },
+  "Fowl Fiend": {
+    "file": "assets/illustrations/cleric-art-fowl-fiend-v1.jpg",
+    "alt": "Рогатый куродемон с перепончатыми крыльями важно восседает на пустом шлеме."
+  },
+  "Gothyanki": {
+    "file": "assets/illustrations/cleric-art-gothyanki-v1.jpg",
+    "alt": "Мрачный готический воин в чёрных латах с раздражением держит чрезмерно яркий зонтик."
+  },
+  "Lord Yahoo": {
+    "file": "assets/illustrations/cleric-art-lord-yahoo-v1.jpg",
+    "alt": "Надменный лорд с огромным париком размахивает шляпой, запутавшись в собственной мантии."
+  },
+  "Over Bear": {
+    "file": "assets/illustrations/cleric-art-over-bear-v1.jpg",
+    "alt": "Огромный медведь с крошечными очками укоризненно смотрит сверху на пустой доспех."
+  },
+  "Poison Ivy Kudzu Flytrap": {
+    "file": "assets/illustrations/cleric-art-poison-ivy-kudzu-flytrap-v1.jpg",
+    "alt": "Огромная зубастая мухоловка в лианах смущённо выплёвывает пустой рыцарский шлем."
+  },
+  "Resident Weevil": {
+    "file": "assets/illustrations/cleric-art-resident-weevil-v1.jpg",
+    "alt": "Самодовольный долгоносик в домашнем халате захватил маленький дом из ореховой скорлупы."
+  },
+  "Redneck Tree": {
+    "file": "assets/illustrations/cleric-art-redneck-tree-v1.jpg",
+    "alt": "Дерево-деревенщина в клетчатом жилете сердито охраняет свою грядку, подпирая бок ветвью."
+  },
+  "Seven Year Lich": {
+    "file": "assets/illustrations/cleric-art-seven-year-lich-v1.jpg",
+    "alt": "Костлявый лич в потрёпанном халате тщетно чешет спину деревянной чесалкой."
+  },
+  "The Dead Sea Trolls": {
+    "file": "assets/illustrations/cleric-art-dead-sea-trolls-v1.jpg",
+    "alt": "Два солёных тролля-нежити возмущённо дрейфуют в мелкой луже, прилипнув к спасательному кругу."
+  },
+  "Male Chauvinist Pig": {
+    "file": "assets/illustrations/cleric-art-male-chauvinist-pig-v1.jpg",
+    "alt": "Самодовольный хряк в жилетке и крошечной короне раздувает грудь перед пустым зеркалом."
+  },
+  "Medusa": {
+    "file": "assets/illustrations/cleric-art-medusa-v1.jpg",
+    "alt": "Медуза в тёмных очках старается причесать шипящих змей, одна из которых держит бантик."
+  },
+  "Stick Figure": {
+    "file": "assets/illustrations/cleric-art-stick-figure-v1.jpg",
+    "alt": "Тонкий чернильный палочник с возмущённым лицом примеряет огромный объёмный шлем."
+  },
+  "Bobble-Head": {
+    "file": "assets/illustrations/cleric-art-bobble-head-v1.jpg",
+    "alt": "Зелёный монстрик с огромной болтающейся головой на пружине тщетно старается её удержать."
+  },
+  "Dryad": {
+    "file": "assets/illustrations/cleric-art-dryad-v1.jpg",
+    "alt": "Лесная дриада превращает кончик волшебной палочки в листочки, с улыбкой вернув её владельцу."
+  },
+  "Dopplegangsters": {
+    "file": "assets/illustrations/cleric-art-dopplegangsters-v1.jpg",
+    "alt": "Два одинаковых гангстера-монстрика пытаются украсть друг у друга кошельки."
+  },
+  "Gummi Golem": {
+    "file": "assets/illustrations/cleric-art-gummi-golem-v1.jpg",
+    "alt": "Прозрачный янтарный голем с прилипшим к животу сапогом растерянно разводит липкие руки."
+  },
+  "Kali": {
+    "file": "assets/illustrations/cleric-art-kali-v1.jpg",
+    "alt": "Синяя четырёхрукая воительница уверенно держит меч и щит, одновременно обмахиваясь веером и попивая чай."
+  },
+  "Kamikaze Kobolds": {
+    "file": "assets/illustrations/cleric-art-kamikaze-kobolds-v1.jpg",
+    "alt": "Два перепуганных кобольда тащат одну слишком большую бочку с комически коротким фитилём."
+  },
+  "Pack Rat": {
+    "file": "assets/illustrations/cleric-art-pack-rat-v1.jpg",
+    "alt": "Запасливая крыса с огромным рюкзаком сокровищ предлагает на выбор две разные блестящие вещи."
+  },
+  "Perfectly Ordinary Bunny Rabbit": {
+    "file": "assets/illustrations/cleric-art-ordinary-bunny-v1.jpg",
+    "alt": "Невинный белый кролик жуёт морковку, отбрасывая пугающе зубастую тень."
   }
 };

@@ -18,12 +18,14 @@ test('base art planning preserves the full 95 + 73 printed list and deduplicates
 test('every saved publisher name is either illustrated or in the queue, even when absent from the game',async()=>{
   const base=await json('reference/art/base-publisher-list.json');
   const catalog=await json('public/data/publisher-catalog.json');
+  const core=await json('reference/core-publisher-lists.json');
   const registry=await json('reference/art/registry.json');
   const backlog=await json('reference/art/backlog.json');
   const ready=new Set(registry.entries.map(e=>e.en));
   const pending=new Map(backlog.entries.map(e=>[e.en,e]));
   assert.equal(pending.size,backlog.entries.length);
-  for(const set of [{...base,id:'base'},...catalog.sets]) for(const g of set.groups) for(const name of g.names){
+  for(const set of [{...base,id:'base'},...core.sets.filter(s=>s.id!=='base'),...catalog.sets]) for(const g of set.groups) for(const name of g.names){
+    if(name==='(Blank)')continue;
     const en=name==='Curse! Lose a Level'?'Lose a Level':name;
     assert.ok(ready.has(en)||pending.has(en),`${set.id}: ${name} lost from art planning`);
     assert.ok(!(ready.has(en)&&pending.has(en)),en);

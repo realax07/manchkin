@@ -4,8 +4,8 @@ export const afflicted=(p,key)=>(p.curses||[]).some(c=>c.curseKey===key);
 export const blockedTreasure=p=>!!p.naughty||afflicted(p,'foolsGold');
 export const clothing=c=>['head','body','feet'].includes(c.slot)||c.belowWaist||/Codpiece|Pantyhose|Coat|Cloak|Knees/i.test(c.en||'');
 export const noHelpFor=(g,actor)=>afflicted(g.players[actor],'bo')||afflicted(g.players[actor],'necrophobia')&&(g.monsters||[]).some(m=>m.undead)||(g.players[actor].skunkClothes||[]).some(uid=>g.players[actor].equipment.some(c=>c.uid===uid)||(g.players[actor].carried||[]).some(c=>c.uid===uid));
-export const helperAllowed=(g,actor)=>!noHelpFor(g,g.turn)&&!((g.monsters||[]).some(m=>m.undead)&&afflicted(g.players[actor],'necrophobia'))&&!g.players[actor].dead;
-export const canInterfere=(g,actor,kind='card')=>!(g.phase==='combat'&&(g.monsters||[]).some(m=>m.skunk)&&![g.turn,g.helper].includes(actor)&&!['enhancer','wandering'].includes(kind));
+export const helperAllowed=(g,actor)=>!(g.monsters||[]).some(m=>m.noFightRace&&has(g.players[actor],m.noFightRace))&&(!g.players[g.turn].equipment.some(c=>c.awfulSocks&&!c.cursedThingy)||g.players[actor].equipment.some(c=>c.awfulSocks&&!c.cursedThingy))&&!noHelpFor(g,g.turn)&&!((g.monsters||[]).some(m=>m.undead)&&afflicted(g.players[actor],'necrophobia'))&&!g.players[actor].dead;
+export const canInterfere=(g,actor,kind='card',target=null)=>!(g.restrainedPairs||[]).some(e=>e.blocked===actor&&(target==null?[g.turn,g.helper].includes(e.protector):e.protector===target))&&!(g.blockedActors||[]).includes(actor)&&!(g.apatheticActors||[]).includes(actor)&&!(g.phase==='combat'&&(g.monsters||[]).some(m=>m.skunk)&&![g.turn,g.helper].includes(actor)&&!['enhancer','wandering'].includes(kind));
 export function refreshAxeCombat(g){
  if(g.phase!=='combat')return;
  const monsters=g.monsters||[],p=g.players[g.turn];

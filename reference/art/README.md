@@ -1,10 +1,10 @@
 # Учёт сгенерированных иллюстраций
 
-Готово: **252 рисунков**, покрывают **273 определений карт в игре**. Полная очередь по сохранённым спискам издателя и локальным подборкам: **1202 уникальных названий**. Из них **234** уже есть в игре и используют SVG; остальные ещё не импортированы в игровой движок. Объём игровых JPEG: **16799753 байт**.
+Готово: **276 рисунков**, покрывают **312 определений карт в игре**. Полная очередь по сохранённым спискам издателя и локальным подборкам: **1257 уникальных названий**. Из них **290** уже есть в игре и используют SVG; остальные ещё не импортированы в игровой движок. Объём игровых JPEG: **18578714 байт**.
 
 **Текущий приоритет — полный базовый оригинал, затем дополнения.** База: 168 печатных карт с повторами, 147 уникальных названий в [списке издателя](base-publisher-list.json); рисунки готовы для 147, осталось 0. В игровой подборке базы пока 147 определения, с рисунками 147. Завершение иллюстраций локальной подборки не означает завершение всей оригинальной коробки.
 
-Сохранённые официальные списки содержат 1404 записей, включая повторы между наборами. Ранее очередь считалась только по 486 уникальным именам игрового движка; теперь учитываются и отсутствующие в игре названия. Это не заявление о полноте всей франшизы или об игре всеми перечисленными картами.
+Сохранённые официальные списки содержат 1628 записей, включая повторы между наборами. Ранее очередь считалась только по 566 уникальным именам игрового движка; теперь учитываются и отсутствующие в игре названия. Это не заявление о полноте всей франшизы или об игре всеми перечисленными картами.
 
 Это учёт оригинальных генераций, а не сканов издателя. SVG Game-icons в этот счёт не входят. Одна иллюстрация используется для всех карт с одинаковым английским именем.
 
@@ -26,16 +26,16 @@
 | Дикий топор | Unnatural Axe | axe | [v1](../../public/assets/illustrations/axe-v1.jpg) | [PNG](../../reference/art/originals/axe-v1.png) |
 | Рогатый шлем | Horny Helmet | base | [v1](../../public/assets/illustrations/helmet-v1.jpg) | [PNG](../../reference/art/originals/helmet-v1.png) |
 | Башмаки могучего пенделя | Boots of Butt-Kicking | base | [v1](../../public/assets/illustrations/boots-v1.jpg) | [PNG](../../reference/art/originals/boots-v1.png) |
-| Воин | Warrior | base, axe, munchkin-4-the-need-for-steed, munchkin-marked-for-death, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/warrior-v1.jpg) | [PNG](../../reference/art/originals/warrior-v1.png) |
-| Волшебник | Wizard | base, axe, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/wizard-v1.jpg) | [PNG](../../reference/art/originals/wizard-v1.png) |
-| Клирик | Cleric | base, axe, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/cleric-class-v1.jpg) | [PNG](../../reference/art/originals/cleric-class-v1.png) |
-| Вор | Thief | base, axe, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/thief-v1.jpg) | [PNG](../../reference/art/originals/thief-v1.png) |
+| Воин | Warrior | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-marked-for-death, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/warrior-v1.jpg) | [PNG](../../reference/art/originals/warrior-v1.png) |
+| Волшебник | Wizard | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/wizard-v1.jpg) | [PNG](../../reference/art/originals/wizard-v1.png) |
+| Клирик | Cleric | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/cleric-class-v1.jpg) | [PNG](../../reference/art/originals/cleric-class-v1.png) |
+| Вор | Thief | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/thief-v1.jpg) | [PNG](../../reference/art/originals/thief-v1.png) |
 | Бард | Bard | cleric, munchkin-4-the-need-for-steed, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/bard-v1.jpg) | [PNG](../../reference/art/originals/bard-v1.png) |
-| Дварф | Dwarf | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/dwarf-v1.jpg) | [PNG](../../reference/art/originals/dwarf-v1.png) |
-| Эльф | Elf | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-marked-for-death, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/elf-v1.jpg) | [PNG](../../reference/art/originals/elf-v1.png) |
+| Дварф | Dwarf | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/dwarf-v1.jpg) | [PNG](../../reference/art/originals/dwarf-v1.png) |
+| Эльф | Elf | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-marked-for-death, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/elf-v1.jpg) | [PNG](../../reference/art/originals/elf-v1.png) |
 | Гном | Gnome | cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/gnome-v1.jpg) | [PNG](../../reference/art/originals/gnome-v1.png) |
-| Хафлинг | Halfling | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/halfling-v1.jpg) | [PNG](../../reference/art/originals/halfling-v1.png) |
-| Орк | Orc | axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/orc-v1.jpg) | [PNG](../../reference/art/originals/orc-v1.png) |
+| Хафлинг | Halfling | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/halfling-v1.jpg) | [PNG](../../reference/art/originals/halfling-v1.png) |
+| Орк | Orc | axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/orc-v1.jpg) | [PNG](../../reference/art/originals/orc-v1.png) |
 | Драконий скакун | Dragon Steed | munchkin-4-the-need-for-steed | [v1](../../public/assets/illustrations/dragon-steed-v1.jpg) | [PNG](../../reference/art/originals/dragon-steed-v1.png) |
 | Биполярный медведь | Bipolar Bear | munchkin-4-the-need-for-steed | [v1](../../public/assets/illustrations/bipolar-bear-v1.jpg) | [PNG](../../reference/art/originals/bipolar-bear-v1.png) |
 | Бронто-скакун | Bronto Steed | munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/bronto-steed-v1.jpg) | [PNG](../../reference/art/originals/bronto-steed-v1.png) |
@@ -54,8 +54,8 @@
 | Проклятие! Потеря уровня | Lose a Level | base | [v1](../../public/assets/illustrations/curse-v1.jpg) | [PNG](../../reference/art/originals/curse-v1.png) |
 | Получи уровень | Go Up a Level | munchkin-gets-promoted-2, base | [v1](../../public/assets/illustrations/level-v1.jpg) | [PNG](../../reference/art/originals/level-v1.png) |
 | Зелье идиотской храбрости | Potion of Idiotic Bravery | base | [v1](../../public/assets/illustrations/potion-v1.jpg) | [PNG](../../reference/art/originals/potion-v1.png) |
-| Суперманчкин | Super Munchkin | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/super-munchkin-v1.jpg) | [PNG](../../reference/art/originals/super-munchkin-v1.png) |
-| Полукровка | Half-Breed | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/half-breed-v1.jpg) | [PNG](../../reference/art/originals/half-breed-v1.png) |
+| Суперманчкин | Super Munchkin | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/super-munchkin-v1.jpg) | [PNG](../../reference/art/originals/super-munchkin-v1.png) |
+| Полукровка | Half-Breed | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/half-breed-v1.jpg) | [PNG](../../reference/art/originals/half-breed-v1.png) |
 | Бродячая тварь | Wandering Monster | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-9-jurassic-snark, munchkin-something-fishy | [v1](../../public/assets/illustrations/wandering-base-v1.jpg) | [PNG](../../reference/art/originals/wandering-base-v1.png) |
 | 3872 орка | 3,872 Orcs | base | [v1](../../public/assets/illustrations/base-orc-horde-v1.jpg) | [PNG](../../reference/art/originals/base-orc-horde-v1.png) |
 | Снежный человек | Bigfoot | base | [v1](../../public/assets/illustrations/base-bigfoot-v1.jpg) | [PNG](../../reference/art/originals/base-bigfoot-v1.png) |
@@ -91,7 +91,7 @@
 | Крыса с молотом | Maul Rat | base | [v1](../../public/assets/illustrations/base-maul-rat-v1.jpg) | [PNG](../../reference/art/originals/base-maul-rat-v1.png) |
 | Мистер Кости | Mr. Bones | base | [v1](../../public/assets/illustrations/base-mr-bones-v1.jpg) | [PNG](../../reference/art/originals/base-mr-bones-v1.png) |
 | Волшебная лампа | Magic Lamp | base | [v1](../../public/assets/illustrations/base-magic-lamp-v1.jpg) | [PNG](../../reference/art/originals/base-magic-lamp-v1.png) |
-| Заряженный кубик | Loaded Die | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/base-loaded-die-v1.jpg) | [PNG](../../reference/art/originals/base-loaded-die-v1.png) |
+| Заряженный кубик | Loaded Die | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/base-loaded-die-v1.jpg) | [PNG](../../reference/art/originals/base-loaded-die-v1.png) |
 | Поющий и пляшущий меч | Singing & Dancing Sword | base | [v1](../../public/assets/illustrations/base-singing-dancing-sword-v1.jpg) | [PNG](../../reference/art/originals/base-singing-dancing-sword-v1.png) |
 | Питбуль | Pit Bull | base | [v1](../../public/assets/illustrations/base-art-pit-bull-v1.jpg) | [PNG](../../reference/art/originals/base-art-pit-bull-v1.png) |
 | Платикор | Platycore | base | [v1](../../public/assets/illustrations/base-art-platycore-v1.jpg) | [PNG](../../reference/art/originals/base-art-platycore-v1.png) |
@@ -140,7 +140,7 @@
 | Сонное зелье | Sleep Potion | base | [v1](../../public/assets/illustrations/base-art-sleep-potion-v1.jpg) | [PNG](../../reference/art/originals/base-art-sleep-potion-v1.png) |
 | Зелье передачи | Transferral Potion | base | [v1](../../public/assets/illustrations/base-art-transferral-potion-v1.jpg) | [PNG](../../reference/art/originals/base-art-transferral-potion-v1.png) |
 | Эльфийская водичка | Yuppie Water | base | [v1](../../public/assets/illustrations/base-art-yuppie-water-v1.jpg) | [PNG](../../reference/art/originals/base-art-yuppie-water-v1.png) |
-| Кольцо желания | Wishing Ring | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/base-art-wishing-ring-v1.jpg) | [PNG](../../reference/art/originals/base-art-wishing-ring-v1.png) |
+| Кольцо желания | Wishing Ring | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-8-half-horse-will-travel, munchkin-9-jurassic-snark | [v1](../../public/assets/illustrations/base-art-wishing-ring-v1.jpg) | [PNG](../../reference/art/originals/base-art-wishing-ring-v1.png) |
 | Лозоходная палочка | Wand of Dowsing | base | [v1](../../public/assets/illustrations/base-art-wand-of-dowsing-v1.jpg) | [PNG](../../reference/art/originals/base-art-wand-of-dowsing-v1.png) |
 | Древний | Ancient | base | [v1](../../public/assets/illustrations/base-art-ancient-v1.jpg) | [PNG](../../reference/art/originals/base-art-ancient-v1.png) |
 | Маленький | Baby | base | [v1](../../public/assets/illustrations/base-art-baby-v1.jpg) | [PNG](../../reference/art/originals/base-art-baby-v1.png) |
@@ -151,9 +151,9 @@
 | Двойник | Doppleganger | base | [v1](../../public/assets/illustrations/base-art-doppleganger-v1.jpg) | [PNG](../../reference/art/originals/base-art-doppleganger-v1.png) |
 | Иллюзия | Illusion | base | [v1](../../public/assets/illustrations/base-art-illusion-v1.jpg) | [PNG](../../reference/art/originals/base-art-illusion-v1.png) |
 | Божественное вмешательство | Divine Intervention | base | [v1](../../public/assets/illustrations/base-art-divine-intervention-v1.jpg) | [PNG](../../reference/art/originals/base-art-divine-intervention-v1.png) |
-| Чит! | Cheat! | base, axe, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-marked-for-death, munchkin-cheats, munchkin-9-jurassic-snark, munchkin-something-fishy | [v1](../../public/assets/illustrations/base-art-cheat-v1.jpg) | [PNG](../../reference/art/originals/base-art-cheat-v1.png) |
+| Чит! | Cheat! | base, axe, cleric, munchkin-4-the-need-for-steed, munchkin-5-de-ranged, munchkin-7-cheat-with-both-hands, munchkin-8-half-horse-will-travel, munchkin-marked-for-death, munchkin-cheats, munchkin-9-jurassic-snark, munchkin-something-fishy | [v1](../../public/assets/illustrations/base-art-cheat-v1.jpg) | [PNG](../../reference/art/originals/base-art-cheat-v1.png) |
 | Помоги чем можешь! | Help Me Out Here! | base | [v1](../../public/assets/illustrations/base-art-help-me-out-here-v1.jpg) | [PNG](../../reference/art/originals/base-art-help-me-out-here-v1.png) |
-| Наёмничек | Hireling | base | [v1](../../public/assets/illustrations/base-art-hireling-v1.jpg) | [PNG](../../reference/art/originals/base-art-hireling-v1.png) |
+| Наёмничек | Hireling | base, cleric | [v1](../../public/assets/illustrations/base-art-hireling-v1.jpg) | [PNG](../../reference/art/originals/base-art-hireling-v1.png) |
 | Клад! | Hoard! | base | [v1](../../public/assets/illustrations/base-art-hoard-v1.jpg) | [PNG](../../reference/art/originals/base-art-hoard-v1.png) |
 | Мгновенная стена | Instant Wall | base | [v1](../../public/assets/illustrations/base-art-instant-wall-v1.jpg) | [PNG](../../reference/art/originals/base-art-instant-wall-v1.png) |
 | Ушли на обед | Out to Lunch | base | [v1](../../public/assets/illustrations/base-art-out-to-lunch-v1.jpg) | [PNG](../../reference/art/originals/base-art-out-to-lunch-v1.png) |
@@ -260,10 +260,34 @@
 | Дружелюбный | Friendly | axe | [v1](../../public/assets/illustrations/axe-art-friendly-v1.jpg) | [PNG](../../reference/art/originals/axe-art-friendly-v1.png) |
 | Выводок | Brood | axe | [v1](../../public/assets/illustrations/axe-art-brood-v1.jpg) | [PNG](../../reference/art/originals/axe-art-brood-v1.png) |
 | Спящий | Sleeping | axe | [v1](../../public/assets/illustrations/axe-art-sleeping-v1.jpg) | [PNG](../../reference/art/originals/axe-art-sleeping-v1.png) |
-| Нежить | Undead | axe, munchkin-7-cheat-with-both-hands | [v1](../../public/assets/illustrations/axe-art-undead-v1.jpg) | [PNG](../../reference/art/originals/axe-art-undead-v1.png) |
+| Нежить | Undead | axe, cleric, munchkin-7-cheat-with-both-hands | [v1](../../public/assets/illustrations/axe-art-undead-v1.jpg) | [PNG](../../reference/art/originals/axe-art-undead-v1.png) |
 | Сдох | Dead | axe | [v1](../../public/assets/illustrations/axe-art-dead-v1.jpg) | [PNG](../../reference/art/originals/axe-art-dead-v1.png) |
 | Без гроша | Dead Broke | axe | [v1](../../public/assets/illustrations/axe-art-dead-broke-v1.jpg) | [PNG](../../reference/art/originals/axe-art-dead-broke-v1.png) |
 | Мамочка | Mommy | axe | [v1](../../public/assets/illustrations/axe-art-mommy-v1.jpg) | [PNG](../../reference/art/originals/axe-art-mommy-v1.png) |
+| Золотая рыбка | Goldfish | cleric | [v1](../../public/assets/illustrations/cleric-art-goldfish-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-goldfish-v1.png) |
+| Задира с рапирой | Rapier Twit | cleric | [v1](../../public/assets/illustrations/cleric-art-rapier-twit-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-rapier-twit-v1.png) |
+| Бочка мартышек | Barrel of Monkeys | cleric | [v1](../../public/assets/illustrations/cleric-art-barrel-of-monkeys-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-barrel-of-monkeys-v1.png) |
+| Грязные вандалы | Filthy Geats | cleric | [v1](../../public/assets/illustrations/cleric-art-filthy-geats-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-filthy-geats-v1.png) |
+| Куродемон | Fowl Fiend | cleric | [v1](../../public/assets/illustrations/cleric-art-fowl-fiend-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-fowl-fiend-v1.png) |
+| Готьянки | Gothyanki | cleric | [v1](../../public/assets/illustrations/cleric-art-gothyanki-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-gothyanki-v1.png) |
+| Лорд Яху | Lord Yahoo | cleric | [v1](../../public/assets/illustrations/cleric-art-lord-yahoo-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-lord-yahoo-v1.png) |
+| Надмедведь | Over Bear | cleric | [v1](../../public/assets/illustrations/cleric-art-over-bear-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-over-bear-v1.png) |
+| Кудзу — ядовитая мухоловка | Poison Ivy Kudzu Flytrap | cleric | [v1](../../public/assets/illustrations/cleric-art-poison-ivy-kudzu-flytrap-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-poison-ivy-kudzu-flytrap-v1.png) |
+| Обнаглый пшиц | Resident Weevil | cleric | [v1](../../public/assets/illustrations/cleric-art-resident-weevil-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-resident-weevil-v1.png) |
+| Деревенщина | Redneck Tree | cleric | [v1](../../public/assets/illustrations/cleric-art-redneck-tree-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-redneck-tree-v1.png) |
+| Семилетняя мэрлич | Seven Year Lich | cleric | [v1](../../public/assets/illustrations/cleric-art-seven-year-lich-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-seven-year-lich-v1.png) |
+| Мёртвоморские тролли | The Dead Sea Trolls | cleric | [v1](../../public/assets/illustrations/cleric-art-dead-sea-trolls-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-dead-sea-trolls-v1.png) |
+| Хряк-шовинист | Male Chauvinist Pig | cleric | [v1](../../public/assets/illustrations/cleric-art-male-chauvinist-pig-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-male-chauvinist-pig-v1.png) |
+| Медуза | Medusa | cleric | [v1](../../public/assets/illustrations/cleric-art-medusa-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-medusa-v1.png) |
+| Палочник | Stick Figure | cleric | [v1](../../public/assets/illustrations/cleric-art-stick-figure-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-stick-figure-v1.png) |
+| Трясоглав | Bobble-Head | cleric | [v1](../../public/assets/illustrations/cleric-art-bobble-head-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-bobble-head-v1.png) |
+| Дриада | Dryad | cleric | [v1](../../public/assets/illustrations/cleric-art-dryad-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-dryad-v1.png) |
+| Доппельгангстеры | Dopplegangsters | cleric | [v1](../../public/assets/illustrations/cleric-art-dopplegangsters-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-dopplegangsters-v1.png) |
+| Жвачный голем | Gummi Golem | cleric | [v1](../../public/assets/illustrations/cleric-art-gummi-golem-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-gummi-golem-v1.png) |
+| Кали | Kali | cleric | [v1](../../public/assets/illustrations/cleric-art-kali-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-kali-v1.png) |
+| Кобольды-камикадзе | Kamikaze Kobolds | cleric | [v1](../../public/assets/illustrations/cleric-art-kamikaze-kobolds-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-kamikaze-kobolds-v1.png) |
+| Запасюк | Pack Rat | cleric | [v1](../../public/assets/illustrations/cleric-art-pack-rat-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-pack-rat-v1.png) |
+| Абсолютно обычный кролик | Perfectly Ordinary Bunny Rabbit | cleric | [v1](../../public/assets/illustrations/cleric-art-ordinary-bunny-v1.jpg) | [PNG](../../reference/art/originals/cleric-art-ordinary-bunny-v1.png) |
 
 ## Прогресс по наборам
 
@@ -272,8 +296,8 @@
 | Набор с готовыми рисунками | Готово | Осталось | Область учёта |
 | --- | --- | --- | --- |
 | Классический | 147 | 0 | список издателя |
-| Дикий топор | 102 | 0 | локальная подборка |
-| Клирические ошибки | 6 | 2 | локальная подборка |
+| Дикий топор | 102 | 1 | список издателя |
+| Клирические ошибки | 45 | 58 | список издателя |
 | Манчкин 4 · Тяга к коняге | 18 | 93 | список издателя |
 | Манчкин 5 · Следопуты | 11 | 94 | список издателя |
 | Манчкин 7 · Двуручный чит | 6 | 75 | список издателя |
@@ -300,7 +324,7 @@
 - [prompts.json](prompts.json): исходные записи генераций; [runtime mapping](../../public/generated-card-art.js) определяет активный рисунок в игре.
 - Полный визуальный альбом базы: public/base-art.html (на localhost:4387/base-art.html). Он показывает и иллюстрации для ещё не импортированных игровых карт; счётчик относится ко всем 147 уникальным названиям.
 
-Все 252 оригинальных PNG сохранены внутри проекта. Абсолютные пути в sourceCachePath оставлены для истории: наличие кеша Codex для продолжения не требуется.
+Все 276 оригинальных PNG сохранены внутри проекта. Абсолютные пути в sourceCachePath оставлены для истории: наличие кеша Codex для продолжения не требуется.
 
 Архив дополнительных вариантов: 3. Они не включаются в готовые рисунки или игровую привязку; промпты, причины отклонения и SHA-256 находятся в variants реестра и prompts.json.
 - Непутёвый гоблин: Лишняя третья рука у персонажа. [PNG](../../reference/art/originals/base-lame-goblin-v1.png)
